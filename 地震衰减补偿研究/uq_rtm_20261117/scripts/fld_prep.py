@@ -1,17 +1,17 @@
 """Stage 4 preprocessing (PLAN_STAGE4_ZH.md): Volve seq-79 / cable-5081 shot gathers and the VTI-2008 Vp
 section along the line, written as raw little-endian binaries + JSON for MATLAB (cache/fld/).
-usage: fld_prep.py <shots.segy> <vp.segy> <outdir>"""
+usage: fld_prep.py <shots.segy> <vp.segy> <outdir> [dx fmax]   (H: 5 45 -> 5 m grid, 4-45 Hz)"""
 import sys, os, json, math
 import numpy as np
 
-shots_fn, vel_fn, out = sys.argv[1:4]
+shots_fn, vel_fn, out = sys.argv[1:4]; DXA = float(sys.argv[4]) if len(sys.argv) > 4 else 10.0; FMAX = float(sys.argv[5]) if len(sys.argv) > 5 else 25.0
 os.makedirs(out, exist_ok=True)
 A = math.radians(14); X0, Y0 = 435050.02, 6478563.53
 il = lambda x, y: -(x - X0) * math.cos(A) + (y - Y0) * math.sin(A)          # along 284 deg (m)
 cl = lambda x, y: (x - X0) * math.sin(A) + (y - Y0) * math.cos(A)           # along 14 deg (m)
-DX = 10.0; XMIN, XMAX, ZMAX = -3600.0, 2600.0, 3500.0; NPML = 25
+DX = DXA; XMIN, XMAX, ZMAX = -3600.0, 2600.0, 3500.0; NPML = int(round(25 * 10.0 / DXA))
 NXI = int(round((XMAX - XMIN) / DX)) + 1; NZI = int(round(ZMAX / DX)) + 1
-F = np.arange(4.0, 25.0 + 1e-9, 0.25); NT = 1001; DT = 0.004                  # 0-4 s
+F = np.arange(4.0, FMAX + 1e-9, 0.25); NT = 1001; DT = 0.004                  # 0-4 s
 
 
 def ibm2f(b):
