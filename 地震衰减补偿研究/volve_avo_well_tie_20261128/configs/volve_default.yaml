@@ -1,0 +1,59 @@
+# Volve 实测道集自校准 Q 补偿与 AVO 井震定量对比默认配置
+# 对齐锁定规格书: volve_avo_well_tie_spec.md
+
+experiment:
+  name: "volve_field_avo_well_tie"
+  output_dir: "outputs/volve_run"
+  f_ref_hz: 30.0                  # Kjartansson/Futterman 因果色散参考频率 (Hz)
+
+paths:
+  seismic_segy: "data/raw/seismic/ST0202R08_PZ_PrSDM_CIP_gathers_in_PP_Time.segy"
+  velocity_segy: "data/raw/seismic/ST10010ZC11-MIG-VEL.MIG_VEL.VELOCITY.3D.JS-017527.segy"
+  well_las: "data/raw/wells/15_9_F_1A/well_composite.las"
+  well_survey_csv: "data/raw/wells/15_9_F_1A/survey.csv"    # 可选: md_m, inc_deg, azi_deg, x_m, y_m, tvdss_m
+  well_td_csv: "data/raw/vsp/well_td.csv"                   # 两列: tvdss_m, twt_s
+  vsp_q_csv: "data/raw/vsp/vsp_q.csv"                       # 两列: twt_s, q_vsp
+
+windows:
+  # 双时窗配置（示例为 Volve 上覆 Shetland/Chalk 参考界面与 Hugin 储层段，实跑前按主井 VSP 标定微调）
+  ref_window_s: [2.15, 2.45]       # 上覆背景参考窗 Ω_ref（唯一允许拟合全局标定因子 α 的窗口）
+  target_window_s: [2.55, 2.85]    # 目的层储层窗 Ω_tar（100% 样本外验证 P、G 与极化角）
+  target_horizon_s: 2.68           # 核心目的层反射界面双程走时（用于单界面 sin²θ 拟合图）
+
+conditioning:
+  supergather_half_width: 1        # 1 -> 3x3 超级道集; 2 -> 5x5 超级道集
+  enable_parabolic_rmo: true       # 仅允许低阶光滑抛物线速度 RMO，严禁逐道 trim statics
+  max_rmo_shift_s: 0.008           # 平滑 RMO 最大允许远道时差 (s)
+  angle_min_deg: 5.0
+  angle_max_deg: 32.0
+  angle_bin_step_deg: 2.0
+  gate1_angle_sweep_max_deg: [25.0, 28.0, 32.0, 35.0]
+
+forward_model:
+  backus_window_fraction: 0.12     # Backus 平均窗长占最小波长比例 (1/10 ~ 1/8)
+  f_max_hz: 65.0                   # 用于计算 λ_min 的最高有效频率 (Hz)
+  wavelet_length_s: 0.128          # 提取统计/匹配零相位子波长度 (s)
+  near_angle_for_wavelet_deg: [5.0, 15.0]
+  common_bandpass_hz: [10.0, 40.0] # Protocol B 统一公共频带 (Hz)
+  run_fullwave_reflectivity_check: true
+
+operators:
+  m1_mode: "zero_offset_invq"      # "zero_offset_invq" 或 "spectral_balance"
+  wang_sigma2: 0.01                # M2 常规稳定反 Q 固定稳定因子 σ²
+  gabor_window_s: 0.16             # 非稳态反 Q Gabor 时窗长度 (s)
+  gabor_hop_s: 0.02                # Gabor 滑动步长 (s)
+  eb_noise_floor_freq_hz: [65.0, 100.0]  # 参考 A2-EB 噪声功率估计高频窗
+
+avo:
+  shuey_regression: "huber"        # "huber" (推荐) 或 "ols"
+  huber_delta: 1.345
+  high_freq_snr_band_hz: [42.0, 65.0]    # C5 远角高频信噪比监测频带 (Hz)
+
+gates_and_thresholds:
+  gate0_min_raw_near_corr: 0.60    # Gate 0 原始近道最低井震相关门槛
+  gate0_min_spectral_slope_drop: 0.0     # 远角相对近角高频对数谱斜率须呈物理衰减符号
+  c1_max_p_nrmse_degradation: 0.05       # C1: M3 截距 NRMSE 相对 M0 允许最大波动上限
+  c2_min_g_nrmse_improvement: 0.10       # C2: M3 梯度 NRMSE 相对 M0 至少下降比例 (10%)
+  c3_max_polarization_deg_improvement: 1.0  # C3: 极化角偏差至少比 M0 收敛角度 (deg)
+  c4_max_oracle_gap_ratio: 0.50          # C4: |M3 - M4| / max(|M0 - M3|, eps) 上限
+  c5_max_far_hf_noise_blowup_db: 6.0     # C5: 远角高频噪声放大警戒线 (dB)

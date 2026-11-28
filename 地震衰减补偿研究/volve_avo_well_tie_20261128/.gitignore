@@ -1,0 +1,31 @@
+# Python / local environment
+.venv/
+.tools/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Large raw Volve binary downloads (re-hydrated via scripts/hydrate_volve_data.py)
+data/raw/seismic/*.segy
+data/raw/seismic/*.sgy
+data/raw/wells/*.las
+data/raw/wells/*.LAS
+data/raw/docs/*.pdf
+data/raw/vsp/*.ASC
+data/raw/vsp/*.txt
+
+# Keep small curated CSV tables & configs tracked
+!data/raw/wells/*_survey.csv
+!data/raw/vsp/*_td*.csv
+!data/raw/vsp/*_vsp_q*.csv
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

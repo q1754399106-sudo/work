@@ -1,0 +1,58 @@
+# 真实 Equinor Volve 实测闭环配置: 主井 15/9-F-11 A (实测偶极 DTS) + ST0202R08 5x5 叠前 CIP 超级道集
+experiment:
+  name: "volve_real_15_9_F11A_ST0202R08"
+  output_dir: "outputs/volve_real_f11a"
+  f_ref_hz: 22.0
+
+paths:
+  seismic_segy: "data/raw/seismic/ST0202R08_F11A_hugin_5x5.segy"
+  velocity_segy: ""
+  well_las: "data/raw/wells/15_9_F_11A_NPD7079.las"
+  well_survey_csv: "data/raw/wells/15_9_F_11A_survey.csv"
+  well_td_csv: "data/raw/vsp/15_9_F_11A_td_sonic_calibrated.csv"
+  vsp_q_csv: "data/raw/vsp/15_9_F_11A_vsp_q_provisional.csv"
+
+windows:
+  # Shetland Chalk 上覆参考窗 (2.33 - 2.50 s) 与 Hugin 含油砂岩储层窗 (2.52 - 2.665 s)
+  # 严格互不重叠，仅在 Shetland 参考窗拟合唯一全局标定因子 α 与常相位，外推至 Hugin 目的层
+  ref_window_s: [2.33, 2.50]
+  target_window_s: [2.52, 2.665]
+  target_horizon_s: 2.596
+
+conditioning:
+  supergather_half_width: 2          # 5x5 井旁超级道集 (IL=10203, XL=2270, 对应 Top Hugin UTM 435285, 6479190)
+  enable_parabolic_rmo: true         # 仅允许平滑低阶速度 RMO
+  max_rmo_shift_s: 0.008
+  angle_min_deg: 9.0                 # 避开 ST0202R08 OBC 最小偏移距 (<250 m) 的近角空洞
+  angle_max_deg: 32.0
+  angle_bin_step_deg: 2.0
+  gate1_angle_sweep_max_deg: [25.0, 28.0, 32.0, 35.0]
+
+forward_model:
+  backus_window_fraction: 0.12
+  f_max_hz: 55.0
+  wavelet_length_s: 0.160
+  near_angle_for_wavelet_deg: [5.0, 15.0]
+  common_bandpass_hz: [8.0, 34.0]    # ST0202R08 有效高信噪比公共频带
+  run_fullwave_reflectivity_check: true
+
+operators:
+  m1_mode: "zero_offset_invq"
+  wang_sigma2: 0.02
+  gabor_window_s: 0.24
+  gabor_hop_s: 0.04
+  eb_noise_floor_freq_hz: [55.0, 95.0]
+
+avo:
+  shuey_regression: "huber"
+  huber_delta: 1.345
+  high_freq_snr_band_hz: [35.0, 55.0]
+
+gates_and_thresholds:
+  gate0_min_raw_near_corr: 0.60
+  gate0_min_spectral_slope_drop: 0.0
+  c1_max_p_nrmse_degradation: 0.05
+  c2_min_g_nrmse_improvement: 0.10
+  c3_max_polarization_deg_improvement: 1.0
+  c4_max_oracle_gap_ratio: 0.50
+  c5_max_far_hf_noise_blowup_db: 6.0

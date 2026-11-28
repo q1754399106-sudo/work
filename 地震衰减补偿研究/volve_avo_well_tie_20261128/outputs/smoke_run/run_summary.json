@@ -1,0 +1,93 @@
+{
+  "gate0": {
+    "passed": true,
+    "trigger_gate2": false,
+    "header_flags": [],
+    "near_centroid_hz": 31.249523471831147,
+    "far_centroid_hz": 30.464258197173617,
+    "spectral_slope_drop": 0.0008166235867980761,
+    "rms_step_jump_ratio": 39.312690564782834,
+    "raw_near_well_corr": 0.8959279718755403,
+    "raw_near_lag_ms": 0.0,
+    "messages": [
+      "[OK] SEG-Y EBCDIC header contains no obvious AGC/whitening/inv-Q red flags.",
+      "[OK] Physical near->far attenuation detected: near fc=31.25 Hz, far fc=30.46 Hz, log-slope drop=0.00082 /Hz.",
+      "[WARN] Large window-to-window RMS jump (39.31x) detected in near stack.",
+      "[OK] Raw near-angle well tie: max r=0.896 at lag=+0.0 ms (threshold >= 0.60)."
+    ],
+    "diagnostics": {
+      "near_slope": -0.005494099001458227,
+      "far_slope": -0.006310722588256303
+    }
+  },
+  "rmo_c2_s": 0.0,
+  "backus_window_m": 5.5,
+  "backus_median_eta": 0.00015409909541118323,
+  "q_est_mean": 141.45353084281302,
+  "q_vsp_mean": 55.52,
+  "verdict": {
+    "passed": false,
+    "checks": {
+      "C1_P_non_degradation": true,
+      "C2_G_dual_protocol_gain": true,
+      "C3_polarization_convergence": true,
+      "C4_oracle_proximity": false,
+      "C5_physical_guardrails": true
+    },
+    "details": {
+      "C1_ProtocolA_StateMatched": "NRMSE(P): M0=0.667 -> M3=0.530 (delta=-0.137)",
+      "C2_ProtocolA_StateMatched": "NRMSE(G): M0=0.996, M1=1.136, M2=0.920, M3=0.882 (imp vs M0=11.5%); r(G): 0.207->0.482",
+      "C3_ProtocolA_StateMatched": "|dTheta_AVO|: M0=126.05°, M1=107.99°, M2=79.22°, M3=75.43°",
+      "C4_ProtocolA_StateMatched": "Oracle gap |M3-M4|=0.2986 vs gain |M0-M3|=0.1144 (ratio=2.61)",
+      "C5_ProtocolA_StateMatched": "Far HF power vs Raw=+3.29 dB (limit <= 6.0 dB); fullwave_ok=True",
+      "C1_ProtocolB_CommonBandpass": "NRMSE(P): M0=0.430 -> M3=0.341 (delta=-0.089)",
+      "C2_ProtocolB_CommonBandpass": "NRMSE(G): M0=0.659, M1=0.637, M2=0.501, M3=0.500 (imp vs M0=24.2%); r(G): 0.818->0.938",
+      "C3_ProtocolB_CommonBandpass": "|dTheta_AVO|: M0=12.22°, M1=15.01°, M2=6.93°, M3=6.85°",
+      "C4_ProtocolB_CommonBandpass": "Oracle gap |M3-M4|=0.2632 vs gain |M0-M3|=0.1594 (ratio=1.65)",
+      "C5_ProtocolB_CommonBandpass": "Far HF power vs Raw=+3.93 dB (limit <= 6.0 dB); fullwave_ok=True"
+    }
+  },
+  "gate1_angle_sweep": {
+    "25.0": {
+      "M0_Raw": 0.5757939597959806,
+      "M1_Ctrl": 0.5394752982040413,
+      "M2_ConvInvQ": 0.43494345212940483,
+      "M3_Proposed": 0.4350416885538854,
+      "M4_Oracle": 0.2311141104682642
+    },
+    "28.0": {
+      "M0_Raw": 0.6050114345166532,
+      "M1_Ctrl": 0.5739794802194892,
+      "M2_ConvInvQ": 0.4590569165116417,
+      "M3_Proposed": 0.45923341467639756,
+      "M4_Oracle": 0.2303647017766182
+    },
+    "32.0": {
+      "M0_Raw": 0.6591224889893983,
+      "M1_Ctrl": 0.6371266568174392,
+      "M2_ConvInvQ": 0.5013124995992065,
+      "M3_Proposed": 0.49971977601026607,
+      "M4_Oracle": 0.23651882468688004
+    },
+    "35.0": {
+      "M0_Raw": 0.6828954874526556,
+      "M1_Ctrl": 0.6633949405869737,
+      "M2_ConvInvQ": 0.5194725664589086,
+      "M3_Proposed": 0.5169730698065037,
+      "M4_Oracle": 0.23421765424761956
+    }
+  },
+  "single_cdp_nrmse_g": {
+    "M0_Raw": 0.6562956538126565,
+    "M2_ConvInvQ": 0.5025923531648259,
+    "M3_Proposed": 0.500948249302896
+  },
+  "fullwave_ranking_preserved": true,
+  "output_files": {
+    "table1_csv": "outputs\\smoke_run\\Table1_metrics.csv",
+    "table1_md": "outputs\\smoke_run\\Table1_metrics.md",
+    "fig1": "outputs\\smoke_run\\Fig1_gathers_spectra.png",
+    "fig2": "outputs\\smoke_run\\Fig2_dual_protocol_avo.png",
+    "fig3": "outputs\\smoke_run\\Fig3_pg_crossplot_sensitivity.png"
+  }
+}
