@@ -580,9 +580,12 @@ end
 end
 
 function [Hph, Hiq, Hw1, Huq] = eval_H(x_q, ivd, T0, T1, dxg, ntab, s70)
+x_q = x_q(:); ivd = ivd(:);
 u = x_q / dxg; i0 = min(max(floor(u), 0), ntab - 2); ww = u - i0; idx = i0 + 1; ow = 1 - ww;
-A0 = T0.A(idx).*ow + T0.A(idx+1).*ww; C0 = T0.C(idx).*ow + T0.C(idx+1).*ww; P0 = T0.P(idx).*ow + T0.P(idx+1).*ww;
-A1 = T1.A(idx).*ow + T1.A(idx+1).*ww; C1 = T1.C(idx).*ow + T1.C(idx+1).*ww; P1 = T1.P(idx).*ow + T1.P(idx+1).*ww;
+A0t = T0.A(:); C0t = T0.C(:); P0t = T0.P(:);
+A1t = T1.A(:); C1t = T1.C(:); P1t = T1.P(:);
+A0 = A0t(idx).*ow + A0t(idx+1).*ww; C0 = C0t(idx).*ow + C0t(idx+1).*ww; P0 = P0t(idx).*ow + P0t(idx+1).*ww;
+A1 = A1t(idx).*ow + A1t(idx+1).*ww; C1 = C1t(idx).*ow + C1t(idx+1).*ww; P1 = P1t(idx).*ow + P1t(idx+1).*ww;
 Hph = P0;
 Hiq = (A0 + s70*P0.*C0) ./ (1 + s70*C0);
 Hw1 = (A0 + s70*P0.*C0 + P0.*ivd) ./ (1 + s70*C0 + ivd);
