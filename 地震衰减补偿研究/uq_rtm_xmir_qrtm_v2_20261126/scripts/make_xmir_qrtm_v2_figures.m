@@ -43,8 +43,8 @@ t1c = wp1.test1c_volve_xmir_audit;
 M_fold = [t1c.fold_ovb_str_v1_v2(:)'; t1c.fold_f5_upper_str_v1_v2(:)'; t1c.fold_f5_lower_str_v1_v2(:)'; t1c.fold_f14_str_v1_v2(:)'];
 b3 = bar(M_fold, 'grouped');
 b3(1).FaceColor = [0.85 0.33 0.10]; b3(2).FaceColor = [0.93 0.69 0.13]; b3(3).FaceColor = [0.00 0.45 0.74];
-xt = {sprintf('Ovb\n1.6-2.4km'), sprintf('F-5 Chalk\n<2.82km'), sprintf('F-5 Res\n>=2.82km'), sprintf('F-14\nBlind')};
-set(gca, 'XTick', 1:4, 'XTickLabel', xt, 'FontSize', 9);
+xt = {'Ovb 1.6-2.4km', 'F-5 Chalk', 'F-5 Res', 'F-14 Blind'};
+set(gca, 'XTick', 1:4, 'XTickLabel', xt, 'FontSize', 8.5);
 grid on; ylabel('Median Active Shot Fold');
 title('(c) Volve 10m Fold Audit (Chalk Fix in v2)');
 legend({'Str', 'Bent v1 (inc55)', 'Bent v2 (surf32)'}, 'Location','northwest','FontSize',8);
@@ -55,7 +55,7 @@ close(f1);
 s_files = {'synth_S1_Chimney_Base.json', 'synth_S2_StrongGrad_SteepDip.json', ...
            'synth_S3_SharpQ_Multipath.json', 'synth_S4_NonScalar_SpatialQ.json', ...
            'synth_S5_FD_GSLS_NoInvCrime.json'};
-s_titles = {'S1: Chimney Base', 'S2: StrongGrad + 24° Dip + AsymCable', ...
+s_titles = {'S1: Chimney Base', 'S2: Grad+Dip+AsymCable', ...
             'S3: Sharp Q=12/-22%v Lens', 'S4: NonScalar Spatial Q Err', ...
             'S5: Indep. 8th-Order GSLS FD'};
 f2 = figure('Visible','off','Position',[30 30 1550 840],'Color','w');
@@ -133,8 +133,8 @@ if isfile(v25_p)
         y = V.methods.(vk{i}).F5_R0band(:)'; if numel(y)==1, y=repmat(y,size(ms)); end
         plot(ms, y, '-o', 'Color', vc(i,:), 'LineWidth', 1.6 + 0.9*(i==4), 'MarkerSize', 5);
     end
-    grid on; xlabel('m = Q_{est}/Q_{nom}'); ylabel('F-5 Well Tie (R0 band, \pm30m)');
-    title('(a) Volve F-5 Tie: Bent-v2 Recovery vs True Q-RTM');
+    grid on; ylim([0.40 0.658]); xlabel('m = Q_{est}/Q_{nom}'); ylabel('F-5 Well Tie (R0 band, \pm30m)');
+    title('(a) Volve F-5: Bent-v2 vs True Q-RTM');
     legend(vl, 'Location','southeast','FontSize',6.5);
 
     subplot(2,3,2); hold on;
@@ -142,8 +142,8 @@ if isfile(v25_p)
         y = V.methods.(vk{i}).F14_Lag80(:)'; if numel(y)==1, y=repmat(y,size(ms)); end
         plot(ms, y, '-s', 'Color', vc(i,:), 'LineWidth', 1.6 + 0.9*(i==4), 'MarkerSize', 5);
     end
-    grid on; xlabel('m = Q_{est}/Q_{nom}'); ylabel('Blind Well F-14 Tie (\pm80m unclipped)');
-    title('(b) Volve Blind Well F-14 (\pm80m Velocity-Mistie Window)');
+    grid on; ylim([0.45 0.765]); xlabel('m = Q_{est}/Q_{nom}'); ylabel('Blind Well F-14 Tie (\pm80m unclipped)');
+    title('(b) Volve Blind F-14 (\pm80m Window)');
 
     subplot(2,3,3); hold on;
     ref_sp = V.spec_res.DSA_Bent_v2_R0_Eq(:)';

@@ -1,0 +1,16 @@
+=== Strengthened Scientific Integrity Mechanical Audit (Gate V0) ===
+Report      : D:\ChatGPT\研究\.claude\worktrees\uq-rtm-xmir-qrtm-20261126\地震衰减补偿研究\uq_rtm_xmir_qrtm_v2_20261126\RESULTS_ZH.md
+Results Dir : D:\ChatGPT\研究\.claude\worktrees\uq-rtm-xmir-qrtm-20261126\地震衰减补偿研究\uq_rtm_xmir_qrtm_v2_20261126\results (6 experimental JSON files)
+Parsed 11 Markdown tables from report.
+
+[PASS][Gate1-ZeroRowOmission] 100% of methods across all 6 JSON files appear in dedicated unmerged rows.
+[PASS][Gate2-ZeroColumnOmission] All field and synthetic tables contain 100% of mandatory evaluation columns.
+[PASS][Gate3-BetterBaselineDisclosure] Every dataset table includes an accurate '反超主推 / 恶化项核查' naming all beating baselines.
+  [Info][Gate4] volve25_xmir_qrtm_v2 (DSA_Bent_v2_UQW1b_PAnc_25): G_HF[18-24Hz] vs DSA_Bent_v2_R0_Eq = 1.345x
+[PASS][Gate4-ActiveOperator] All field datasets pass HF active-operator verification and include marginal attribution.
+[PASS][Gate5-AntiHype] Zero banned hype phrases found in active report text.
+[PASS][Gate6-WiringChecklist] Code wiring table verified (bounds + exact MATLAB symbol presence inside cited line ranges).
+
+========================================================================
+FINAL AUDIT VERDICT: PASS (0 violations, 0 warnings — cleared for archiving)
+========================================================================
