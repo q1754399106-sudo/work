@@ -1,0 +1,12 @@
+=== Scientific Integrity Mechanical Audit (Gate X0, MATLAB Native) ===
+Report      : C:\Users\DELL\.gemini\antigravity\scratch\uq_rtm_xmir_fix_20261128\RESULTS_ZH.md
+Results Dir : C:\Users\DELL\.gemini\antigravity\scratch\uq_rtm_xmir_fix_20261128\results (6 experimental JSON files)
+[PASS][Gate1-ZeroRowOmission] 100% of methods across all 6 JSON files appear in dedicated rows.
+[PASS][Gate2-ZeroColumnOmission] All tables contain 100% of mandatory evaluation columns.
+[PASS][Gate3-BetterBaselineDisclosure] Every table accurately discloses all beating baselines (>+0.001).
+[PASS][Gate4-MarginalAttribution] Step-by-step marginal attribution tables verified.
+[PASS][Gate5-AntiHype] Zero banned hype terms detected in report.
+[PASS][Gate6-WiringChecklist] Code wiring & exact script line-number table verified.
+========================================================================
+FINAL AUDIT VERDICT: PASS (0 violations, 0 warnings — cleared for archiving)
+========================================================================

@@ -1,0 +1,140 @@
+{
+  "gates": {
+    "X0_Integrity_Gate": {
+      "pass": true,
+      "report_exists": true
+    },
+    "X1_Analytical_BentRay_xmir": {
+      "pass": false,
+      "dip_error_reduction_pct": {
+        "dip_m20": 91.967528850462486,
+        "dip_m10": 86.017716815548766,
+        "dip_p10": 88.780983861300626,
+        "dip_p20": 94.485361959500267
+      },
+      "volvetwin_fold_v1_vs_v2": [
+        28.858759000780992,
+        33.039061190873326
+      ],
+      "volvetwin_fold_recovery_pct": 14.485384454609445
+    },
+    "X2_TrueQRTM_NoStrawman_Proof": {
+      "pass": true,
+      "NF_m1_WE_QRTM_Unreg_E1_gain_vs_R0": {
+        "S1_Chimney_Base": 0.1000957343483232,
+        "S2_StrongGrad_SteepDip": 0.048549556308508768,
+        "S3_SharpQ_Multipath": 0.043403837024127645
+      },
+      "NF_m1_WE_QRTM_Unreg_Eamp_red_vs_R0": {
+        "S1_Chimney_Base": 0.71338333070009052,
+        "S2_StrongGrad_SteepDip": 0.810633279213643,
+        "S3_SharpQ_Multipath": 0.795426662055754
+      }
+    },
+    "X3_S2_CrossingDip_Remediation": {
+      "pass": true,
+      "S2_RAW_R0_SNR_dB": 3.2312385904578504,
+      "E1_v2_vs_v1_vs_R0": [
+        0.76286390020278894,
+        0.74521036006432406,
+        0.72573602578982488
+      ],
+      "delta_E1_v2_minus_v1": 0.017653540138464874,
+      "Smile_Frac_v2": 0.016287924394702245,
+      "abs_log2err_EBv2_vs_v1B300": [
+        0.1895722951518678,
+        0.44403657602687507
+      ]
+    },
+    "X4_HardHeadToHead_UncertainQ": {
+      "pass": true,
+      "all_snr_in_2_6_dB": true,
+      "beat_all_std_WE_count": "4/4",
+      "beat_or_tie_DSA_WE_W1b_count": "4/4",
+      "details": {
+        "S1_Chimney_Base": {
+          "RAW_R0_SNR_dB": 4.2877274570087138,
+          "m_lo_Prop": 0.81176714662661931,
+          "m_lo_max_std_WE": 0.72338002658034251,
+          "m_lo_DSA_WE_W1b": 0.7033805925230906,
+          "delta_vs_max_std_WE": 0.0883871200462768,
+          "delta_vs_DSA_WE_W1b": 0.10838655410352871
+        },
+        "S2_StrongGrad_SteepDip": {
+          "RAW_R0_SNR_dB": 3.2312385904578504,
+          "m_lo_Prop": 0.76364987021067388,
+          "m_lo_max_std_WE": 0.71297564988806283,
+          "m_lo_DSA_WE_W1b": 0.68516685664264443,
+          "delta_vs_max_std_WE": 0.050674220322611041,
+          "delta_vs_DSA_WE_W1b": 0.078483013568029447
+        },
+        "S3_SharpQ_Multipath": {
+          "RAW_R0_SNR_dB": 3.8327870444241334,
+          "m_lo_Prop": 0.82223953676772032,
+          "m_lo_max_std_WE": 0.75068262759953919,
+          "m_lo_DSA_WE_W1b": 0.71120164212040637,
+          "delta_vs_max_std_WE": 0.071556909168181138,
+          "delta_vs_DSA_WE_W1b": 0.11103789464731395
+        },
+        "S4_NonScalar_SpatialQ": {
+          "RAW_R0_SNR_dB": 4.3271008752937457,
+          "m_lo_Prop": 0.7131806611792082,
+          "m_lo_max_std_WE": 0.61618760570876707,
+          "m_lo_DSA_WE_W1b": 0.62276808048867227,
+          "delta_vs_max_std_WE": 0.096993055470441125,
+          "delta_vs_DSA_WE_W1b": 0.090412580690535926
+        }
+      }
+    },
+    "X5_Multipath_Crossover_Audit_S3": {
+      "pass": true,
+      "NF_m1_WE_Unreg_vs_Prop_vs_Hybrid": [
+        0.97603966156110844,
+        0.96692408070839631,
+        0.96741407350412723
+      ],
+      "NF_m1_WE_advantage_over_Prop": 0.0091155808527121351,
+      "Noisy_min_E1_Prop_vs_Hybrid_vs_R0": [
+        0.82223953676772032,
+        0.82538328353722512,
+        0.79626678817540142
+      ]
+    },
+    "X6_Independent_GSLS_FD_S5": {
+      "pass": true,
+      "S5_RAW_R0_SNR_dB": 3.6013915800660112,
+      "E1_mean_Prop_vs_R0_WEUnreg_WEReg": [
+        0.78345573712925776,
+        0.722307689492067,
+        0.68138215881715936,
+        0.68138351151914767
+      ],
+      "m05_Prop_vs_DSA_WE_W1b": [
+        0.78813193099375878,
+        0.6919608689594865
+      ],
+      "Eamp_red_vs_WE_DispOnly_pct": 70.781352302310069
+    },
+    "X7_VolveTwin_AngleCap_Fix_S6": {
+      "pass": false,
+      "S6_RAW_R0_SNR_dB": 3.0726645391287595,
+      "E1_v2_vs_v1_inc55_vs_Str_vs_R0": [
+        0.16922184531675882,
+        0.47187815450622372,
+        0.36275544232042084,
+        0.0896447264958781
+      ],
+      "delta_E1_v2_minus_v1_inc55": -0.3026563091894649,
+      "m05_Prop_vs_DSA_WE_W1b": [
+        0.13975992362309622,
+        0.084748040726754445
+      ],
+      "Smile_Frac_v2": 0.010612843374991751,
+      "real_volve_cache_status": "PENDING_EXTERNAL_FIELD_CACHE (not hosted in GitHub)"
+    }
+  },
+  "summary": {
+    "passed": 6,
+    "total": 8
+  }
+}

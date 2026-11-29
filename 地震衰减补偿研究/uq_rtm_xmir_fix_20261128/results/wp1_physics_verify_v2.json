@@ -1,0 +1,97 @@
+{
+  "test1a_analytical_ray": {
+    "dip_m20": {
+      "dip_deg": -20,
+      "n_pts": 15851,
+      "th_s_med_err_str_deg": 9.2726019037801848,
+      "th_s_med_err_bent_deg": 0.85960865750917037,
+      "xmir_med_err_str_m": 189.06137404582523,
+      "xmir_p90_err_str_m": 311.71373110873412,
+      "xmir_med_err_bent_m": 15.186300325150114,
+      "xmir_p90_err_bent_m": 26.470237351629613,
+      "error_reduction_pct": 91.967528850462486
+    },
+    "dip_m10": {
+      "dip_deg": -10,
+      "n_pts": 15851,
+      "th_s_med_err_str_deg": 9.2726019037801848,
+      "th_s_med_err_bent_deg": 0.85960865750917037,
+      "xmir_med_err_str_m": 118.26755009076851,
+      "xmir_p90_err_str_m": 170.07293957399105,
+      "xmir_med_err_bent_m": 16.536503769003957,
+      "xmir_p90_err_bent_m": 25.096076919319739,
+      "error_reduction_pct": 86.017716815548766
+    },
+    "dip_p0": {
+      "dip_deg": 0,
+      "n_pts": 15492,
+      "th_s_med_err_str_deg": 9.1163857889994375,
+      "th_s_med_err_bent_deg": 0.87673051223143972,
+      "xmir_med_err_str_m": 0,
+      "xmir_p90_err_str_m": 4.5474735088646412E-13,
+      "xmir_med_err_bent_m": 20.622680664062273,
+      "xmir_p90_err_bent_m": 26.981713867187324,
+      "error_reduction_pct": -2.0622680663062271E+12
+    },
+    "dip_p10": {
+      "dip_deg": 10,
+      "n_pts": 12432,
+      "th_s_med_err_str_deg": 7.7800374683294535,
+      "th_s_med_err_bent_deg": 1.0217890513213383,
+      "xmir_med_err_str_m": 262.77115220233554,
+      "xmir_p90_err_str_m": 575.43454723716536,
+      "xmir_med_err_bent_m": 29.480337973426344,
+      "xmir_p90_err_bent_m": 33.661104661528768,
+      "error_reduction_pct": 88.780983861300626
+    },
+    "dip_p20": {
+      "dip_deg": 20,
+      "n_pts": 6663,
+      "th_s_med_err_str_deg": 5.2538029859822757,
+      "th_s_med_err_bent_deg": 1.2127074157125932,
+      "xmir_med_err_str_m": 783.83709917442138,
+      "xmir_p90_err_str_m": 1528.8878073345329,
+      "xmir_med_err_bent_m": 43.225778846622234,
+      "xmir_p90_err_bent_m": 46.891315900769676,
+      "error_reduction_pct": 94.485361959500267
+    }
+  },
+  "test1b_we_qrtm_physics": {
+    "RAW_R0": {
+      "E1": 0.834365440997063,
+      "E_amp": 0.29671508702506016,
+      "rel_L2_scaled": 0.57534524629471728
+    },
+    "WE_Q_Adj": {
+      "E1": 0.74079552336577825,
+      "E_amp": 0.49303937162702643,
+      "rel_L2_scaled": 0.71969894325674655
+    },
+    "WE_Q_DispOnly": {
+      "E1": 0.857309245321395,
+      "E_amp": 0.29468546507664251,
+      "rel_L2_scaled": 0.53401874958766449
+    },
+    "WE_QRTM_Unreg": {
+      "E1": 0.91232198692783528,
+      "E_amp": 0.05301247299939163,
+      "rel_L2_scaled": 0.41860621232207379
+    },
+    "max_comp_wave_ratio_f36": 1.0521500567433668,
+    "m05_f36_finite": true,
+    "m05_f36_max_amp": 0.26224556065697963
+  },
+  "test1c_volvetwin_anglecap_audit": {
+    "vmig_top_m_s": 1723.6008079932387,
+    "vmig_res_m_s": 3789.0333642527762,
+    "res_med_dxmir_m": 156.37533187866211,
+    "res_p90_dxmir_m": 213.36488037109373,
+    "res_p90_ths_str_deg": 39.382419586181641,
+    "res_p90_ths_eik_deg": 59.115409088134761,
+    "res_p90_thr_surf_deg": 22.91108226776123,
+    "res_med_fold_str": 30.202200357183756,
+    "res_med_fold_v1_inc55": 28.858759000780992,
+    "res_med_fold_v2_surf40_inc72": 33.039061190873326,
+    "fold_recovery_pct": 14.485384454609445
+  }
+}

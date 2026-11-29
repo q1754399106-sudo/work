@@ -1,0 +1,10 @@
+﻿# Pre-Registration SHA-256 Freeze (uq_rtm_xmir_fix_20261128) — Updated 2026-11-28 20:49:04 +08:00 (Phase-4 real-part RAM-halving only; mathematically identical; 0 models scored prior)
+a1f08b9d120f3b50e9d6a23d4aec8edead10b5a05352ab546b7da77e50bdfdb6  PLAN_ZH.md
+35f24863d29789eb962aad8401376b0ee82cae006885094a466bf108e315124b  scripts/uq_rtm_xmir_qrtm_v2_core.m
+289260030ccb2854efeb2acf8beadf5c67bc0a0d45fe7041364ca1e30d4e3121  scripts/build_synth_model_v2.m
+01a820da38e160a0b82c0c28385d1aedd8d28fa09928ffa31b8c89283ae40724  scripts/run_wp1_v2.m
+57a563261b6a698540de13b99232a095d21e12082d7f0d0eb0af0f289ee89962  scripts/run_synth_v2.m
+8d254e448733a1acb24a88f3696400837c4a6317b58937150a0abf206cfd1c89  scripts/run_volve25_xmir_qrtm_v2.m
+7cc82c8b57e8c25cf253e46cbdd9f29ca80c260239b48085c0ecca9fd21b1dc6  scripts/judge_xmir_v2.m
+16b715edbe9fc6bef7c0e10c6c07c04a1f221d586f503d3f6e293c2b6a064001  scripts/render_and_audit_v2.m
+663e3575492851facb9da1d34a03c0c5ef240a87f5fce1f2d4cddddebbf16651  scripts/make_figures_v2.m
