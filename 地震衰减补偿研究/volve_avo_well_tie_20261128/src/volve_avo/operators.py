@@ -364,7 +364,7 @@ def run_ablation_suite(
     cfg: PipelineConfig,
     q_estimator: QEstimatorFn | None = None,
     compensator: CompensatorFn | None = None,
-) -> tuple[dict[str, np.ndarray], np.ndarray]:
+) -> tuple[dict[str, np.ndarray], np.ndarray, dict[str, Any]]:
     """Run the locked 5-group field ablation suite (M0..M4) and return (gathers_dict, q_est_cw_bosr)."""
     q_fn = q_estimator or reference_cw_bosr_q_estimator
     comp_fn = compensator or reference_a2_eb_compensator
@@ -373,10 +373,13 @@ def run_ablation_suite(
         "f_ref_hz": cfg.experiment.f_ref_hz,
         "ref_window_s": cfg.windows.ref_window_s,
         "target_window_s": cfg.windows.target_window_s,
+        "target_horizon_s": cfg.windows.target_horizon_s,
         "gabor_window_s": cfg.operators.gabor_window_s,
         "gabor_hop_s": cfg.operators.gabor_hop_s,
         "eb_noise_floor_freq_hz": cfg.operators.eb_noise_floor_freq_hz,
         "wang_sigma2": cfg.operators.wang_sigma2,
+        "vp_profile_ms": vp_profile_ms,
+        "diagnostics": {},
     }
 
     # Blind CW-BOSR Q estimation (zero well/VSP leakage)
@@ -439,4 +442,5 @@ def run_ablation_suite(
             "M4_Oracle": m4_oracle,
         },
         q_est,
+        ctx.get("diagnostics", {}),
     )

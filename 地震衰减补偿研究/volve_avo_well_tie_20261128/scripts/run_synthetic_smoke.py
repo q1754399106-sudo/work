@@ -16,7 +16,7 @@ from volve_avo.forward_model import (
     ricker_wavelet,
 )
 from volve_avo.io_volve import GatherData, TimeDepthTable, VspQProfile, WellLogData
-from volve_avo.operators import apply_forward_q_attenuation
+from volve_avo.operators import apply_forward_q_attenuation, load_callable_hook
 from volve_avo.pipeline import run_pipeline
 
 
@@ -129,16 +129,22 @@ def build_volve_like_synthetic_dataset(seed: int = 42) -> tuple[GatherData, Well
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run zero-data Volve-like viscoelastic AVO well-tie smoke test.")
     parser.add_argument("--output-dir", type=Path, default=Path("outputs/smoke_run"), help="Output directory")
+    parser.add_argument("--q-estimator-hook", type=str, default=None, help="Custom CW-BOSR hook 'pkg.mod:fn'")
+    parser.add_argument("--compensator-hook", type=str, default=None, help="Custom A2-EB/satdamp hook 'pkg.mod:fn'")
     parser.add_argument("--no-plots", action="store_true", help="Skip figure rendering")
     args = parser.parse_args()
 
     gather, well, td_table, vsp_q, cfg = build_volve_like_synthetic_dataset()
+    q_hook = load_callable_hook(args.q_estimator_hook)
+    comp_hook = load_callable_hook(args.compensator_hook)
     res = run_pipeline(
         gather_data=gather,
         well_data=well,
         td_table=td_table,
         vsp_q=vsp_q,
         cfg=cfg,
+        q_estimator=q_hook,
+        compensator=comp_hook,
         output_dir=args.output_dir,
         generate_plots=not args.no_plots,
     )

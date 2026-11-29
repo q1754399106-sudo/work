@@ -1,0 +1,41 @@
+[OK][Rule 1] Found 18 explicit '反超主推 / 恶化项核查' annotations.
+[OK][Rule 1] Verified verbatim JSON value smoke_run_prod.M3_Proposed.nrmse_g=0.387
+[OK][Rule 1] Verified verbatim JSON value smoke_run_prod.M3_Proposed.far_hf_power_db_vs_raw=+8.21
+[OK][Rule 1] Verified verbatim JSON value volve_real_f11a_prod_measured_vspq.M4_Oracle.nrmse_g=1.753
+[OK][Rule 1] Verified verbatim JSON value volve_real_f11a_prod_a2eb_measured_vspq.M3_Proposed.nrmse_g=1.626
+[OK][Rule 1] Verified verbatim JSON value volve_blind_f1a_prod_a2eb.M0_Raw.r_p=0.195
+[OK][Rule 1] Verified verbatim JSON value volve_real_f11a_posthoc_shuey_noise.M3_Proposed.nrmse_g=1.439
+[OK][Rule 1] Verified verbatim JSON value volve_blind_f1a_posthoc_shuey_noise.M3_Proposed.nrmse_g=0.833
+[OK][Rule 2] Verified wiring src/volve_avo/production_hooks.py:371 -> def estimate_q_cw_bosr_a1b
+[OK][Rule 2] Verified wiring src/volve_avo/production_hooks.py:407 -> def estimate_q_cw_bosr_a2eb
+[OK][Rule 2] Verified wiring src/volve_avo/production_hooks.py:514 -> def compensate_satdamp_prod
+[OK][Rule 2] Verified wiring src/volve_avo/production_hooks.py:706 -> def estimate_inband_shuey_orthogonal_noise
+[OK][Rule 2] Verified wiring src/volve_avo/production_hooks.py:737 -> def estimate_q_cw_bosr_regional_eb_posthoc
+[OK][Rule 2] Verified wiring src/volve_avo/production_hooks.py:758 -> def compensate_satdamp_shuey_noise_posthoc
+[OK][Rule 2] Verified wiring src/volve_avo/operators.py:386 -> q_fn(gather
+[OK][Rule 2] Verified wiring src/volve_avo/operators.py:431 -> comp_fn(gather
+[OK][Rule 2] Verified wiring src/volve_avo/pipeline.py:178 -> run_ablation_suite(
+[OK][Rule 2] Verified wiring src/volve_avo/pipeline.py:220 -> m3_cb = zero_phase_bandpass(gathers_ablation["M3_Proposed"]
+[OK][Rule 2] Verified wiring src/volve_avo/pipeline.py:230 -> ref_phase_cb_deg = estimate_reference_wavelet_phase_deg
+[OK][Rule 2] Verified wiring src/volve_avo/avo_metrics.py:270 -> def evaluate_c1_c5_acceptance
+[OK][Rule 2] production_hooks.py frozen prefix (lines 1-692) SHA-256 bit-for-bit intact (2ad3810c084e); post-hoc appendix explicitly separated.
+[OK][Rule 2] Frozen SHA-256 intact: src/volve_avo/operators.py
+[OK][Rule 2] Frozen SHA-256 intact: src/volve_avo/pipeline.py
+[OK][Rule 2] Frozen SHA-256 intact: src/volve_avo/avo_metrics.py
+[OK][Rule 2] Frozen SHA-256 intact: src/volve_avo/conditioning.py
+[OK][Rule 2] Frozen SHA-256 intact: configs/volve_f11a_real.yaml
+[OK][Rule 2] Frozen SHA-256 intact: configs/volve_f11a_measured_vspq.yaml
+[OK][Rule 2] Frozen SHA-256 intact: configs/volve_f1a_blind.yaml
+[OK][Rule 2] Frozen SHA-256 intact: data/raw/vsp/15_9_F_11A_vsp_q_measured.csv
+[OK][Rule 2] Frozen SHA-256 intact: data/raw/vsp/15_9_F_1A_td_sonic_calibrated.csv
+[OK][Rule 3] Zero banned hype/exaggeration terms found.
+[OK][Rule 4] Section 0 appears first and explicitly discloses FAIL verdicts.
+[OK][Rule 4] Explicit '事后补充（非预登记确认）' label verified.
+[OK][Rule 5] Verified anomaly explanation: ST0202R08 82 Hz high-cut filter root cause
+[OK][Rule 5] Verified anomaly explanation: Protocol B M3-phase-anchor bias audit
+[OK][Rule 5] Verified anomaly explanation: F-11 VSP Q G1.all_pass=false limitation
+[OK][Rule 5] Verified anomaly explanation: Blind well F-1 A -12.0 ms well-tie lag & borehole deviation
+[OK][Rule 5] Verified anomaly explanation: Single 5x5 supergather N_eff~1 blind Q variance limitation
+[OK][Symmetry] Verified explicit symmetric discussion of 优势 and 限制.
+
+AUDIT_ERRORS=0

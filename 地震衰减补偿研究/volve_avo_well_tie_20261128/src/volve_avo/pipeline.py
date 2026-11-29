@@ -51,6 +51,7 @@ class PipelineResult:
     gate1_angle_sweep: dict[float, dict[str, float]] = field(default_factory=dict)
     single_cdp_nrmse_g: dict[str, float] | None = None
     fullwave_ranking_preserved: bool = True
+    operator_diagnostics: dict[str, Any] = field(default_factory=dict)
     output_files: dict[str, str] = field(default_factory=dict)
 
 
@@ -174,7 +175,7 @@ def run_pipeline(
     )
 
     # 5. Run 5-group ablation suite (M0..M4)
-    gathers_ablation, q_est = run_ablation_suite(
+    gathers_ablation, q_est, op_diag = run_ablation_suite(
         cond.gather,
         t_s,
         angles_main,
@@ -280,7 +281,7 @@ def run_pipeline(
             # Evaluate on full_gather if available angles extend beyond main cutoff
             if amax <= float(np.max(full_angles)) + 1e-6:
                 g_ext, ang_ext = mute_angle_range(full_gather, full_angles, cfg.conditioning.angle_min_deg, amax)
-                abl_ext, _ = run_ablation_suite(
+                abl_ext, _, _ = run_ablation_suite(
                     g_ext, t_s, ang_ext, vsp_q_t, v_full_int, cfg, q_estimator=q_estimator, compensator=compensator
                 )
                 refl_ext = build_multilayer_zoeppritz_reflectivity(vp_t, vs_t, rho_t, ang_ext)
@@ -316,7 +317,7 @@ def run_pipeline(
     # Single-CDP sensitivity check (if provided)
     single_cdp_nrmse_g: dict[str, float] | None = None
     if cond.single_cdp_gather is not None:
-        sc_abl, _ = run_ablation_suite(
+        sc_abl, _, _ = run_ablation_suite(
             cond.single_cdp_gather,
             t_s,
             angles_main,
@@ -414,6 +415,11 @@ def run_pipeline(
         "backus_median_eta": float(np.nanmedian(backus.eta_alkhalifah)),
         "q_est_mean": float(np.mean(q_est)),
         "q_vsp_mean": float(np.mean(vsp_q_t)),
+        "operator_diagnostics": op_diag,
+        "metrics_by_protocol": {
+            proto: {m: asdict(met) for m, met in mdict.items()}
+            for proto, mdict in metrics_by_proto.items()
+        },
         "verdict": asdict(verdict),
         "gate1_angle_sweep": {str(k): v for k, v in gate1_sweep.items()},
         "single_cdp_nrmse_g": single_cdp_nrmse_g,
@@ -432,5 +438,6 @@ def run_pipeline(
         gate1_angle_sweep=gate1_sweep,
         single_cdp_nrmse_g=single_cdp_nrmse_g,
         fullwave_ranking_preserved=fullwave_ok,
+        operator_diagnostics=op_diag,
         output_files=out_files,
     )
