@@ -1,0 +1,16 @@
+[OK][Rule 4] Verified immutable v1 pre-registration archive preserved and post-hoc bug-fix label disclosed.
+[OK][Rule 1] Verified all 8 runs, verbatim JSON metrics, and 10 beat/degrade rows.
+[OK][Rule 2] Verified code symbol 'def load_volve_regional_cmp_pool' in src/volve_avo/io_volve.py
+[OK][Rule 2] Verified code symbol 'def estimate_shuey_signal_and_noise_psd' in src/volve_avo/production_hooks.py
+[OK][Rule 2] Verified code symbol 'def satdamp_transfer_weights_freq' in src/volve_avo/production_hooks.py
+[OK][Rule 2] Verified code symbol 'def compensate_satdamp_wiener_p0' in src/volve_avo/production_hooks.py
+[OK][Rule 2] Verified code symbol 'def estimate_q_cw_bosr_regional_blind' in src/volve_avo/production_hooks.py
+[OK][Rule 2] Verified code symbol 'def estimate_q_cw_bosr_regional_a2eb' in src/volve_avo/production_hooks.py
+[OK][Rule 2] Verified code symbol 'def _fit_indiv_ref_phase_synthetic' in src/volve_avo/pipeline.py
+[OK][Rule 2] Verified code symbol 'rel_g_rms_obs' in src/volve_avo/avo_metrics.py
+[OK][Rule 2] Verified 32 frozen pre-run SHA-256 hashes bit-for-bit intact.
+[OK][Rule 3] Zero banned hype/exaggeration terms found.
+[OK][Rule 4] Verified Section 0 appears first before Section 1 and Section 2.
+[OK][Symmetry] Verified symmetric discussion of 优势 and 限制.
+
+AUDIT_ERRORS=0

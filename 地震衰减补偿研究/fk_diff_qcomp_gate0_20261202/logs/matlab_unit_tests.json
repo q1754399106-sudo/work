@@ -1,0 +1,43 @@
+{
+  "T1_kolsky_parity": {
+    "pass": true,
+    "err_inf": 0,
+    "col_norm_ratio": 0.17631270504063937
+  },
+  "T2_uqw_sign_and_damping": {
+    "pass": true,
+    "snr_inv0_dB": 29.334242703237656,
+    "deep_energy_ratio_wide_vs_0": 0.52308407663163259
+  },
+  "T3_gauss_hermite_moments": {
+    "pass": true,
+    "m2_err": 6.6613381477509392E-16,
+    "m4_err": 2.2204460492503131E-15,
+    "mgf_err": 0
+  },
+  "T4_gpu_twist_dlgradient": {
+    "pass": true,
+    "useGPU": true,
+    "ad_dir": 1.7246185541152954,
+    "fd_dir": 1.7089844131987784,
+    "rel_err": 0.0091482056803864967
+  },
+  "T5_samplers_e2e_smoke": {
+    "pass": true,
+    "mean_ess": {
+      "DPS_FixedQ": 1,
+      "DPS_UQ_Marg": 1,
+      "FK_FixedQ": 2.2179441054558779,
+      "FK_UQ_Diff": 2.2568498103391881,
+      "FK_JointQ_Diff": 2.2295049518119248
+    }
+  },
+  "T6_sca_and_blue_synth": {
+    "pass": true,
+    "snr_uncomp": 5.3882255033803226,
+    "snr_sca_sparse": 23.366388438704014,
+    "snr_sca_dense": 23.936827642944113,
+    "synth_blue_beta": 0.32919761440672085
+  },
+  "ALL_PASS": true
+}

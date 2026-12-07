@@ -1,0 +1,69 @@
+{
+  "dt_s": 0.004,
+  "n_len": 256,
+  "n_total_traces": 24,
+  "mirror_padded": false,
+  "source_note": "Held-out Volve multi-well-derived dense colored reflectivity (semisynth_fault_q5_20261109: ZM/ZN/ZO), anti-aliased 1 ms -> 4 ms bin sum, zero leakage into diffusion training.",
+  "lines": {
+    "Volve_IL10007_ZM": {
+      "source_file": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\semisynth_fault_q5_20261109\\cache\\data\\ZM_c0.75_r0.npz",
+      "trace_indices": [
+        10,
+        35,
+        60,
+        85,
+        110,
+        135,
+        160,
+        185
+      ],
+      "window_4ms_idx": [
+        80,
+        336
+      ],
+      "mean_beta_color_10_80hz": 0.2668231994376715,
+      "std_beta_color_10_80hz": 0.14598605190165634,
+      "mean_nz_frac_gt_5pct_std": 0.951171875
+    },
+    "Volve_IL10105_ZN": {
+      "source_file": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\semisynth_fault_q5_20261109\\cache\\data\\ZN_c0.75_r0.npz",
+      "trace_indices": [
+        10,
+        35,
+        60,
+        85,
+        110,
+        135,
+        160,
+        185
+      ],
+      "window_4ms_idx": [
+        80,
+        336
+      ],
+      "mean_beta_color_10_80hz": 0.3006551053385207,
+      "std_beta_color_10_80hz": 0.09049297738999607,
+      "mean_nz_frac_gt_5pct_std": 0.94384765625
+    },
+    "Volve_IL10213_ZO": {
+      "source_file": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\semisynth_fault_q5_20261109\\cache\\data\\ZO_c0.75_r0.npz",
+      "trace_indices": [
+        10,
+        35,
+        60,
+        85,
+        110,
+        135,
+        160,
+        185
+      ],
+      "window_4ms_idx": [
+        80,
+        336
+      ],
+      "mean_beta_color_10_80hz": 0.2860173748607306,
+      "std_beta_color_10_80hz": 0.11290437886186243,
+      "mean_nz_frac_gt_5pct_std": 0.9453125
+    }
+  }
+}

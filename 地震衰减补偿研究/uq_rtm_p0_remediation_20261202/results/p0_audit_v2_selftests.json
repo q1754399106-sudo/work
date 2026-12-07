@@ -1,0 +1,30 @@
+{
+  "suite": "posthoc_audit_v2",
+  "passed": 3,
+  "failed": 0,
+  "total": 3,
+  "all_pass": true,
+  "tests": {
+    "T8_deviated_well_geometry": {
+      "pass": true,
+      "ext_vert_cc": 1,
+      "ext_vert_lag_m": -60,
+      "trunc_along_cc": 0.95683376291521993,
+      "trunc_along_lag_m": -40,
+      "below_td_flip_ext_cc": 0.73370149520849015,
+      "below_td_flip_trunc_delta": 0
+    },
+    "T9_weighted_median_float32_and_edges": {
+      "pass": true,
+      "float32_50k_muted": 13,
+      "exact_tie": 15,
+      "neg_nan_inf_filtered": 5,
+      "all_nan_is_nan": true
+    },
+    "T10_prep_image_finite_support_isolation": {
+      "pass": true,
+      "max_abs_diff_z_ge_2325m": 0,
+      "max_abs_diff_ovb_1600_2400m": 468790.68443264632
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "gates": {
+    "P1_G0_Integrity_And_SelfTests": {
+      "pass": true,
+      "selftests": {
+        "passed": 10,
+        "total": 10,
+        "all_pass": true
+      },
+      "hashes": {
+        "matched": 11,
+        "bad": []
+      },
+      "circshift_hits": [],
+      "we_s70_removed_6of6": true
+    },
+    "P1_G1_P1_1_ZeroInverseCrime_MultiSeed": {
+      "pass": true,
+      "gsls_6of6": true,
+      "n_seeds_5_6of6": true,
+      "raw_r0_lap_snr_dB": {
+        "S1_Chimney_Base": 4.265787403061948,
+        "S2_StrongGrad_SteepDip": 4.633717370273952,
+        "S3_SharpQ_Multipath": 3.5201804602980453,
+        "S4_NonScalar_SpatialQ": 3.9144516170447416,
+        "S5_FD_GSLS_NoInvCrime": 3.9582117419809832,
+        "S6_VolveTwin_ChalkGrad": 4.238732610511738
+      },
+      "all_finite": true
+    },
+    "P1_G2_P1_2_FreqNormLap_Rescues_S6_NoHarm_S1_S5": {
+      "pass": false,
+      "S6_hero_E1_nolap": 0.5291335495101325,
+      "S6_hero_E1_lap": 0.8009308783871077,
+      "S6_EBv2_abs_nolap": 1.7589594875985355,
+      "S6_EBv2_abs_lap": 0.6345269349459917,
+      "S6_WE_Reg15_rel_L2_m_lo": 0.5206835211117451,
+      "S6_WE_Reg15_abs_dE1_m_lo": 0.05584367615874497,
+      "S1_S5_hero_dE1_lap_minus_nolap": {
+        "S1_Chimney_Base": -0.03601418324937811,
+        "S2_StrongGrad_SteepDip": -0.025187493779154968,
+        "S3_SharpQ_Multipath": -0.04060592881510883,
+        "S4_NonScalar_SpatialQ": -0.030615003263510188,
+        "S5_FD_GSLS_NoInvCrime": 0.01131814957869004
+      },
+      "S1_S5_EBv2_abs_lap": {
+        "S1_Chimney_Base": 0.23782236263265372,
+        "S2_StrongGrad_SteepDip": 0.6004079880590784,
+        "S3_SharpQ_Multipath": 0.14741343944597232,
+        "S4_NonScalar_SpatialQ": 0.06318975349560528,
+        "S5_FD_GSLS_NoInvCrime": 0.24218495480386792
+      }
+    },
+    "P1_G3_P1_4_AmplitudeBias_Pareto_Improvement": {
+      "pass": true,
+      "E_amp_m1_rel_reduction_vs_UQW1b": {
+        "S1_Chimney_Base": 0.34587225104771596,
+        "S2_StrongGrad_SteepDip": 0.23949122210474647,
+        "S3_SharpQ_Multipath": 0.5792307826950641,
+        "S4_NonScalar_SpatialQ": 0.5377881941356627,
+        "S5_FD_GSLS_NoInvCrime": 0.3421841522518172,
+        "S6_VolveTwin_ChalkGrad": 0.5027394756408443
+      },
+      "n_eamp_wins_of_6": 6,
+      "mean_eamp_rel_reduction": 0.4245510129793085,
+      "m_lo_delta_vs_W1b": {
+        "S1_Chimney_Base": 0.13181666104888645,
+        "S2_StrongGrad_SteepDip": 0.041930117279108,
+        "S3_SharpQ_Multipath": 0.11453771195176443,
+        "S4_NonScalar_SpatialQ": 0.067117822630535,
+        "S5_FD_GSLS_NoInvCrime": 0.07086232603063092,
+        "S6_VolveTwin_ChalkGrad": 0.035065485000462804
+      },
+      "m_lo_delta_vs_SoftDSA_WE_Reg15_W1b": {
+        "S1_Chimney_Base": 0.02234037098849795,
+        "S2_StrongGrad_SteepDip": 0.0020096073536280956,
+        "S3_SharpQ_Multipath": 0.012873336476047603,
+        "S4_NonScalar_SpatialQ": -0.03156841374196684,
+        "S5_FD_GSLS_NoInvCrime": 0.013188597430353721,
+        "S6_VolveTwin_ChalkGrad": 0.0329513854389778
+      }
+    },
+    "P1_G4_P1_3_SoftDSABent_Coverage_And_Fair_Ablation": {
+      "pass": true,
+      "S2_n_eff_v1_to_sv2": [
+        14.626690745328025,
+        17.042178199701215
+      ],
+      "S6_n_eff_v1_to_sv2": [
+        29.949827007336655,
+        32.34622158359837
+      ],
+      "S2_SoftBent_minus_SoftStr_E1": 0.02713348920175629,
+      "Volve25_neff_sb2_over_str": 1.030845535526604,
+      "Volve25_Smile_Frac_m1": 0.04068018722836365,
+      "Volve25_ovb_clip_new_sb2": 0,
+      "Volve25_RAW_R0_repro_err": 6.37148938932772e-08
+    },
+    "P1_G5_P1_3_Volve25_FullDepth_Active_And_Pareto": {
+      "pass": false,
+      "G_HF_UQWSym20": 1.8540060666604072,
+      "G_HF_UQW1b": 1.73579278459636,
+      "abs_slope_R0_Eq": 0.013313739284620154,
+      "abs_slope_UQWSym20": 0.01585538620130505,
+      "slope_improvement_frac": -0.19090406251390044
+    },
+    "P1_G6_P1_4_Volve45_248_ZeroLU_Exact_And_PairedSplitHalf": {
+      "pass": false,
+      "z2200_zero_clip_all4": true,
+      "max_legacy_smile_drift": 6.932033086701206e-06,
+      "G_HF_DSA_UQWSym20": 2.565094647180643,
+      "paired_hf_m06_UQWSym20": 0.8743997810386243,
+      "paired_hf_m06_W1b": 0.844387659333169,
+      "paired_hf_m06_IQ70": 0.8314782198702318
+    }
+  },
+  "summary": {
+    "passed": 4,
+    "total": 7,
+    "all_pass": false
+  }
+}

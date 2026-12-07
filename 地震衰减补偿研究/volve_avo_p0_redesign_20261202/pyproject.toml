@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "volve-avo-p0-redesign"
+version = "0.2.0"
+description = "Pre-registered P0 redesign for Volve prestack Q-compensation & AVO well-tie (hw=4, multi-CMP regional CW-BOSR, frequency-dependent Wiener SatDamp, PB_IndivRefPhase, RMS rel_g)"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+volve-io = [
+    "segyio>=1.9.12",
+    "lasio>=0.31",
+    "requests>=2.31",
+]
+dev = [
+    "pytest>=7.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

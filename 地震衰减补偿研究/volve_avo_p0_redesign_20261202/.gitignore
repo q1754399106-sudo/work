@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Large raw Volve binary downloads (~79.7 MB; re-hydrated via scripts/hydrate_volve_data.py & fetch_volve_s3_gather.py)
+data/raw/seismic/*.segy
+data/raw/seismic/*.sgy
+data/raw/wells/*.las
+data/raw/wells/*.LAS

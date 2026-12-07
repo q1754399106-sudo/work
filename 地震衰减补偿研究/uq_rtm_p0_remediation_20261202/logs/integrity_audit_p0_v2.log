@@ -1,0 +1,19 @@
+=== P0 Remediation Strengthened 9-Gate Mechanical Scientific Integrity Audit (v2) ===
+Report      : c:\Users\qq175\Downloads\研究\uq_rtm_p0_remediation_20261202\RESULTS_ZH.md
+Results Dir : c:\Users\qq175\Downloads\研究\uq_rtm_p0_remediation_20261202\results (9 experimental JSON files)
+Parsed 28 Markdown tables.
+
+[PASS][Gate1-ZeroRowOmission] 100% of methods across all 9 experimental JSONs appear in dedicated unmerged rows.
+[PASS][Gate2-ZeroColumnOmission] 100% of mandatory columns present across all datasets.
+[PASS][Gate3-BetterBaselineDisclosure] 100% of beating baselines disclosed across primary, F5_Lag80, *_trunc, E1_HF_mean, AND m_lo.
+[PASS][Gate4-ActiveOperator] Volve HF active-operator, synthetic WE_QRTM activation table, and marginal attribution verified.
+[PASS][Gate5-AntiHype] Zero banned hype terms (15 checked) in report text.
+[PASS][Gate6-WiringChecklist] All cited script line ranges and exact MATLAB symbols verified inside cited lines.
+[PASS][Gate7-StaticCodeAndHashes] Zero circshift in scripts/*.m, zero s70 in WE-QRTM blocks, and PRE_RUN_HASHES.txt 100% verified.
+[PASS][Gate8-RendererSyncAndNoTruncation] Section 0 zero-truncation AND 100% byte-identical renderer-to-disk sync verified.
+[PASS][Gate9-FactualityAntiRegression] Zero arithmetic, direction-verb, or F-14 misattribution regressions detected.
+
+========================================================================
+AUDIT_ERRORS=0
+FINAL AUDIT VERDICT (v2 9-Gate): PASS (0 violations, 0 warnings)
+========================================================================

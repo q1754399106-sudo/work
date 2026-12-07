@@ -1,0 +1,75 @@
+{
+  "passed": 7,
+  "failed": 0,
+  "total": 7,
+  "all_pass": true,
+  "tests": {
+    "T1_zero_wraparound": {
+      "pass": true,
+      "cc_clean": 1.0000000000000002,
+      "cc_spike": 1.0000000000000002,
+      "delta_ext": 0,
+      "lag_clean": -60,
+      "lag_spike": -60,
+      "legacy_circshift_corruption": 0.78534116999291581,
+      "trunc_cc_clean": 0.993876145205216,
+      "trunc_lag_clean": -60
+    },
+    "T2_shifted_trace_recovery": {
+      "pass": true,
+      "cases": {
+        "dx_10p00": {
+          "pass": true,
+          "max_lag_err_m": 0,
+          "max_trunc_lag_err_m": 0,
+          "max_1_minus_cc": 0
+        },
+        "dx_6p25": {
+          "pass": true,
+          "max_lag_err_m": 0,
+          "max_trunc_lag_err_m": 0,
+          "max_1_minus_cc": 3.0051392601926352E-5
+        }
+      }
+    },
+    "T3_well_tie_split_self_lag": {
+      "pass": true,
+      "lag_m": -40,
+      "cc_full": 0.99999999999999978,
+      "cc_up": 1,
+      "cc_lo": 1
+    },
+    "T4_edge_cases": {
+      "pass": true,
+      "zero_cc": 0,
+      "lag0_diff": 0,
+      "top_bound_cc": 1
+    },
+    "T5_weighted_median": {
+      "pass": true,
+      "odd": 6,
+      "even": 6,
+      "skew": 1,
+      "muted_immune": 11.5,
+      "unweighted_corrupted": 95,
+      "fallback": 3
+    },
+    "T6_zerolu_invariance": {
+      "pass": true,
+      "err_mu": 2.1974194809782383E-16,
+      "err_J1": 8.9378960037875652E-16,
+      "err_J2": 1.338999571561122E-15
+    },
+    "T7_gain_s_active_tiers": {
+      "pass": true,
+      "g15_dB": 14.99999967581574,
+      "g20_dB": 19.999999782282217,
+      "g25_dB": 24.999999874560711,
+      "ws_at_b005": [
+        0.20634519618646652,
+        0.47368421052631587,
+        0.74902431440151462
+      ]
+    }
+  }
+}

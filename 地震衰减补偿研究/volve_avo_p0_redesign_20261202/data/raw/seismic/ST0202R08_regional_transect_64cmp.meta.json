@@ -1,0 +1,48 @@
+{
+  "source_url": "https://osdu-seismic-test-data.s3.us-east-1.amazonaws.com/volve/seismic/st0202/prestacks/ST0202R08_PZ_PrSDM_CIP_gathers_in_PP_Time.segy",
+  "out_segy": "data\\raw\\seismic\\ST0202R08_regional_transect_64cmp.segy",
+  "sha256": "f6e67971368449cad71ed183eb2e79483f71c4704cbe262859abdde942fed805",
+  "size_bytes": 28163984,
+  "dt_ms": 4.0,
+  "n_samples": 1126,
+  "requested_inlines": [
+    10163,
+    10203,
+    10211,
+    10251
+  ],
+  "requested_xlines": [
+    2150,
+    2166,
+    2182,
+    2198,
+    2214,
+    2230,
+    2246,
+    2262,
+    2278,
+    2294,
+    2310,
+    2326,
+    2342,
+    2358,
+    2374,
+    2390
+  ],
+  "n_cmps": 64,
+  "n_traces": 5936,
+  "n_unique_offsets": 100,
+  "offset_range_m": [
+    -4950,
+    4950
+  ],
+  "utm_x_range_m": [
+    433710.0,
+    436887.0
+  ],
+  "utm_y_range_m": [
+    6478333.0,
+    6480126.0
+  ],
+  "max_spatial_aperture_m": 3195.445821790756
+}

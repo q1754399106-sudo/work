@@ -1,0 +1,17 @@
+=== P0 Remediation 7-Gate Mechanical Scientific Integrity Audit ===
+Report      : c:\Users\qq175\Downloads\研究\uq_rtm_p0_remediation_20261202\RESULTS_ZH.md
+Results Dir : c:\Users\qq175\Downloads\研究\uq_rtm_p0_remediation_20261202\results (9 experimental JSON files)
+Parsed 28 Markdown tables.
+
+[PASS][Gate1-ZeroRowOmission] 100% of methods across all 9 experimental JSONs appear in dedicated unmerged rows.
+[PASS][Gate2-ZeroColumnOmission] 100% of mandatory columns (including F5_Lag80, F14_ZeroLag, *_trunc, self-lag splits, and split-half) are present.
+[PASS][Gate3-BetterBaselineDisclosure] Every table explicitly names 100% of beating baselines across primary AND F5_Lag80 metrics.
+[PASS][Gate4-ActiveOperator] Volve HF active-operator, synthetic WE_QRTM activation table, and marginal attribution verified.
+[PASS][Gate5-AntiHype] Zero banned hype terms (15 checked, incl. '无懈可击') in report text.
+[PASS][Gate6-WiringChecklist] All cited script line ranges and exact MATLAB symbols verified inside cited lines.
+[PASS][Gate7-StaticCodeAndHashes] Zero circshift in scripts/*.m, zero s70 in WE-QRTM blocks, and PRE_RUN_HASHES.txt 100% verified.
+
+========================================================================
+AUDIT_ERRORS=0
+FINAL AUDIT VERDICT: PASS (0 violations, 0 warnings)
+========================================================================
