@@ -1,0 +1,54 @@
+{
+  "note": "Read-only exploratory real Volve seismic probe blocks (ZERO training leakage; NOT ground-truth scored).",
+  "block_size_M": 8,
+  "n_samples": 256,
+  "dt_s": 0.004,
+  "probes": {
+    "T5a_Curtain_F11_1p2_2p22s": {
+      "source": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\specslope_q_volve_20261028\\cache\\inputs\\field_vsp_volve_f11_20261026\\inputs\\posthoc_curtain.mat",
+      "twt_range_s": [
+        1.2,
+        2.22
+      ],
+      "n_blocks": 12,
+      "vsp_harmonic_q_ref": 84.8273138045939,
+      "vsp_eta_ref": 11.78865574246021,
+      "prior_ref_note": "VSP F-11A measured: 78.5 (0-2.03s), 135.2 (2.05-3.50s); provisional 42-45 (<2.3s)"
+    },
+    "T5b_Curtain_F11_1p8_2p82s": {
+      "source": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\specslope_q_volve_20261028\\cache\\inputs\\field_vsp_volve_f11_20261026\\inputs\\posthoc_curtain.mat",
+      "twt_range_s": [
+        1.8,
+        2.82
+      ],
+      "n_blocks": 12,
+      "vsp_harmonic_q_ref": 115.59669694052458,
+      "vsp_eta_ref": 8.650766211032034,
+      "prior_ref_note": "VSP F-11A measured: 78.5 (<2.03s) / 135.2 (>2.05s); provisional 42/140/65"
+    },
+    "T5c_ST0202_NearStack_1p2_2p22s": {
+      "source": "c:\\Users\\qq175\\Downloads\\研究\\volve_avo_p0_redesign_20261202\\data\\raw\\seismic\\ST0202R08_regional_transect_64cmp.segy",
+      "offset_filter": "|offset| <= 1000 m",
+      "twt_range_s": [
+        1.2,
+        2.22
+      ],
+      "n_blocks": 8,
+      "vsp_harmonic_q_ref": 84.8273138045939,
+      "vsp_eta_ref": 11.78865574246021,
+      "prior_ref_note": "Compare also vs prior 64-CMP CW-BOSR Rev2: 64.6 (F-11A vel) / 90.1 (F-1A vel), A2-EB 79.2 / 120.0"
+    },
+    "T5d_ST0202_NearStack_1p8_2p82s": {
+      "source": "c:\\Users\\qq175\\Downloads\\研究\\volve_avo_p0_redesign_20261202\\data\\raw\\seismic\\ST0202R08_regional_transect_64cmp.segy",
+      "offset_filter": "|offset| <= 1000 m",
+      "twt_range_s": [
+        1.8,
+        2.82
+      ],
+      "n_blocks": 8,
+      "vsp_harmonic_q_ref": 115.59669694052458,
+      "vsp_eta_ref": 8.650766211032034,
+      "prior_ref_note": "PrSDM time gathers (residual 30-55 Hz migration stretch noted in prior report)"
+    }
+  }
+}

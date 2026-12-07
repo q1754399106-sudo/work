@@ -1,0 +1,9 @@
+﻿T1 PASS: uq_tab_rel_bent(c2=0) vs uq_tab_rel max_err = 0.000e+00
+T2 PASS: bent monotonicity, 65% cap, dispersion sign, and tau=120*t*(120) exact
+T3 PASS: m_eff=Q_res/120 exact scaling vs direct sum: rel_2m=5.673e-05, rel_3m=4.198e-06
+T4 PASS: Q_res = Inf returns bit-exact real(J0)
+T5 PASS: make_extended_xg bit-exact prefix (n=1201 -> 3291), eval drift = 0.0
+T6 PASS: sub-window prep_image bit-exact (res err=0.000e+00, ovb err=0.000e+00)
+T7 PASS: well_exclusion_mask min_d(F5)=305.93m, min_d(F14)=303.08m, kept=362/641 cols
+T8 PASS: zero circshift across 4 .m scripts
+ALL_WP2_UNIT_TESTS_PASS=1 (8/8)

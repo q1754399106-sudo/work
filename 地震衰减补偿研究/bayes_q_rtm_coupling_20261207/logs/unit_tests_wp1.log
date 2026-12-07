@@ -1,0 +1,31 @@
+﻿python.exe : test_01_kolsky_operator_and_c2_sign_and_cap (__main__.TestWP1V2.test_01_kolsky_operator_and_c2_sign_and_ca
+p) ... ok
+At line:3 char:1
++ & $py "$root\tests\test_wp1_v2.py" 2>&1 | Out-File -FilePath "$root\l ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_01_kolsky_...and_cap) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_02_analytic_backends_and_bent_sym20_parity (__main__.TestWP1V2.test_02_analytic_backends_and_bent_sym20_parity) ..
+. ok
+test_03_fix1_a0_shift_invariance_of_v2_summaries (__main__.TestWP1V2.test_03_fix1_a0_shift_invariance_of_v2_summaries)
+Multiplying Y(t) by exp(-a0*t) must leave v2 d_alpha_b & Bayes_StudentT_SR_v2 stable! ... ok
+test_04_fix2_strict_zero_dependence_on_stopband_gt_56hz (__main__.TestWP1V2.test_04_fix2_strict_zero_dependence_on_stop
+band_gt_56hz)
+Corrupting or zeroing all PSD bins above 56 Hz produces BIT-EXACT N0_w in v2! ... ok
+test_05_fix2_coherent_inband_noise_recovery (__main__.TestWP1V2.test_05_fix2_coherent_inband_noise_recovery)
+On laterally coherent signal + independent white noise (even high-cut at 60 Hz), ... ok
+test_06_bayes_studentt_quadrature_convergence (__main__.TestWP1V2.test_06_bayes_studentt_quadrature_convergence)
+51-pt adaptive uniform grid matches 201-pt reference to < 0.02 in eta_hat. ... ok
+test_07_fix3_null_gate_logic (__main__.TestWP1V2.test_07_fix3_null_gate_logic) ... ok
+test_08_mdn_analytical_gradients_1d_and_2d (__main__.TestWP1V2.test_08_mdn_analytical_gradients_1d_and_2d) ... ok
+test_09_rnpe_missing_band_exact_marginalization (__main__.TestWP1V2.test_09_rnpe_missing_band_exact_marginalization)
+Replacing masked-out NaN coordinates with 1e9 must leave RNPE output BIT-IDENTICAL. ... ok
+test_10_ast_zero_leakage_and_unseen_ood_in_simulators (__main__.TestWP1V2.test_10_ast_zero_leakage_and_unseen_ood_in_si
+mulators)
+AST static audit: simulate_clean_v2 and simulate_dr_v2 must NOT touch Volve/SEGY/VSP, ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.113s
+
+OK
