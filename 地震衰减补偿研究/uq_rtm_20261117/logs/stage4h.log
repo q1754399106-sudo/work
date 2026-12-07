@@ -1,0 +1,316 @@
+=== fld_run_h try 1 2026-11-23 12:19:22 ===
+fldh pass 1 f  4.00 Hz (1/83): 159 s
+fldh pass 1 f  4.50 Hz (2/83): 151 s
+fldh pass 1 f  5.00 Hz (3/83): 144 s
+fldh pass 1 f  5.50 Hz (4/83): 147 s
+fldh pass 1 f  6.00 Hz (5/83): 162 s
+fldh pass 1 f  6.50 Hz (6/83): 141 s
+fldh pass 1 f  7.00 Hz (7/83): 146 s
+fldh pass 1 f  7.50 Hz (8/83): 161 s
+fldh pass 1 f  8.00 Hz (9/83): 145 s
+fldh pass 1 f  8.50 Hz (10/83): 141 s
+fldh pass 1 f  9.00 Hz (11/83): 136 s
+fldh pass 1 f  9.50 Hz (12/83): 128 s
+fldh pass 1 f 10.00 Hz (13/83): 129 s
+fldh pass 1 f 10.50 Hz (14/83): 126 s
+fldh pass 1 f 11.00 Hz (15/83): 129 s
+fldh pass 1 f 11.50 Hz (16/83): 128 s
+fldh pass 1 f 12.00 Hz (17/83): 121 s
+fldh pass 1 f 12.50 Hz (18/83): 119 s
+fldh pass 1 f 13.00 Hz (19/83): 114 s
+fldh pass 1 f 13.50 Hz (20/83): 136 s
+fldh pass 1 f 14.00 Hz (21/83): 133 s
+fldh pass 1 f 14.50 Hz (22/83): 126 s
+fldh pass 1 f 15.00 Hz (23/83): 110 s
+fldh pass 1 f 15.50 Hz (24/83): 120 s
+fldh pass 1 f 16.00 Hz (25/83): 165 s
+fldh pass 1 f 16.50 Hz (26/83): 140 s
+fldh pass 1 f 17.00 Hz (27/83): 146 s
+fldh pass 1 f 17.50 Hz (28/83): 132 s
+fldh pass 1 f 18.00 Hz (29/83): 145 s
+fldh pass 1 f 18.50 Hz (30/83): 172 s
+fldh pass 1 f 19.00 Hz (31/83): 217 s
+fldh pass 1 f 19.50 Hz (32/83): 196 s
+fldh pass 1 f 20.00 Hz (33/83): 109 s
+fldh pass 1 f 20.50 Hz (34/83): 120 s
+fldh pass 1 f 21.00 Hz (35/83): 159 s
+fldh pass 1 f 21.50 Hz (36/83): 145 s
+fldh pass 1 f 22.00 Hz (37/83): 129 s
+fldh pass 1 f 22.50 Hz (38/83): 145 s
+fldh pass 1 f 23.00 Hz (39/83): 154 s
+fldh pass 1 f 23.50 Hz (40/83): 191 s
+fldh pass 1 f 24.00 Hz (41/83): 163 s
+fldh pass 1 f 24.50 Hz (42/83): 182 s
+fldh pass 1 f 25.00 Hz (43/83): 195 s
+fldh pass 1 f 25.50 Hz (44/83): 175 s
+fldh pass 1 f 26.00 Hz (45/83): 205 s
+fldh pass 1 f 26.50 Hz (46/83): 201 s
+fldh pass 1 f 27.00 Hz (47/83): 180 s
+fldh pass 1 f 27.50 Hz (48/83): 191 s
+fldh pass 1 f 28.00 Hz (49/83): 190 s
+fldh pass 1 f 28.50 Hz (50/83): 213 s
+fldh pass 1 f 29.00 Hz (51/83): 254 s
+fldh pass 1 f 29.50 Hz (52/83): 179 s
+fldh pass 1 f 30.00 Hz (53/83): 195 s
+fldh pass 1 f 30.50 Hz (54/83): 196 s
+fldh pass 1 f 31.00 Hz (55/83): 196 s
+fldh pass 1 f 31.50 Hz (56/83): 185 s
+fldh pass 1 f 32.00 Hz (57/83): 182 s
+fldh pass 1 f 32.50 Hz (58/83): 187 s
+fldh pass 1 f 33.00 Hz (59/83): 228 s
+fldh pass 1 f 33.50 Hz (60/83): 247 s
+fldh pass 1 f 34.00 Hz (61/83): 196 s
+fldh pass 1 f 34.50 Hz (62/83): 184 s
+fldh pass 1 f 35.00 Hz (63/83): 233 s
+fldh pass 1 f 35.50 Hz (64/83): 207 s
+fldh pass 1 f 36.00 Hz (65/83): 250 s
+fldh pass 1 f 36.50 Hz (66/83): 219 s
+fldh pass 1 f 37.00 Hz (67/83): 218 s
+fldh pass 1 f 37.50 Hz (68/83): 172 s
+fldh pass 1 f 38.00 Hz (69/83): 161 s
+fldh pass 1 f 38.50 Hz (70/83): 200 s
+fldh pass 1 f 39.00 Hz (71/83): 112 s
+fldh pass 1 f 39.50 Hz (72/83): 116 s
+fldh pass 1 f 40.00 Hz (73/83): 109 s
+ç³»ç»Ÿèµ„æºä¸è¶³ï¼Œæ— æ³•å®Œæˆè¯·æ±‚çš„æœåŠ¡ã€‚
+ [1450] (C:\TEMP\batserve\win64\nanomsg\src\aio\usock_win.inc:427)
+
+MATLAB is exiting because of fatal error
+ERROR: MATLAB error Exit Status: 0x00000003, abort()
+=== fld_run_h try 2 2026-11-23 15:51:12 ===
+fldh pass 1 f 39.00 Hz (71/83): 106 s
+fldh pass 1 f 39.50 Hz (72/83): 95 s
+fldh pass 1 f 40.00 Hz (73/83): 92 s
+fldh pass 1 f 40.50 Hz (74/83): 94 s
+fldh pass 1 f 41.00 Hz (75/83): 120 s
+fldh pass 1 f 41.50 Hz (76/83): 110 s
+fldh pass 1 f 42.00 Hz (77/83): 107 s
+fldh pass 1 f 42.50 Hz (78/83): 114 s
+fldh pass 1 f 43.00 Hz (79/83): 105 s
+fldh pass 1 f 43.50 Hz (80/83): 127 s
+fldh pass 1 f 44.00 Hz (81/83): 140 s
+fldh pass 1 f 44.50 Hz (82/83): 147 s
+fldh pass 1 f 45.00 Hz (83/83): 169 s
+t* fields 20/124
+t* fields 40/124
+t* fields 60/124
+t* fields 80/124
+t* fields 100/124
+t* fields 120/124
+LP cut-off 19.50 Hz
+fldh pass 2 f  4.00 Hz (1/165): 155 s
+fldh pass 2 f  4.25 Hz (2/165): 122 s
+fldh pass 2 f  4.50 Hz (3/165): 119 s
+fldh pass 2 f  4.75 Hz (4/165): 131 s
+fldh pass 2 f  5.00 Hz (5/165): 144 s
+fldh pass 2 f  5.25 Hz (6/165): 139 s
+fldh pass 2 f  5.50 Hz (7/165): 139 s
+fldh pass 2 f  5.75 Hz (8/165): 142 s
+fldh pass 2 f  6.00 Hz (9/165): 151 s
+fldh pass 2 f  6.25 Hz (10/165): 128 s
+fldh pass 2 f  6.50 Hz (11/165): 131 s
+fldh pass 2 f  6.75 Hz (12/165): 137 s
+fldh pass 2 f  7.00 Hz (13/165): 136 s
+fldh pass 2 f  7.25 Hz (14/165): 122 s
+fldh pass 2 f  7.50 Hz (15/165): 131 s
+fldh pass 2 f  7.75 Hz (16/165): 129 s
+fldh pass 2 f  8.00 Hz (17/165): 161 s
+fldh pass 2 f  8.25 Hz (18/165): 143 s
+fldh pass 2 f  8.50 Hz (19/165): 124 s
+fldh pass 2 f  8.75 Hz (20/165): 165 s
+fldh pass 2 f  9.00 Hz (21/165): 147 s
+fldh pass 2 f  9.25 Hz (22/165): 146 s
+fldh pass 2 f  9.50 Hz (23/165): 141 s
+fldh pass 2 f  9.75 Hz (24/165): 152 s
+fldh pass 2 f 10.00 Hz (25/165): 132 s
+fldh pass 2 f 10.25 Hz (26/165): 143 s
+fldh pass 2 f 10.50 Hz (27/165): 164 s
+fldh pass 2 f 10.75 Hz (28/165): 153 s
+fldh pass 2 f 11.00 Hz (29/165): 143 s
+fldh pass 2 f 11.25 Hz (30/165): 121 s
+fldh pass 2 f 11.50 Hz (31/165): 126 s
+fldh pass 2 f 11.75 Hz (32/165): 118 s
+fldh pass 2 f 12.00 Hz (33/165): 138 s
+fldh pass 2 f 12.25 Hz (34/165): 152 s
+fldh pass 2 f 12.50 Hz (35/165): 158 s
+fldh pass 2 f 12.75 Hz (36/165): 146 s
+fldh pass 2 f 13.00 Hz (37/165): 155 s
+fldh pass 2 f 13.25 Hz (38/165): 156 s
+fldh pass 2 f 13.50 Hz (39/165): 142 s
+fldh pass 2 f 13.75 Hz (40/165): 149 s
+fldh pass 2 f 14.00 Hz (41/165): 121 s
+fldh pass 2 f 14.25 Hz (42/165): 108 s
+fldh pass 2 f 14.50 Hz (43/165): 109 s
+{ÄÚ´æ²»×ã¡£
+
+³ö´í fld_run_h (µÚ 55 ĞĞ)
+ b=zeros(N,ns);b(col)=P.D(:,j);V=single(-(R\(Pp'*(L'\(U'\(Qq'*b)))))/P.dx^2);V=V(lin,:);clear L U Pp Qq R b
+                                             ^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001
+=== fld_run_h try 3 2026-11-23 18:10:43 ===
+LP cut-off 19.50 Hz
+fldh pass 2 f 14.00 Hz (41/165): 129 s
+fldh pass 2 f 14.25 Hz (42/165): 124 s
+fldh pass 2 f 14.50 Hz (43/165): 117 s
+fldh pass 2 f 14.75 Hz (44/165): 123 s
+fldh pass 2 f 15.00 Hz (45/165): 128 s
+fldh pass 2 f 15.25 Hz (46/165): 131 s
+fldh pass 2 f 15.50 Hz (47/165): 120 s
+fldh pass 2 f 15.75 Hz (48/165): 116 s
+fldh pass 2 f 16.00 Hz (49/165): 122 s
+fldh pass 2 f 16.25 Hz (50/165): 121 s
+fldh pass 2 f 16.50 Hz (51/165): 117 s
+fldh pass 2 f 16.75 Hz (52/165): 117 s
+fldh pass 2 f 17.00 Hz (53/165): 120 s
+fldh pass 2 f 17.25 Hz (54/165): 118 s
+fldh pass 2 f 17.50 Hz (55/165): 121 s
+fldh pass 2 f 17.75 Hz (56/165): 130 s
+fldh pass 2 f 18.00 Hz (57/165): 116 s
+fldh pass 2 f 18.25 Hz (58/165): 124 s
+fldh pass 2 f 18.50 Hz (59/165): 121 s
+fldh pass 2 f 18.75 Hz (60/165): 122 s
+fldh pass 2 f 19.00 Hz (61/165): 128 s
+fldh pass 2 f 19.25 Hz (62/165): 119 s
+fldh pass 2 f 19.50 Hz (63/165): 121 s
+fldh pass 2 f 19.75 Hz (64/165): 121 s
+fldh pass 2 f 20.00 Hz (65/165): 127 s
+fldh pass 2 f 20.25 Hz (66/165): 120 s
+fldh pass 2 f 20.50 Hz (67/165): 123 s
+fldh pass 2 f 20.75 Hz (68/165): 119 s
+fldh pass 2 f 21.00 Hz (69/165): 127 s
+fldh pass 2 f 21.25 Hz (70/165): 131 s
+fldh pass 2 f 21.50 Hz (71/165): 110 s
+fldh pass 2 f 21.75 Hz (72/165): 108 s
+fldh pass 2 f 22.00 Hz (73/165): 129 s
+fldh pass 2 f 22.25 Hz (74/165): 118 s
+fldh pass 2 f 22.50 Hz (75/165): 119 s
+fldh pass 2 f 22.75 Hz (76/165): 123 s
+fldh pass 2 f 23.00 Hz (77/165): 118 s
+fldh pass 2 f 23.25 Hz (78/165): 119 s
+fldh pass 2 f 23.50 Hz (79/165): 118 s
+fldh pass 2 f 23.75 Hz (80/165): 123 s
+fldh pass 2 f 24.00 Hz (81/165): 125 s
+fldh pass 2 f 24.25 Hz (82/165): 126 s
+fldh pass 2 f 24.50 Hz (83/165): 121 s
+fldh pass 2 f 24.75 Hz (84/165): 124 s
+fldh pass 2 f 25.00 Hz (85/165): 133 s
+fldh pass 2 f 25.25 Hz (86/165): 124 s
+fldh pass 2 f 25.50 Hz (87/165): 126 s
+fldh pass 2 f 25.75 Hz (88/165): 135 s
+fldh pass 2 f 26.00 Hz (89/165): 128 s
+fldh pass 2 f 26.25 Hz (90/165): 123 s
+fldh pass 2 f 26.50 Hz (91/165): 120 s
+fldh pass 2 f 26.75 Hz (92/165): 126 s
+fldh pass 2 f 27.00 Hz (93/165): 123 s
+fldh pass 2 f 27.25 Hz (94/165): 120 s
+fldh pass 2 f 27.50 Hz (95/165): 113 s
+fldh pass 2 f 27.75 Hz (96/165): 112 s
+fldh pass 2 f 28.00 Hz (97/165): 107 s
+fldh pass 2 f 28.25 Hz (98/165): 106 s
+fldh pass 2 f 28.50 Hz (99/165): 109 s
+fldh pass 2 f 28.75 Hz (100/165): 107 s
+fldh pass 2 f 29.00 Hz (101/165): 99 s
+fldh pass 2 f 29.25 Hz (102/165): 102 s
+fldh pass 2 f 29.50 Hz (103/165): 101 s
+fldh pass 2 f 29.75 Hz (104/165): 106 s
+fldh pass 2 f 30.00 Hz (105/165): 108 s
+fldh pass 2 f 30.25 Hz (106/165): 103 s
+fldh pass 2 f 30.50 Hz (107/165): 109 s
+fldh pass 2 f 30.75 Hz (108/165): 112 s
+fldh pass 2 f 31.00 Hz (109/165): 102 s
+fldh pass 2 f 31.25 Hz (110/165): 112 s
+fldh pass 2 f 31.50 Hz (111/165): 113 s
+fldh pass 2 f 31.75 Hz (112/165): 103 s
+fldh pass 2 f 32.00 Hz (113/165): 107 s
+fldh pass 2 f 32.25 Hz (114/165): 108 s
+fldh pass 2 f 32.50 Hz (115/165): 107 s
+fldh pass 2 f 32.75 Hz (116/165): 106 s
+fldh pass 2 f 33.00 Hz (117/165): 106 s
+fldh pass 2 f 33.25 Hz (118/165): 112 s
+fldh pass 2 f 33.50 Hz (119/165): 106 s
+fldh pass 2 f 33.75 Hz (120/165): 105 s
+fldh pass 2 f 34.00 Hz (121/165): 104 s
+fldh pass 2 f 34.25 Hz (122/165): 111 s
+fldh pass 2 f 34.50 Hz (123/165): 131 s
+fldh pass 2 f 34.75 Hz (124/165): 120 s
+fldh pass 2 f 35.00 Hz (125/165): 128 s
+fldh pass 2 f 35.25 Hz (126/165): 125 s
+fldh pass 2 f 35.50 Hz (127/165): 116 s
+fldh pass 2 f 35.75 Hz (128/165): 119 s
+fldh pass 2 f 36.00 Hz (129/165): 119 s
+fldh pass 2 f 36.25 Hz (130/165): 125 s
+fldh pass 2 f 36.50 Hz (131/165): 124 s
+fldh pass 2 f 36.75 Hz (132/165): 121 s
+fldh pass 2 f 37.00 Hz (133/165): 121 s
+fldh pass 2 f 37.25 Hz (134/165): 115 s
+fldh pass 2 f 37.50 Hz (135/165): 124 s
+fldh pass 2 f 37.75 Hz (136/165): 125 s
+fldh pass 2 f 38.00 Hz (137/165): 127 s
+fldh pass 2 f 38.25 Hz (138/165): 125 s
+fldh pass 2 f 38.50 Hz (139/165): 125 s
+fldh pass 2 f 38.75 Hz (140/165): 134 s
+fldh pass 2 f 39.00 Hz (141/165): 127 s
+fldh pass 2 f 39.25 Hz (142/165): 120 s
+fldh pass 2 f 39.50 Hz (143/165): 123 s
+fldh pass 2 f 39.75 Hz (144/165): 123 s
+fldh pass 2 f 40.00 Hz (145/165): 115 s
+fldh pass 2 f 40.25 Hz (146/165): 117 s
+fldh pass 2 f 40.50 Hz (147/165): 127 s
+fldh pass 2 f 40.75 Hz (148/165): 120 s
+fldh pass 2 f 41.00 Hz (149/165): 116 s
+fldh pass 2 f 41.25 Hz (150/165): 129 s
+fldh pass 2 f 41.50 Hz (151/165): 121 s
+fldh pass 2 f 41.75 Hz (152/165): 123 s
+fldh pass 2 f 42.00 Hz (153/165): 116 s
+fldh pass 2 f 42.25 Hz (154/165): 117 s
+fldh pass 2 f 42.50 Hz (155/165): 132 s
+fldh pass 2 f 42.75 Hz (156/165): 114 s
+fldh pass 2 f 43.00 Hz (157/165): 117 s
+fldh pass 2 f 43.25 Hz (158/165): 135 s
+fldh pass 2 f 43.50 Hz (159/165): 120 s
+fldh pass 2 f 43.75 Hz (160/165): 138 s
+fldh pass 2 f 44.00 Hz (161/165): 135 s
+fldh pass 2 f 44.25 Hz (162/165): 128 s
+fldh pass 2 f 44.50 Hz (163/165): 130 s
+fldh pass 2 f 44.75 Hz (164/165): 131 s
+fldh pass 2 f 45.00 Hz (165/165): 149 s
+v_r 3834 m/s, fixed band 4.2-20.9 cycles/km, R0 band 3.8-20.0
+R0     fix F5 0.474 | F14 0.103 || r0 F5 0.493
+PH     fix F5 [0.444 0.48 0.501 0.506 0.495] | F14 [0.291 0.204 0.201 0.188 0.171] || r0 F5 [0.47 0.499 0.528 0.529 0.516]
+IQ30   fix F5 [0.281 0.304 0.345 0.367 0.375] | F14 [0.539 0.338 0.348 0.361 0.387] || r0 F5 [0.28 0.337 0.377 0.395 0.398]
+IQ70   fix F5 [0.221 0.307 0.342 0.365 0.373] | F14 [0.342 0.366 0.368 0.363 0.39] || r0 F5 [0.253 0.343 0.375 0.393 0.397]
+LP     fix F5 [0.443 0.455 0.456 0.457 0.454] | F14 [0.305 0.302 0.27 0.226 0.189] || r0 F5 [0.449 0.456 0.459 0.455 0.453]
+W0     fix F5 [0.227 0.329 0.367 0.396 0.414] | F14 [0.312 0.323 0.298 0.248 0.2] || r0 F5 [0.236 0.345 0.384 0.412 0.43]
+UQW0   fix F5 [0.314 0.393 0.414 0.428 0.434] | F14 [0.378 0.304 0.26 0.21 0.169] || r0 F5 [0.335 0.411 0.43 0.442 0.449]
+W1     fix F5 [0.199 0.33 0.384 0.419 0.43] | F14 [0.3 0.247 0.227 0.204 0.188] || r0 F5 [0.211 0.352 0.407 0.44 0.454]
+UQW1   fix F5 [0.372 0.455 0.477 0.484 0.479] | F14 [0.328 0.237 0.206 0.182 0.17] || r0 F5 [0.394 0.481 0.502 0.506 0.498]
+W1b    fix F5 [0.29 0.446 0.495 0.509 0.502] | F14 [0.124 0.115 0.125 0.133 0.138] || r0 F5 [0.281 0.461 0.515 0.53 0.521]
+UQW1b  fix F5 [0.494 0.531 0.538 0.531 0.516] | F14 [0.19 0.159 0.15 0.145 0.143] || r0 F5 [0.521 0.558 0.563 0.554 0.537]
+
+ans = 
+
+  °üº¬ÒÔÏÂ×Ö¶ÎµÄ struct:
+
+             v_r: 3.8345e+03
+            kfix: [4.1727 20.8633]
+              R0: [1x1 struct]
+              kz: [0 0.3125 0.6250 0.9375 1.2500 1.5625 1.8750 2.1875 2.5000 2.8125 3.1250 3.4375 3.7500 4.0625 4.3750 4.6875 5 5.3125 5.6250 5.9375 6.2500 ... ] (1x257 double)
+              PH: [1x1 struct]
+            IQ30: [1x1 struct]
+            IQ70: [1x1 struct]
+              LP: [1x1 struct]
+              W0: [1x1 struct]
+            UQW0: [1x1 struct]
+              W1: [1x1 struct]
+            UQW1: [1x1 struct]
+             W1b: [1x1 struct]
+           UQW1b: [1x1 struct]
+         snr_med: [6.1723 6.6964 7.3765 5.1896 4.4426 3.6803 3.3474 3.3603 3.3363 3.4261 3.7603 4.0784 4.6433 4.6538 4.6923 5.1263 5.8887 6.1674 6.7408 6.5031 ... ] (1x165 single)
+    snr_med_b300: [3.3635 3.5734 3.7846 3.6921 3.5860 3.9494 4.4857 4.2950 4.3211 4.3217 4.3348 4.5342 4.8105 4.6869 4.7700 4.6591 4.5775 4.3968 4.5021 4.3617 ... ] (1x165 single)
+               f: [4 4.2500 4.5000 4.7500 5 5.2500 5.5000 5.7500 6 6.2500 6.5000 6.7500 7 7.2500 7.5000 7.7500 8 8.2500 8.5000 8.7500 9 9.2500 9.5000 9.7500 ... ] (1x165 double)
+            fcut: 19.5000
+               m: [0.6000 0.8500 1 1.2000 1.4000]
+         methods: {'R0'  'PH'  'IQ30'  'IQ70'  'LP'  'W0'  'UQW0'  'W1'  'UQW1'  'W1b'  'UQW1b'}
+
+=== stage 4h done 2026-11-23 22:21:02 ===
