@@ -1,0 +1,5 @@
+  [T1 PASS] 2-moment cached vs uncached BIT-EXACT: non_bent=0.000e+00, bent=0.000e+00
+  [T2 PASS] 3-moment cached vs uncached BIT-EXACT: nb=0.000e+00, bent=0.000e+00, ph=0.000e+00
+  [T3 PASS] Q=Inf exact real(J0) err=0.000e+00 | xg_ext prefix bit-exact=1
+  [T4 PASS] Static scan: 0 circshift across 3 scripts
+ALL_WP2_V3_UNIT_TESTS_PASS=true

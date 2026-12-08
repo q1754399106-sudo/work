@@ -1,0 +1,18 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\qq175\Downloads\研究\volve_avo_well_tie_20261128\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\qq175\Downloads\研究
+collecting ... collected 10 items
+
+rnpe_bayesq_v3_closure_20261208/tests/test_v3_suite.py::test_01_ast_zero_leakage_and_unseen_ood PASSED [ 10%]
+rnpe_bayesq_v3_closure_20261208/tests/test_v3_suite.py::test_02_amplitude_scale_invariance PASSED [ 20%]
+rnpe_bayesq_v3_closure_20261208/tests/test_v3_suite.py::test_03_noise_v3_fixes_highq_unattenuated_bias PASSED [ 30%]
+rnpe_bayesq_v3_closure_20261208/tests/test_v3_suite.py::test_04_noise_v3_highcut_cliff_and_stopband_invariance PASSED [ 40%]
+rnpe_bayesq_v3_closure_20261208/tests/test_v3_suite.py::test_05_noise_v3_highcut_plus_qinf_tail_fit PASSED [ 50%]
+rnpe_bayesq_v3_closure_20261208/tests/test_v3_suite.py::test_06_dip_invariant_coherent_noise_branch PASSED [ 60%]
+rnpe_bayesq_v3_closure_20261208/tests/test_v3_suite.py::test_07_vectorized_bayes_exact_parity_with_v2_scalar PASSED [ 70%]
+rnpe_bayesq_v3_closure_20261208/tests/test_v3_suite.py::test_08_spike_slab_a0_handles_zero_and_large_shift PASSED [ 80%]
+rnpe_bayesq_v3_closure_20261208/tests/test_v3_suite.py::test_09_ramp75_92_gate_and_2d_se_floor_scaling PASSED [ 90%]
+rnpe_bayesq_v3_closure_20261208/tests/test_v3_suite.py::test_10_prerun_hashes_match_if_locked PASSED [100%]
+
+============================= 10 passed in 7.00s ==============================
