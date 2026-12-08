@@ -1,0 +1,98 @@
+{
+  "tests": {
+    "T1_uq_tab_rel_and_M6_mean_unbiased": {
+      "pass": true,
+      "max_H20_det": 9.999904582970732,
+      "mono_alpha": true,
+      "max_ratio_median_unbiased": 1.0229763571432577,
+      "max_ratio_mean_unbiased": 0.99999999999999989
+    },
+    "T2_moment_zero_spread_exact": {
+      "pass": true,
+      "rel_diff_2_vs_3": 0,
+      "rel_err_vs_exact": 1.387679323428811E-6
+    },
+    "T3_laplacian_cos2_and_batch": {
+      "pass": true,
+      "gain_th0": 1.0056981042625048,
+      "gain_th60": 0.25024403096425407,
+      "batch_max_diff": 4.4408920985006262E-16
+    },
+    "T4_soft_dip_shrinkage": {
+      "pass": true,
+      "ratio_2deg_lowcoh": 0.0094117647058823539,
+      "ratio_30deg_highcoh": 0.84258298755186711
+    },
+    "T5_weighted_median": {
+      "pass": true,
+      "val": 11
+    },
+    "T6_fixed_20deg_dip_wrapfree_welltie": {
+      "pass": true,
+      "cc_dip": 0.99985946061384157,
+      "lag_vert_m": -15,
+      "lag_trunc_alongwell_m": -17.5,
+      "bot_spike_diff": 0
+    },
+    "T7_prep_image_finite_support": {
+      "pass": true,
+      "support_m": 125
+    },
+    "T8_4sls_cfl_all_8_models": {
+      "pass": true,
+      "worst_cfl": 0.76117430703778577,
+      "n_mech_4": true,
+      "by_model": {
+        "S1_Chimney_Base": 0.557734725572661,
+        "S2_StrongGrad_SteepDip": 0.69754267634287082,
+        "S3_SharpQ_Multipath": 0.58715225336096322,
+        "S4_NonScalar_SpatialQ": 0.557734725572661,
+        "S5_FD_GSLS_NoInvCrime": 0.5613557728664057,
+        "S6_VolveTwin_ChalkGrad": 0.70638075678449819,
+        "Marm2_ScalarQ": 0.76117430703778577,
+        "Marm2_SpatialQErr": 0.76117430703778577
+      }
+    },
+    "T9_gain_s_exact": {
+      "pass": true,
+      "max_dB_err": 1.4210854715202004E-14
+    },
+    "T10_zero_circshift_code": {
+      "pass": true,
+      "hits": []
+    },
+    "T11_bent_v2_table_vs_exact_rk2": {
+      "pass": true,
+      "med_dxmir_m": 0.110076904296875,
+      "med_dw": 0,
+      "med_dtstar_ms": 1.7371348803862929E-6
+    },
+    "T12_moment_accuracy_at_s20_knee": {
+      "pass": true,
+      "rel_L2_2mom": 0.0016711169702253237,
+      "rel_L2_3mom": 8.6226707881529108E-5
+    },
+    "T13_blind_q_eff_recovery": {
+      "pass": true,
+      "max_clean_rel_err": 7.5791225147744025E-16,
+      "outlier_ols_Q": 375.90754331980452,
+      "outlier_huber_Q": 250.00005122560131
+    },
+    "T14_factored_eikonal_tstar_analytic": {
+      "pass": true,
+      "max_rel_err_T": 3.1540426835941951E-16,
+      "max_rel_err_ts": 2.42861286636753E-14
+    },
+    "T15_fd2d_visco_gpu_cpu_ext_parity": {
+      "pass": true,
+      "has_gpu": true,
+      "rel_L2_gpu_vs_cpu": 2.5293370128221217E-7,
+      "rel_L2_cpu_vs_ext": 0
+    }
+  },
+  "summary": {
+    "passed": 15,
+    "total": 15,
+    "all_pass": true
+  }
+}

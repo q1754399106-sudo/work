@@ -1,0 +1,144 @@
+{
+  "gates": {
+    "P2_G0_Integrity_SelfTests_And_4SLS": {
+      "pass": true,
+      "selftests": {
+        "passed": 15,
+        "total": 15,
+        "all_pass": true
+      },
+      "hashes": {
+        "matched": 13,
+        "bad": []
+      },
+      "circshift_hits": [],
+      "we_s70_removed_8of8": true,
+      "solver_label_4sls_8of8": true,
+      "all_finite": true
+    },
+    "P2_G1_Fair_W1b20_Cap_Ablation": {
+      "pass": true,
+      "wins_over_W1b20": 6,
+      "delta_m_lo_vs_W1b20": {
+        "S1_Chimney_Base": 0.001457,
+        "S2_StrongGrad_SteepDip": 0.006261,
+        "S3_SharpQ_Multipath": 0.011519,
+        "S4_NonScalar_SpatialQ": 0.013944,
+        "S5_FD_GSLS_NoInvCrime": 0.002798,
+        "S6_VolveTwin_ChalkGrad": 0.011251
+      },
+      "s20_cap_share_of_total_gain": {
+        "S1_Chimney_Base": 0.9877,
+        "S2_StrongGrad_SteepDip": 0.8624,
+        "S3_SharpQ_Multipath": 0.851,
+        "S4_NonScalar_SpatialQ": 0.8119,
+        "S5_FD_GSLS_NoInvCrime": 0.9695,
+        "S6_VolveTwin_ChalkGrad": 0.7103
+      }
+    },
+    "P2_G2_Orthogonal_DipCone_Ablation_S2": {
+      "pass": false,
+      "both_symmetric_pairs_pass": false,
+      "NoCone_delta_E1_mean": -0.002932,
+      "NoCone_delta_Eamp_sig_m1": 0.009614,
+      "Cone18_delta_E1_mean": -0.010895,
+      "Cone18_delta_Eamp_sig_m1": 0.034074
+    },
+    "P2_G3_FreqNormLap_IndependentDip_Robustness": {
+      "pass": true,
+      "independent_nolap_dip_6of6": true,
+      "S6_E1_gain_lap_minus_nolap": 0.278738,
+      "S6_abs_EBv2_log2err": 0.6465,
+      "S1_S5_E1_diff_lap_minus_nolap": {
+        "S1_Chimney_Base": -0.029938,
+        "S2_StrongGrad_SteepDip": -0.022848,
+        "S3_SharpQ_Multipath": -0.037783,
+        "S4_NonScalar_SpatialQ": -0.026778,
+        "S5_FD_GSLS_NoInvCrime": 0.012316
+      },
+      "S1_S5_abs_EBv2_log2err": {
+        "S1_Chimney_Base": 0.1389,
+        "S2_StrongGrad_SteepDip": 0.3859,
+        "S3_SharpQ_Multipath": 0.0216,
+        "S4_NonScalar_SpatialQ": 0.0378,
+        "S5_FD_GSLS_NoInvCrime": 0.131
+      }
+    },
+    "P2_G4_Pareto_Frontier_NoiseUnbiased_Eamp": {
+      "pass": true,
+      "models_with_ge20pct_Eamp_sig_reduction": 6,
+      "Eamp_sig_m1_reduction_frac": {
+        "S1_Chimney_Base": 0.2813,
+        "S2_StrongGrad_SteepDip": 0.2312,
+        "S3_SharpQ_Multipath": 0.3014,
+        "S4_NonScalar_SpatialQ": 0.4324,
+        "S5_FD_GSLS_NoInvCrime": 0.388,
+        "S6_VolveTwin_ChalkGrad": 0.2983
+      },
+      "S4_UQW1b_minus_WE15_W1b_oracle_m_lo": -0.002151,
+      "S4_UQW1b_minus_WE15_W1b_blind_m_lo": 0.000147
+    },
+    "P2_G5_Volve25_Blind_Qeff_Closure": {
+      "pass": true,
+      "Q_eff_ols": 296.3,
+      "full_G_HF_UQWSym20": 1.2946,
+      "full_flatten_frac": 0.9212,
+      "cv8_G_HF_UQWSym20": 1.3007,
+      "cv8_flatten_frac": 0.9305
+    },
+    "P2_G6_Volve45_248_True2D_FullDepth_IndepSH": {
+      "pass": true,
+      "neff_sb2_over_str": 1.0305,
+      "ovb_clip_sb2": 0,
+      "Smile_Frac_sb2_Q120_m1": 0.026883,
+      "indep_paired_hf_m06_UQW1b": 0.889548,
+      "indep_paired_hf_m06_UQWSym20": 0.885627,
+      "indep_paired_hf_m06_W1b20": 0.873373,
+      "indep_paired_hf_m06_W1b": 0.86325,
+      "indep_paired_hf_m06_IQ70": 0.837797,
+      "cv_P1_to_P2_Q_ols": 495.29,
+      "cv_P1_to_P2_flatten_frac": 0.8375,
+      "cv_P1_to_P2_G_HF": 1.2725
+    },
+    "P2_G7_Volve45_Legacy_Smile_ZeroDrift": {
+      "pass": false,
+      "max_diff_exact_fwd": 4.9210535080917994e-08,
+      "max_diff_central_diff": 6.983406759086819e-06,
+      "DSA_R0_Eq_diff": 6.938893903907228e-18
+    },
+    "P2_G8_Marmousi2_4SLS_MultiSeed": {
+      "pass": true,
+      "models": {
+        "Marm2_ScalarQ": {
+          "pass": true,
+          "RAW_R0_SNR_dB": 4.196,
+          "WE15_rel_L2_m_lo": 0.9999,
+          "Eamp_sig_m1_reduction_vs_UQW1b": 0.2112,
+          "delta_m_lo_vs_W1b": 0.179395,
+          "delta_m_lo_vs_W1b20": 0.002287,
+          "delta_m_lo_vs_WE15_W1b_oracle": 0.181559,
+          "lu_speedup_all_m": 15
+        },
+        "Marm2_SpatialQErr": {
+          "pass": true,
+          "RAW_R0_SNR_dB": 4.202,
+          "WE15_rel_L2_m_lo": 0.995,
+          "Eamp_sig_m1_reduction_vs_UQW1b": 0.3628,
+          "delta_m_lo_vs_W1b": 0.079788,
+          "delta_m_lo_vs_W1b20": 0.000601,
+          "delta_m_lo_vs_WE15_W1b_oracle": 0.068424,
+          "lu_speedup_all_m": 9
+        }
+      }
+    }
+  },
+  "summary": {
+    "passed": 7,
+    "total": 9,
+    "all_pass": false,
+    "failed_gates": [
+      "P2_G2_Orthogonal_DipCone_Ablation_S2",
+      "P2_G7_Volve45_Legacy_Smile_ZeroDrift"
+    ]
+  }
+}
