@@ -1,0 +1,386 @@
+{
+  "viking_sha256_verified": {
+    "seismic.segy": {
+      "path": "D:\\tmp_uqrtm_p3_field_20261209\\viking_line12\\seismic.segy",
+      "bytes": 749552400,
+      "sha256": "64cbb49796b940717c57cddf5c7e0130b56df7061009a770565bdd0978cfccf3",
+      "expected": "64cbb49796b940717c57cddf5c7e0130b56df7061009a770565bdd0978cfccf3",
+      "ok": true
+    },
+    "derived/viking_initial_vp_12.5m.npy": {
+      "path": "D:\\tmp_uqrtm_p3_field_20261209\\viking_line12\\derived\\viking_initial_vp_12.5m.npy",
+      "bytes": 5849728,
+      "sha256": "ffaa4bb07d9a91fe475e4ecee5232a9b977a1f57d5966e2aaee55e069aa2dea6",
+      "expected": "ffaa4bb07d9a91fe475e4ecee5232a9b977a1f57d5966e2aaee55e069aa2dea6",
+      "ok": true
+    },
+    "mobil_wellogs.tar": {
+      "path": "D:\\tmp_uqrtm_p3_field_20261209\\viking_line12\\mobil_wellogs.tar",
+      "bytes": 4998144,
+      "sha256": "2743282ee10b89d82b6ec96f8fe38f1e23e11928213e54fbddaf2abefd28a176",
+      "expected": "2743282ee10b89d82b6ec96f8fe38f1e23e11928213e54fbddaf2abefd28a176",
+      "ok": true
+    },
+    "FarField.dat": {
+      "path": "D:\\tmp_uqrtm_p3_field_20261209\\viking_line12\\FarField.dat",
+      "bytes": 8500,
+      "sha256": "ed57339125285905933984a4518ada58ad41b0697d2cdc43c1bf48412144a1df",
+      "expected": "ed57339125285905933984a4518ada58ad41b0697d2cdc43c1bf48412144a1df",
+      "ok": true
+    }
+  },
+  "all_sha256_exact": true,
+  "viking_disjointness": {
+    "w4_box_x_m": [
+      8700.0,
+      14700.0
+    ],
+    "w5_box_x_m": [
+      18250.0,
+      24250.0
+    ],
+    "domain_gap_m": 3550.0,
+    "well_separation_m": 9550.0,
+    "w4_fldr_range": [
+      289,
+      452
+    ],
+    "w5_fldr_range": [
+      668,
+      831
+    ],
+    "shared_shots": 0,
+    "w4_cdp_range": [
+      640,
+      1034
+    ],
+    "w5_cdp_range": [
+      1404,
+      1798
+    ]
+  },
+  "volve5065_summary": {
+    "dataset": "volve_seq079_dline5065_4_25hz",
+    "acquisition_geometry": "stationary_obc_parallel_swath_cable",
+    "sline": 5079,
+    "dline": 5065,
+    "dx": 10.0,
+    "xmin": -3600.0,
+    "xmax": 2600.0,
+    "zmax": 3500.0,
+    "npml": 25,
+    "nxi": 621,
+    "nzi": 351,
+    "nx": 671,
+    "nz": 401,
+    "nt": 1001,
+    "dt": 0.004,
+    "t_wrap_s": 4.0,
+    "ppw_water_fmax": 5.920000022854012,
+    "nshot": 248,
+    "ntrace": 118296,
+    "src_x_range_m": [
+      -3597.9078859408023,
+      2571.4798704720565
+    ],
+    "rec_x_range_m": [
+      -3426.9670276587744,
+      2555.313151511412
+    ],
+    "src_cross_m": [
+      89.85859577699479,
+      62.60552295625325,
+      117.4195712229731
+    ],
+    "rec_cross_m": [
+      -250.65648120415938,
+      -259.0420239261108,
+      -225.981391805045
+    ],
+    "midpoint_cross_m": -80.3989427135823,
+    "lateral_rec_shift_vs_5081_m": 398.1564812041594,
+    "lateral_mid_shift_vs_5081_m": 199.0989427135823,
+    "swath_crossline_offset_dy_m": 340.51507698115415,
+    "moveout_3d_2d_m_at_1200_2800": [
+      12.01799879905684,
+      5.171586447586833
+    ],
+    "vel_inlines": [
+      5071,
+      5073
+    ],
+    "vel_inline_cl_m": [
+      -119.00443104227583,
+      -69.00296590290115
+    ],
+    "vel_interp_wt": 0.7720871422684141,
+    "water_depth_m": [
+      84,
+      99
+    ],
+    "z_rec_nom_m": 90.0,
+    "vp_top": 1480.000005713503,
+    "vp_range": [
+      1480.000005713503,
+      4839.9071120090475
+    ],
+    "q0_nominal": 120.0,
+    "elapsed_s": 31.977787494659424
+  },
+  "viking_w4_summary": {
+    "dataset": "viking_w4",
+    "acquisition_geometry": "moving_end_on_towed_marine_streamer",
+    "well_name": "Well_4",
+    "well_x_m": 11706.0,
+    "well_cmp": 808,
+    "dx": 8.0,
+    "xmin": 8700.0,
+    "xmax": 14700.0,
+    "zmax": 3400.0,
+    "npml": 24,
+    "nxi": 751,
+    "nzi": 426,
+    "nx": 799,
+    "nz": 474,
+    "nt": 1001,
+    "dt": 0.004,
+    "t_wrap_s": 4.0,
+    "ppw_water_fmax": 5.305714285714285,
+    "water_alias_angle_deg_at_fmax": 58.09377675630484,
+    "alias_free_fmax_at_32deg_hz": 56.06891842853339,
+    "nshot": 164,
+    "ntrace": 18027,
+    "fldr_range": [
+      289,
+      452
+    ],
+    "cdp_range": [
+      640,
+      1034
+    ],
+    "src_x_range_m": [
+      10512.0,
+      14662.0
+    ],
+    "rec_x_range_m": [
+      8700.0,
+      14400.0
+    ],
+    "offset_range_m": [
+      -3237.0,
+      -262.0
+    ],
+    "mute_policy": "raised_cosine_top_mute [t_wb-0.12s, t_wb-0.04s] + bottom_taper [3.65s, 4.00s]",
+    "muted_energy_frac_mean": 0.004595866407163185,
+    "water_depth_m": [
+      350,
+      350
+    ],
+    "z_rec_nom_m": 8.0,
+    "vp_top": 1485.6,
+    "vp_range": [
+      1485.6,
+      4087.8099112821
+    ],
+    "q0_nominal": 100.0,
+    "attribution": "Keys & Foster (1998, SEG Open File Publ. 4, doi:10.1190/1.9781560802082.ch1, Public Domain); starting Vp: Wang (2026, CC BY 4.0)",
+    "elapsed_s": 2.3861351013183594
+  },
+  "viking_w5_summary": {
+    "dataset": "viking_w5",
+    "acquisition_geometry": "moving_end_on_towed_marine_streamer",
+    "well_name": "Well_5",
+    "well_x_m": 21256.0,
+    "well_cmp": 1572,
+    "dx": 8.0,
+    "xmin": 18250.0,
+    "xmax": 24250.0,
+    "zmax": 3880.0,
+    "npml": 24,
+    "nxi": 751,
+    "nzi": 486,
+    "nx": 799,
+    "nz": 534,
+    "nt": 1001,
+    "dt": 0.004,
+    "t_wrap_s": 4.0,
+    "ppw_water_fmax": 5.305714285714285,
+    "water_alias_angle_deg_at_fmax": 58.09377675630484,
+    "alias_free_fmax_at_32deg_hz": 56.06891842853339,
+    "nshot": 164,
+    "ntrace": 18027,
+    "fldr_range": [
+      668,
+      831
+    ],
+    "cdp_range": [
+      1404,
+      1798
+    ],
+    "src_x_range_m": [
+      20062.0,
+      24212.0
+    ],
+    "rec_x_range_m": [
+      18250.0,
+      23950.0
+    ],
+    "offset_range_m": [
+      -3237.0,
+      -262.0
+    ],
+    "mute_policy": "raised_cosine_top_mute [t_wb-0.12s, t_wb-0.04s] + bottom_taper [3.65s, 4.00s]",
+    "muted_energy_frac_mean": 0.01081531722963971,
+    "water_depth_m": [
+      350,
+      350
+    ],
+    "z_rec_nom_m": 8.0,
+    "vp_top": 1485.6,
+    "vp_range": [
+      1485.6,
+      4415.832396048776
+    ],
+    "q0_nominal": 100.0,
+    "attribution": "Keys & Foster (1998, SEG Open File Publ. 4, doi:10.1190/1.9781560802082.ch1, Public Domain); starting Vp: Wang (2026, CC BY 4.0)",
+    "elapsed_s": 2.2725658416748047
+  },
+  "volve_f11a_wells": {
+    "F-11A_full": {
+      "name": "F-11A_full",
+      "n": 65,
+      "dz_m": 10.0,
+      "z": [
+        2400.0,
+        3040.0
+      ],
+      "s": [
+        -106.63181422230261,
+        338.1053825723529
+      ],
+      "cross": [
+        -39.50258679640652,
+        732.6060703203982
+      ],
+      "abs_dCL_5081_med": 286.60383658680786,
+      "abs_dCL_5081_min": 4.707286610436682,
+      "abs_dCL_5065_med": 485.7038365868078,
+      "abs_dCL_5065_min": 40.89741320359349,
+      "vp": [
+        2403.273750857468,
+        5733.095081350513
+      ],
+      "source": "15_9_F_11A_NPD7079.las + 15_9_F_11A_survey.csv (Equinor Open Data License)"
+    },
+    "F-11A_near5081": {
+      "name": "F-11A_near5081",
+      "n": 31,
+      "dz_m": 10.0,
+      "z": [
+        2400.0,
+        2700.0
+      ],
+      "s": [
+        77.94892059468995,
+        338.1053825723529
+      ],
+      "cross": [
+        -39.50258679640652,
+        349.3851807968349
+      ],
+      "abs_dCL_5081_med": 98.19817281737481,
+      "abs_dCL_5081_min": 4.707286610436682,
+      "abs_dCL_5065_med": 138.23332055970863,
+      "abs_dCL_5065_min": 40.89741320359349,
+      "vp": [
+        2403.273750857468,
+        5733.095081350513
+      ],
+      "source": "15_9_F_11A_NPD7079.las + 15_9_F_11A_survey.csv (Equinor Open Data License)"
+    },
+    "F-11A_near5065": {
+      "name": "F-11A_near5065",
+      "n": 24,
+      "dz_m": 10.0,
+      "z": [
+        2400.0,
+        2630.0
+      ],
+      "s": [
+        185.00142054023829,
+        338.1053825723529
+      ],
+      "cross": [
+        -39.50258679640652,
+        152.9239660097362
+      ],
+      "abs_dCL_5081_med": 90.84995862468674,
+      "abs_dCL_5081_min": 4.707286610436682,
+      "abs_dCL_5065_med": 108.25004137531329,
+      "abs_dCL_5065_min": 40.89741320359349,
+      "vp": [
+        2403.273750857468,
+        5733.095081350513
+      ],
+      "source": "15_9_F_11A_NPD7079.las + 15_9_F_11A_survey.csv (Equinor Open Data License)"
+    }
+  },
+  "viking_wells": {
+    "VG4_full": {
+      "name": "VG4_full",
+      "n": 263,
+      "dz_m": 8.0,
+      "x_m": 11706.0,
+      "z": [
+        1016.0,
+        3112.0
+      ],
+      "note": "Well 4 (CDP 808) continuous VELC*RHOB 1012-3114 m"
+    },
+    "VG4_res": {
+      "name": "VG4_res",
+      "n": 114,
+      "dz_m": 8.0,
+      "x_m": 11706.0,
+      "z": [
+        2208.0,
+        3112.0
+      ],
+      "note": "Well 4 (CDP 808) target window 2200-3114 m"
+    },
+    "VG5_deepAI": {
+      "name": "VG5_deepAI",
+      "n": 72,
+      "dz_m": 8.0,
+      "x_m": 21256.0,
+      "z": [
+        3192.0,
+        3760.0
+      ],
+      "note": "Well 5 (CDP 1572) full VELC*RHOB 3184-3762 m (RHOB+VELC joint valid zone)"
+    },
+    "VG5_upperVP": {
+      "name": "VG5_upperVP",
+      "n": 210,
+      "dz_m": 8.0,
+      "x_m": 21256.0,
+      "z": [
+        1000.0,
+        2672.0
+      ],
+      "note": "Well 5 (CDP 1572) upper VELC-only (const rho=2200) 1000-2675 m"
+    },
+    "VG5_blk": {
+      "name": "VG5_blk",
+      "n": 340,
+      "dz_m": 8.0,
+      "x_m": 21256.0,
+      "z": [
+        1000.0,
+        3712.0
+      ],
+      "note": "Well 5 50-layer blocked log (reference only)"
+    }
+  },
+  "elapsed_s": 38.83837032318115
+}

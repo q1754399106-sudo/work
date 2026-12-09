@@ -1,0 +1,43 @@
+{
+  "n_total": 7,
+  "n_pass": 7,
+  "n_failed": 0,
+  "all_pass": true,
+  "tests": [
+    {
+      "name": "T1_EndOn_RecExt_Eliminates_Clamping",
+      "pass": true,
+      "detail": "dw=0.00e+00 err_ext=5.13e-04 err_unext=0.038"
+    },
+    {
+      "name": "T2_EndOn_RecExt_BentV2_Exact",
+      "pass": true,
+      "detail": "dwb=0.00e+00 errb_ext=4.97e-04 errb_unext=0.038"
+    },
+    {
+      "name": "T3_Cone18_Monotonic_Weight_Envelope",
+      "pass": true,
+      "detail": "min(w_c18-w_nc)=0.00e+00 max=1.000"
+    },
+    {
+      "name": "T4_3Moment_Taylor_MoreAccurate_Than_2Moment",
+      "pass": true,
+      "detail": "rel_err_2m=8.32e-04 rel_err_3m=4.34e-05"
+    },
+    {
+      "name": "T5_WeightedMedian_Rejects_FloorOutliers",
+      "pass": true,
+      "detail": "wmed=0.00500 unwmed=0.05000"
+    },
+    {
+      "name": "T6_Viking_TopMute_Geometry_Safe",
+      "pass": true,
+      "detail": "min_margin_dir_near=0.050s min_margin_ref1k=0.120s"
+    },
+    {
+      "name": "T7_WellTie_Exact_Lag_Recovery",
+      "pass": true,
+      "detail": "lag=24.0 (want 24.0) cc=0.99361 trunc=0.99321"
+    }
+  ]
+}
