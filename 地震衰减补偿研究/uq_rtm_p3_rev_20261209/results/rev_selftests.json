@@ -1,0 +1,38 @@
+{
+  "n_total": 6,
+  "n_pass": 6,
+  "n_failed": 0,
+  "all_pass": true,
+  "tests": [
+    {
+      "name": "RT1_MaskedBoxPow_ZeroCrossBoundaryLeak",
+      "pass": true,
+      "detail": "err_tr2te=0.00e+00 err_te2tr=0.00e+00"
+    },
+    {
+      "name": "RT2_UnclampedInvQ_And_IDRule_v1",
+      "pass": true,
+      "detail": "max_eta_err=6.94e-18 good=1 zeroCI=0 neg=0 bnd=0"
+    },
+    {
+      "name": "RT3_AlphaDegeneracyAtSig0_And_LognormMean",
+      "pass": true,
+      "detail": "max_dA=0.00e+00 E_med=1.105065 E_mu=1.000000"
+    },
+    {
+      "name": "RT4_NeweyWest_HC1Parity_And_ARInflation",
+      "pass": true,
+      "detail": "rel_diff_HC1_L0=2.20e-16 ratio_L6_over_OLS=1.696"
+    },
+    {
+      "name": "RT5_MBB_Reproducible_And_AutocorrWidening",
+      "pass": true,
+      "detail": "se_blk6=0.1154 se_iid=0.0628"
+    },
+    {
+      "name": "RT6_HorizonDepthError_SubsampleRecovery",
+      "pass": true,
+      "detail": "dz=[12.00, 12.00] m (want +12.0)"
+    }
+  ]
+}

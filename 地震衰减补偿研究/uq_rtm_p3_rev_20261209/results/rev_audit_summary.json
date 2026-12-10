@@ -1,0 +1,33 @@
+{
+  "rev_g0": true,
+  "rev_g1": true,
+  "rev_g2": true,
+  "hashes": {
+    "p1_exact": 11,
+    "p2_exact": 13,
+    "p3_exact": 10,
+    "p3rev_exact": 6,
+    "p3rev_amended": [
+      [
+        "scripts/p3_rev_utils.m",
+        "0232e43b8128",
+        "99f29b2de3d4"
+      ],
+      [
+        "scripts/rev_part_a2_factorial_and_sigmaq.m",
+        "e3eca17d0a05",
+        "3f53a4985749"
+      ]
+    ],
+    "unrecorded_mismatches": []
+  },
+  "selftests_pass": "6/6",
+  "viking_wc_status": "IDENTIFIABLE",
+  "viking_wc_invq1000_ols": 12.687769289290708,
+  "report_bytes": 92523,
+  "audit_callout_lines": 32,
+  "r0_eq_mentions": 60,
+  "n_checks": 12,
+  "audit_errors": 0,
+  "errors": []
+}

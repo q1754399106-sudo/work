@@ -1,0 +1,14 @@
+# Hash addendum v4 (2026-12-10T09:41:48.061328)
+# Original PRE_RUN_HASHES.txt is preserved UNMODIFIED; ALL 6 other locked files
+# (PLAN_ZH.md, prep_viking_wc.py, rev_part_a1_strict_cv_and_id.m,
+#  rev_part_a3_fixed_reg_welltie.m, run_viking_wc_prospective.m, test_p3_rev_selftests.m)
+# remain bit-identical to PRE_RUN_HASHES.txt.
+# 1. scripts/rev_part_a2_factorial_and_sigmaq.m (post-hoc Part A2; zero touch on viking_wc):
+#    Fixed f .* log dot, Marm2 JSON jp.W_deep_lap, geom_s1 w_L.sv2/TS_L.sv2; added atomic checkpoints,
+#    mathematically identical padded-ROI evaluation, and expanded MC to 8 regimes.
+# 2. scripts/p3_rev_utils.m (student_t_975 df>16 branch; patched BEFORE any viking_wc spectral/Q output):
+#    Replaced toolbox tinv(0.975, df) with exact core-MATLAB betaincinv(0.05, 0.5*df, 0.5) after
+#    Statistics Toolbox license checkout error in viking_wc pass2 L390 (15-digit identical; only
+#    used for diagnostic OLS frequency CI; ID-Rule v1.0 uses hardcoded tab(7) unchanged).
+3f53a4985749f68a5df577af5ed97cab4b245dc6dc4c34735365beb2fee5d2b4  scripts/rev_part_a2_factorial_and_sigmaq.m
+99f29b2de3d4d24e38e05c05a4b935541c832baa5fd0f8ee94cd5a8f431f0502  scripts/p3_rev_utils.m

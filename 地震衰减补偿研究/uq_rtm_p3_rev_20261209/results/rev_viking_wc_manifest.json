@@ -1,0 +1,126 @@
+{
+  "all_sha256_exact": true,
+  "viking_sha256_verified": {
+    "seismic.segy": {
+      "path": "D:\\tmp_uqrtm_p3_field_20261209\\viking_line12\\seismic.segy",
+      "bytes": 749552400,
+      "sha256": "64cbb49796b940717c57cddf5c7e0130b56df7061009a770565bdd0978cfccf3",
+      "expected": "64cbb49796b940717c57cddf5c7e0130b56df7061009a770565bdd0978cfccf3",
+      "ok": true
+    },
+    "derived/viking_initial_vp_12.5m.npy": {
+      "path": "D:\\tmp_uqrtm_p3_field_20261209\\viking_line12\\derived\\viking_initial_vp_12.5m.npy",
+      "bytes": 5849728,
+      "sha256": "ffaa4bb07d9a91fe475e4ecee5232a9b977a1f57d5966e2aaee55e069aa2dea6",
+      "expected": "ffaa4bb07d9a91fe475e4ecee5232a9b977a1f57d5966e2aaee55e069aa2dea6",
+      "ok": true
+    }
+  },
+  "disjointness": {
+    "wc_box_x_m": [
+      1500.0,
+      7500.0
+    ],
+    "w4_box_x_m": [
+      8700.0,
+      14700.0
+    ],
+    "w5_box_x_m": [
+      18250.0,
+      24250.0
+    ],
+    "gap_to_w4_m": 1200.0,
+    "gap_to_w5_m": 10750.0,
+    "wc_fldr_range": [
+      6,
+      165
+    ],
+    "w4_fldr_range": [
+      289,
+      452
+    ],
+    "w5_fldr_range": [
+      668,
+      831
+    ],
+    "wc_cdp_range": [
+      64,
+      454
+    ],
+    "w4_cdp_range": [
+      640,
+      1034
+    ],
+    "w5_cdp_range": [
+      1404,
+      1798
+    ],
+    "shared_shots_w4": 0,
+    "shared_shots_w5": 0,
+    "shared_cdps_w4": 0,
+    "shared_cdps_w5": 0
+  },
+  "viking_wc_summary": {
+    "dataset": "viking_wc",
+    "acquisition_geometry": "moving_end_on_towed_marine_streamer",
+    "role": "prospective_untouched_same_line_validation_window",
+    "dx": 8.0,
+    "xmin": 1500.0,
+    "xmax": 7500.0,
+    "zmax": 3400.0,
+    "npml": 24,
+    "nxi": 751,
+    "nzi": 426,
+    "nx": 799,
+    "nz": 474,
+    "nt": 1001,
+    "dt": 0.004,
+    "t_wrap_s": 4.0,
+    "ppw_water_fmax": 5.305714285714285,
+    "nshot": 160,
+    "ntrace": 17547,
+    "fldr_range": [
+      6,
+      165
+    ],
+    "cdp_range": [
+      64,
+      454
+    ],
+    "src_x_range_m": [
+      3312.0,
+      7412.0
+    ],
+    "rec_x_range_m": [
+      1500.0,
+      7150.0
+    ],
+    "offset_range_m": [
+      -3237.0,
+      -262.0
+    ],
+    "core_x_range_m": [
+      3100.0,
+      5900.0
+    ],
+    "core_8block_trace_counts": [
+      1671,
+      1647,
+      1544,
+      1540,
+      1540,
+      1556,
+      1653,
+      1664
+    ],
+    "muted_energy_frac_mean": 0.0033316025725528718,
+    "z_rec_nom_m": 8.0,
+    "vp_top": 1485.6,
+    "vp_range": [
+      1485.6,
+      4050.2787166504995
+    ],
+    "q0_nominal": 100.0,
+    "elapsed_s": 3.3773386478424072
+  }
+}
