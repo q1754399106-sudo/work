@@ -1,0 +1,11 @@
+P4.1: 90 estimators, 660 decisions, 32 fold checks OK
+p42 40 decision rows OK
+p43 70 decision rows OK
+Native code sha256 6ab1f8bff4aafdd32961461a450bf18bddf59a16dff9af3fae679003601a658b
+MATLAB 24.2.0.3212159 (R2024b) Update 9 8 x 20 variants verified. Legacy reproduces P3. Magnitudes invariant.
+Snapshot and original native_delta.csv SHA-256: A794C5036288B1D1B457B99DB6E330926B140895D481A6DD70D9A5A294722BAC
+All P4 files in SHA256SUMS.txt verified by raw bytes.
+P4 ZIP SHA-256: 6B841C3A44A79591A3A007964D8B3186E2F2F19559D8C6C039D9D7613C9BE62E
+P4.2 Node 24.24.0 replay: 40 rows, max absolute numerical delta 1.1102230246251565e-16
+P4.3 Node 24.24.0 replay: 70 rows, max absolute numerical delta 2.220446049250313e-16
+Baseline MATLAB evidence is an audit of the archived original replay.
