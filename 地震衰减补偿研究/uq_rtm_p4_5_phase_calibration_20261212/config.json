@@ -1,0 +1,143 @@
+{
+  "dev_seed": 4551201,
+  "formal_seed": 4551202,
+  "fixture_seed": 4551203,
+  "main_n": 1000,
+  "stress_n": 240,
+  "dev_n": 120,
+  "batch": 100,
+  "phase": {
+    "clip_tau_s": 0.008,
+    "cv_gain": 0.0004,
+    "cv_se_factor": 0.5,
+    "cv_max_loss": 0.35,
+    "equiv_tol": 0.01,
+    "equiv_max_se": 0.005,
+    "guard_tol": 0.004,
+    "guard_max_se": 0.008,
+    "rms_max": 0.5,
+    "t_90": 1.895,
+    "leverage_limit": 2.5,
+    "unwrap_step": 2.85
+  },
+  "source": {
+    "anchor_sigma": 0.0007,
+    "min_independent_primary": 2,
+    "anchor_z": 3,
+    "shared_eta": 0.005
+  },
+  "stress": [
+    [
+      "t0",
+      0,
+      10,
+      34,
+      0.08,
+      0.2
+    ],
+    [
+      "tm1",
+      -1,
+      10,
+      34,
+      0.08,
+      0.2
+    ],
+    [
+      "tp1",
+      1,
+      10,
+      34,
+      0.08,
+      0.2
+    ],
+    [
+      "tm2",
+      -2,
+      10,
+      34,
+      0.08,
+      0.2
+    ],
+    [
+      "tp2",
+      2,
+      10,
+      34,
+      0.08,
+      0.2
+    ],
+    [
+      "tm4",
+      -4,
+      10,
+      34,
+      0.08,
+      0.2
+    ],
+    [
+      "tp4",
+      4,
+      10,
+      34,
+      0.08,
+      0.2
+    ],
+    [
+      "narrow",
+      2,
+      14,
+      34,
+      0.08,
+      0.2
+    ],
+    [
+      "broad",
+      2,
+      8,
+      46,
+      0.08,
+      0.2
+    ],
+    [
+      "low_noise",
+      2,
+      10,
+      34,
+      0.02,
+      0.2
+    ],
+    [
+      "high_noise",
+      2,
+      10,
+      34,
+      0.16,
+      0.2
+    ],
+    [
+      "no_dispersion_spread",
+      2,
+      10,
+      34,
+      0.08,
+      0
+    ],
+    [
+      "wide_spread",
+      2,
+      10,
+      34,
+      0.08,
+      0.55
+    ]
+  ],
+  "safety": {
+    "margin": 0.005,
+    "max_zero_open": 0.02,
+    "min_wide_open": 0.6,
+    "min_delay_open": 0.25,
+    "max_relative_to_anchor": 0.005
+  },
+  "phase_primary": "adaptive_guard"
+}

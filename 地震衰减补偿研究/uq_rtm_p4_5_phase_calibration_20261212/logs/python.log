@@ -1,0 +1,21 @@
+main/wide: 1000 paired trials across 11 observation conditions
+main/weak: 1000 paired trials across 11 observation conditions
+main/zero: 1000 paired trials across 11 observation conditions
+main/mismatch: 1000 paired trials across 11 observation conditions
+main/confounded: 1000 paired trials across 11 observation conditions
+main/delay: 1000 paired trials across 11 observation conditions
+main/alias: 1000 paired trials across 11 observation conditions
+stress/t0: 240 paired trials across 1 observation conditions
+stress/tm1: 240 paired trials across 1 observation conditions
+stress/tp1: 240 paired trials across 1 observation conditions
+stress/tm2: 240 paired trials across 1 observation conditions
+stress/tp2: 240 paired trials across 1 observation conditions
+stress/tm4: 240 paired trials across 1 observation conditions
+stress/tp4: 240 paired trials across 1 observation conditions
+stress/narrow: 240 paired trials across 1 observation conditions
+stress/broad: 240 paired trials across 1 observation conditions
+stress/low_noise: 240 paired trials across 1 observation conditions
+stress/high_noise: 240 paired trials across 1 observation conditions
+stress/no_dispersion_spread: 240 paired trials across 1 observation conditions
+stress/wide_spread: 240 paired trials across 1 observation conditions
+{"C1_alias": true, "C2_wide": true, "C3_delay": true, "C4_weak": true, "C5_zero": true, "C6_mismatch": true, "C7_confounded": true, "C8_counterexample": true, "H1_anchor_safety": true, "H2_no_anchor": true, "H3_usefulness": true, "H4_anchor_comparison": true}

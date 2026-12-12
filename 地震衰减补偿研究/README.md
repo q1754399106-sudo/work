@@ -359,3 +359,7 @@
 ## 2026-12-12 共同幅相偏差与可辨识性（P4.4）
 
 [结果与反例](uq_rtm_p4_4_identifiability_20261212/RESULTS_ZH.md) · [复跑说明](uq_rtm_p4_4_identifiability_20261212/README_ZH.md)。7,000 次配对合成。准确外证减少 alias 过补偿并改善 delay，wide 非劣未通过，共污染仍可触发有害补偿。
+
+## 2026-12-12 相位检查与校准来源（P4.5）
+
+[正式结果](uq_rtm_p4_5_phase_calibration_20261212/RESULTS_ZH.md) · [复跑说明](uq_rtm_p4_5_phase_calibration_20261212/README_ZH.md)。7,000 个正式配对主样本和 3,120 个独立压力样本，13 项冻结判据全部通过。delay 仍劣于 P4.4 新检查，锚点同源污染或来源误标时可发生有害补偿。
