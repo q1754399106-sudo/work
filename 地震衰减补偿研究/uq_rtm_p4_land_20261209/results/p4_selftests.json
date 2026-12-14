@@ -1,0 +1,45 @@
+{
+  "suite": "p4_selftests",
+  "n_total": 7,
+  "n_pass": 7,
+  "n_fail": 0,
+  "n_failed": 0,
+  "all_pass": true,
+  "tests": [
+    {
+      "id": "T1_TopographicLandQ_LowVpFinite",
+      "pass": true,
+      "detail": "lowv_subsurf=250, ts_land=0.00068s vs exact=0.00069s (rel_err=0.0141), marine_bug=0.00025s"
+    },
+    {
+      "id": "T2_TopographicRecExt_NoClamp",
+      "pass": true,
+      "detail": "err_ext=0.0029 vs err_unext=0.0827"
+    },
+    {
+      "id": "T3_WeightedMedianAnchor_ZeroBias",
+      "pass": true,
+      "detail": "t_unw=0.0450s, t_wmed=0.0080s (expect ~0.0080s)"
+    },
+    {
+      "id": "T4_ThreeMoment_LowQLand_Accuracy",
+      "pass": true,
+      "detail": "Q_eff_m=0.24, v3=318.927948 vs exact=317.712164 (rel_err=3.83e-03)"
+    },
+    {
+      "id": "T5_BatchedPass2_ExactParity",
+      "pass": true,
+      "detail": "max_abs_diff=0.00e+00 (<1e-12)"
+    },
+    {
+      "id": "T6_ScalarTraceBalance_SlopeInvariant",
+      "pass": true,
+      "detail": "slope1=-0.03769911 slope2=-0.03769911 diff=1.39e-17"
+    },
+    {
+      "id": "T7_WrapFreeLagCC_ExactNoWrap",
+      "pass": true,
+      "detail": "best_lag=28.0m (expect 28.0m), cc=1.000000, edge_wrap_cc=0.00e+00"
+    }
+  ]
+}

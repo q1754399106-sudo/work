@@ -1,0 +1,215 @@
+{
+  "suite": "uq_rtm_p4_land_20261209",
+  "float_tol": 1e-12,
+  "n_gates": 7,
+  "n_pass": 3,
+  "n_fail": 4,
+  "overall": "PARTIAL_3_OF_7_WITH_4_FAIL",
+  "failed_gate_ids": [
+    "P4_G2_UtahL301_ZeroClip_PPW_And_BlindQ",
+    "P4_G4_UtahL302_ZeroClip_PPW_And_BlindQ",
+    "P4_G5_UtahL302_Smile_And_IndepSplitHalf",
+    "P4_G6_Onshore_GeomAblation_And_NoDeg"
+  ],
+  "gates": [
+    {
+      "gate_id": "P4_G0_Integrity_Hashes_SHA_And_Disjointness",
+      "status": "PASS",
+      "summary": "P4=True(9), P3=True(10), P2=True(13), P1=True(11), selftests=True, gdr_sha=True, gap=4616.9m, shared=(0,0)",
+      "details": {
+        "p4_hashes": {
+          "checked": 9,
+          "mismatches": []
+        },
+        "p3_hashes": {
+          "checked": 10,
+          "mismatches": []
+        },
+        "p2_hashes": {
+          "checked": 13,
+          "mismatches": []
+        },
+        "p1_hashes": {
+          "checked": 11,
+          "mismatches": []
+        },
+        "selftests_ok": true,
+        "gdr_sha_ok": true,
+        "disjointness": {
+          "min_euclidean_station_gap_m": 4616.947096296409,
+          "shared_shots": 0,
+          "shared_receivers": 0
+        }
+      }
+    },
+    {
+      "gate_id": "P4_G1_Well58_32_Regional_RockPhysics",
+      "status": "PASS",
+      "summary": "valid_DTCO=10838, Vp=4023->5771m/s (top=1046.5m MD), beta_c(12-33.5/6-45)=(-0.3243/+0.1777), intersects=False, dist=(2686m, 2445m)",
+      "details": {
+        "n_valid_dtco": 10838,
+        "vp_cover": 4022.6684228447443,
+        "vp_granite": 5771.486621725693,
+        "beta_12_33p5": -0.3243472877275063,
+        "beta_6_45": 0.17768334201478878,
+        "lateral_offset": {
+          "utah_l301_min_m": 2686.283320872965,
+          "utah_l302_min_m": 2444.82871588193,
+          "intersects_either_line": false,
+          "note": "Regional reference ONLY; NO cross-basin well-tie projection performed.",
+          "source": "p4_data_prep_manifest.json"
+        }
+      }
+    },
+    {
+      "gate_id": "P4_G2_UtahL301_ZeroClip_PPW_And_BlindQ",
+      "status": "FAIL",
+      "summary": "PPW=5.144(vmig 5.192,>=5.0), max_clip=0.002062, neff_sb2/str=1.0015, mom3v2=8.33e-03, Q_ols=84.9/Hub=89.2 (beta=-0.03032, R2=0.704), G_HF(Q100=1.467x, Qeff=1.591x), CV8_flat=63.4%",
+      "details": {
+        "ppw_raw": 5.143563988095238,
+        "ppw_vmig": 5.1916968468904825,
+        "max_ovb_clip": 0.00206184012066365,
+        "ne_ratio": 1.0015450519059068,
+        "mom3v2_max": 0.008326497766900672,
+        "Q_eff_ols": 84.87452313078603,
+        "Q_eff_huber": 89.15543296810206,
+        "beta_ols": -0.030324060301340227,
+        "r2_ols": 0.7036484321009786,
+        "G_HF_Qnom": 1.4673506214052412,
+        "G_HF_Qeff": 1.5910058500430877,
+        "cv8_flat": 0.6341096902673199,
+        "subchecks": {
+          "ppw_raw_ok": true,
+          "zero_clip_ok": false,
+          "neff_ratio_ok": true,
+          "mom3v2_ok": true,
+          "beta_neg_ok": true,
+          "q_in_bounds_ok": true,
+          "ghf_qeff_ok": true,
+          "cv8_flat_ok": true
+        }
+      }
+    },
+    {
+      "gate_id": "P4_G3_UtahL301_Smile_And_IndepSplitHalf",
+      "status": "PASS",
+      "summary": "Smile 9.63%->6.82% (ratio=0.708, lim<0.85, ok=True) | Indep paired HF m=0.6(Q100): Sym20=0.4075 vs W1b20=0.4040, W1b=0.4038, IQ70=0.3548 (R0_Eq=0.3769) | Shared: Sym20=0.4703 vs IQ70=0.3546",
+      "details": {
+        "smile_raw": 0.0963487300749147,
+        "smile_sb2_m1": 0.06818922572706945,
+        "smile_ratio_lim": 0.85,
+        "indep_hf_m06_Sym20": 0.4074693908017281,
+        "indep_hf_m06_W1b20": 0.4040159272630856,
+        "indep_hf_m06_W1b": 0.4038058238168253,
+        "indep_hf_m06_IQ70": 0.3547855182475723,
+        "indep_hf_R0_Eq": 0.3769458819020398,
+        "shared_hf_m06_Sym20": 0.47034410586160064,
+        "shared_hf_m06_IQ70": 0.3546326669279156,
+        "subchecks": {
+          "smile_ok": true,
+          "sym_ge_w1b20": true,
+          "sym_gt_w1b": true,
+          "sym_gt_iq70": true
+        }
+      }
+    },
+    {
+      "gate_id": "P4_G4_UtahL302_ZeroClip_PPW_And_BlindQ",
+      "status": "FAIL",
+      "summary": "PPW=6.523(vmig 6.883,>=5.5), max_clip=0.000000, neff_sb2/str=1.0330, mom3v2=6.33e-03, Q_ols=600.0/Hub=600.0 (beta=+0.00487, R2=0.132), G_HF(Q100=1.637x, Qeff=1.075x), CV8_flat=-40.2%",
+      "details": {
+        "ppw_raw": 6.522846330915178,
+        "ppw_vmig": 6.882577425815528,
+        "max_ovb_clip": 0.0,
+        "ne_ratio": 1.0330027316340156,
+        "mom3v2_max": 0.006330602489678154,
+        "Q_eff_ols": 600.0,
+        "Q_eff_huber": 600.0,
+        "beta_ols": 0.004873177919286022,
+        "r2_ols": 0.13157138091199294,
+        "G_HF_Qnom": 1.6371361235495643,
+        "G_HF_Qeff": 1.0747660055695625,
+        "cv8_flat": -0.40233307845677707,
+        "subchecks": {
+          "ppw_raw_ok": true,
+          "zero_clip_ok": true,
+          "neff_ratio_ok": true,
+          "mom3v2_ok": true,
+          "beta_neg_ok": false,
+          "q_in_bounds_ok": true,
+          "ghf_qnom_ok": true
+        }
+      }
+    },
+    {
+      "gate_id": "P4_G5_UtahL302_Smile_And_IndepSplitHalf",
+      "status": "FAIL",
+      "summary": "Smile 17.30%->14.69% (ratio=0.849, lim<0.50, ok=False) | Indep paired HF m=0.6(Q100): Sym20=0.2868 vs W1b20=0.2917, W1b=0.2956, IQ70=0.3079 (R0_Eq=0.3007) | Shared: Sym20=0.3775 vs IQ70=0.3083",
+      "details": {
+        "smile_raw": 0.1730258661226429,
+        "smile_sb2_m1": 0.14691145865530178,
+        "smile_ratio_lim": 0.5,
+        "indep_hf_m06_Sym20": 0.2868495833471161,
+        "indep_hf_m06_W1b20": 0.29174933239582934,
+        "indep_hf_m06_W1b": 0.29562364193354834,
+        "indep_hf_m06_IQ70": 0.30785431012924713,
+        "indep_hf_R0_Eq": 0.3006502249466394,
+        "shared_hf_m06_Sym20": 0.37752076747942787,
+        "shared_hf_m06_IQ70": 0.30828808425865006,
+        "subchecks": {
+          "smile_ok": false,
+          "sym_ge_w1b20": false,
+          "sym_gt_w1b": false,
+          "sym_gt_iq70": false
+        }
+      }
+    },
+    {
+      "gate_id": "P4_G6_Onshore_GeomAblation_And_NoDeg",
+      "status": "FAIL",
+      "summary": "sb2 vs sc18 non-inferior (tol -0.02/+0.02): False | utah_l301:hf_win=sstr/sm_win=sc18, utah_l302:hf_win=sstr/sm_win=sc18",
+      "details": {
+        "utah_l301": {
+          "hf_m06_indep": {
+            "str": 0.3923604734427982,
+            "sstr": 0.40975281279496933,
+            "sc18": 0.40860344867390497,
+            "sb2": 0.4074693908017281
+          },
+          "smile_m1": {
+            "str": 0.0664926552451048,
+            "sstr": 0.05811746334563734,
+            "sc18": 0.05551661008414231,
+            "sb2": 0.06818922572706945,
+            "b2": 0.06698911136536129
+          },
+          "delta_sb2_minus_sc18_hf": -0.0011340578721768524,
+          "delta_sb2_minus_sc18_smile": 0.01267261564292714,
+          "hf_winner": "sstr",
+          "smile_winner": "sc18",
+          "non_inferior": true
+        },
+        "utah_l302": {
+          "hf_m06_indep": {
+            "str": 0.2957467503239475,
+            "sstr": 0.3065907737893906,
+            "sc18": 0.297452792943442,
+            "sb2": 0.2868495833471161
+          },
+          "smile_m1": {
+            "str": 0.13061882928809043,
+            "sstr": 0.11631056097581262,
+            "sc18": 0.1122132003803891,
+            "sb2": 0.14691145865530178,
+            "b2": 0.14431659754317275
+          },
+          "delta_sb2_minus_sc18_hf": -0.010603209596325935,
+          "delta_sb2_minus_sc18_smile": 0.034698258274912686,
+          "hf_winner": "sstr",
+          "smile_winner": "sc18",
+          "non_inferior": false
+        }
+      }
+    }
+  ]
+}
