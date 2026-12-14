@@ -1,0 +1,1966 @@
+{
+  "version": "24.2.0.3212159 (R2024b) Update 9",
+  "checks": [
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "paired_equiv",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "adaptive_equiv",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "adaptive_guard",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "unwrap",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "high_leverage",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "choose_delay",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "tau",
+      "python": 0.0002657565190825212,
+      "matlab": 0.00026575651908252145,
+      "delta": 2.710505431213761e-19,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "gap",
+      "python": 0.0014140801240886298,
+      "matlab": 0.0014140801240886281,
+      "delta": -1.734723475976807e-18,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "gap_full",
+      "python": -0.0005135676050982956,
+      "matlab": -0.0005135676050983043,
+      "delta": -8.673617379884035e-18,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "se",
+      "python": 0.0016954578565903011,
+      "matlab": 0.0016954578565903005,
+      "delta": -6.505213034913027e-19,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "se_full",
+      "python": 0.006968962841215977,
+      "matlab": 0.006968962841215977,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "se_phase",
+      "python": 0.0020053357049118177,
+      "matlab": 0.0020053357049118164,
+      "delta": -1.3010426069826053e-18,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "se_amplitude",
+      "python": 0.0016688932873591903,
+      "matlab": 0.0016688932873591905,
+      "delta": 2.168404344971009e-19,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "covariance",
+      "python": 1.9659993752564827e-06,
+      "matlab": 1.9659993752564806e-06,
+      "delta": -2.117582368135751e-21,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "upper",
+      "python": 0.00462697276232725,
+      "matlab": 0.004626972762327247,
+      "delta": -2.6020852139652106e-18,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "lower",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "cv",
+      "python": 0.017335167247665925,
+      "matlab": 0.017335167247665918,
+      "delta": -6.938893903907228e-18,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "rms",
+      "python": 0.05568436228440352,
+      "matlab": 0.05568436228440352,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "cv_improvement",
+      "python": 0.0001025131911828916,
+      "matlab": 0.000102513191182889,
+      "delta": -2.6020852139652106e-18,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "free_cv_improvement",
+      "python": -3.374112587658151e-05,
+      "matlab": -3.3741125876586065e-05,
+      "delta": -4.553649124439119e-18,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "eta",
+      "python": 0.006159192778496628,
+      "matlab": 0.006159192778496627,
+      "delta": -8.673617379884035e-19,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "eta_se",
+      "python": 0.0003860295765830841,
+      "matlab": 0.0003860295765830841,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "support",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "source_reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "conflict",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "loss",
+      "python": 0.434409969857208,
+      "matlab": 0.43440996985720787,
+      "delta": -1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "on",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "rejected",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "1_wide_independent_anchor_regular",
+      "field": "gain_db",
+      "python": 3.5622129062991648,
+      "matlab": 3.5622129062991625,
+      "delta": -2.220446049250313e-15,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "paired_equiv",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "adaptive_equiv",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "adaptive_guard",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "unwrap",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "high_leverage",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "choose_delay",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "tau",
+      "python": 0.0018526207541737206,
+      "matlab": 0.001852620754173718,
+      "delta": -2.6020852139652106e-18,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "gap",
+      "python": 0.002917279308923871,
+      "matlab": 0.0029172793089239125,
+      "delta": 4.163336342344337e-17,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "gap_full",
+      "python": 0.002917279308923871,
+      "matlab": 0.0029172793089239125,
+      "delta": 4.163336342344337e-17,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "se",
+      "python": 0.0054654195077628275,
+      "matlab": 0.005465419507762814,
+      "delta": -1.3877787807814457e-17,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "se_full",
+      "python": 0.0054654195077628275,
+      "matlab": 0.005465419507762814,
+      "delta": -1.3877787807814457e-17,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "se_phase",
+      "python": 0.005699011941260464,
+      "matlab": 0.005699011941260455,
+      "delta": -8.673617379884035e-18,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "se_amplitude",
+      "python": 0.0009393113955861119,
+      "matlab": 0.0009393113955861118,
+      "delta": -1.0842021724855044e-19,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "covariance",
+      "python": 1.7451163043364151e-06,
+      "matlab": 1.7451163043364365e-06,
+      "delta": 2.1387581918171084e-20,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "upper",
+      "python": 0.01327424927613443,
+      "matlab": 0.013274249276134444,
+      "delta": 1.3877787807814457e-17,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "lower",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "cv",
+      "python": 0.015890378961842214,
+      "matlab": 0.015890378961842214,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "rms",
+      "python": 0.06605009820976995,
+      "matlab": 0.06605009820976997,
+      "delta": 1.3877787807814457e-17,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "cv_improvement",
+      "python": 0.004844690989754627,
+      "matlab": 0.004844690989754636,
+      "delta": 9.540979117872439e-18,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "free_cv_improvement",
+      "python": 4.98745294907222e-05,
+      "matlab": 4.987452949071938e-05,
+      "delta": -2.8189256484623115e-18,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "eta",
+      "python": 0.008566854160205039,
+      "matlab": 0.008566854160205039,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "eta_se",
+      "python": 0.0007,
+      "matlab": 0.0007,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "support",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "source_reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "conflict",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "loss",
+      "python": 0.5597432218825087,
+      "matlab": 0.5597432218825087,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "on",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "rejected",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "2_delay_shared_negative_regular",
+      "field": "gain_db",
+      "python": 4.548850406960285,
+      "matlab": 4.548850406960284,
+      "delta": -8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "paired_equiv",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "adaptive_equiv",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "adaptive_guard",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "unwrap",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "high_leverage",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "choose_delay",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "tau",
+      "python": -0.0042227205995231725,
+      "matlab": -0.00422272059952318,
+      "delta": -7.806255641895632e-18,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "gap",
+      "python": -0.0004908779163608143,
+      "matlab": -0.0004908779163608264,
+      "delta": -1.214306433183765e-17,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "gap_full",
+      "python": -0.0004908779163608143,
+      "matlab": -0.0004908779163608264,
+      "delta": -1.214306433183765e-17,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "se",
+      "python": 0.005890008630978108,
+      "matlab": 0.005890008630978111,
+      "delta": 3.469446951953614e-18,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "se_full",
+      "python": 0.005890008630978108,
+      "matlab": 0.005890008630978111,
+      "delta": 3.469446951953614e-18,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "se_phase",
+      "python": 0.006142431669549766,
+      "matlab": 0.006142431669549767,
+      "delta": 8.673617379884035e-19,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "se_amplitude",
+      "python": 0.0008439894694214483,
+      "matlab": 0.0008439894694214472,
+      "delta": -1.0842021724855044e-18,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "covariance",
+      "python": 1.8747916832928098e-06,
+      "matlab": 1.874791683292791e-06,
+      "delta": -1.8846483076408183e-20,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "upper",
+      "python": 0.011652444272064329,
+      "matlab": 0.011652444272064348,
+      "delta": 1.9081958235744878e-17,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "lower",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "cv",
+      "python": 0.02510957123818633,
+      "matlab": 0.025109571238186325,
+      "delta": -3.469446951953614e-18,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "rms",
+      "python": 0.08633687502562132,
+      "matlab": 0.08633687502562132,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "cv_improvement",
+      "python": 0.04678881160397708,
+      "matlab": 0.04678881160397709,
+      "delta": 6.938893903907228e-18,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "free_cv_improvement",
+      "python": 0.002185087207982094,
+      "matlab": 0.0021850872079820856,
+      "delta": -8.239936510889834e-18,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "eta",
+      "python": 0.009060193433601243,
+      "matlab": 0.009060193433601243,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "eta_se",
+      "python": 0.0003671053302349478,
+      "matlab": 0.00036710533023494784,
+      "delta": 5.421010862427522e-20,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "support",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "source_reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "conflict",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "loss",
+      "python": 0.443031487911808,
+      "matlab": 0.4430314879118079,
+      "delta": -1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "on",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "rejected",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "3_delay_independent_anchor_regular",
+      "field": "gain_db",
+      "python": 4.880270582815676,
+      "matlab": 4.880270582815678,
+      "delta": 1.7763568394002505e-15,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "paired_equiv",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "adaptive_equiv",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "adaptive_guard",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "unwrap",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "high_leverage",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "choose_delay",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "tau",
+      "python": 0.00030395253396540197,
+      "matlab": 0.0003039525339654054,
+      "delta": 3.415236843329339e-18,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "gap",
+      "python": -0.0016262608320453606,
+      "matlab": -0.0016262608320453606,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "gap_full",
+      "python": -0.0038309608856951644,
+      "matlab": -0.003830960885695173,
+      "delta": -8.673617379884035e-18,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "se",
+      "python": 0.0015580438273065421,
+      "matlab": 0.0015580438273065421,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "se_full",
+      "python": 0.00757032225614934,
+      "matlab": 0.007570322256149345,
+      "delta": 5.204170427930421e-18,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "se_phase",
+      "python": 0.0011431730829364545,
+      "matlab": 0.001143173082936454,
+      "delta": -4.336808689942018e-19,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "se_amplitude",
+      "python": 0.0008325030315599592,
+      "matlab": 0.0008325030315599592,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "covariance",
+      "python": -2.1379728635052915e-07,
+      "matlab": -2.1379728635052918e-07,
+      "delta": -2.6469779601696886e-23,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "upper",
+      "python": 0.004578753884791258,
+      "matlab": 0.004578753884791258,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "lower",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "cv",
+      "python": 0.015894291416398816,
+      "matlab": 0.015894291416398816,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "rms",
+      "python": 0.06044236251097525,
+      "matlab": 0.06044236251097524,
+      "delta": -6.938893903907228e-18,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "cv_improvement",
+      "python": 8.369961010592109e-07,
+      "matlab": 8.369961010641983e-07,
+      "delta": 4.9873299934333204e-18,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "free_cv_improvement",
+      "python": -6.61481139232849e-05,
+      "matlab": -6.614811392328837e-05,
+      "delta": -3.469446951953614e-18,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "eta",
+      "python": 0.007948358785538045,
+      "matlab": 0.007948358785538045,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "eta_se",
+      "python": 0.0007,
+      "matlab": 0.0007,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "support",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "source_reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "conflict",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "loss",
+      "python": 0.40124812703249074,
+      "matlab": 0.40124812703249074,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "on",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "rejected",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "4_alias_shared_positive_regular",
+      "field": "gain_db",
+      "python": 4.145206791524897,
+      "matlab": 4.145206791524897,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "paired_equiv",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "adaptive_equiv",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "adaptive_guard",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "unwrap",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "high_leverage",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "choose_delay",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "tau",
+      "python": 0.0007272317037339494,
+      "matlab": 0.0007272317037339485,
+      "delta": -9.75781955236954e-19,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "gap",
+      "python": -0.0018207102900861544,
+      "matlab": -0.001820710290086154,
+      "delta": 4.336808689942018e-19,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "gap_full",
+      "python": -0.007095638435348989,
+      "matlab": -0.007095638435348988,
+      "delta": 8.673617379884035e-19,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "se",
+      "python": 0.0007345748286616303,
+      "matlab": 0.0007345748286616301,
+      "delta": -2.168404344971009e-19,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "se_full",
+      "python": 0.003919858546277659,
+      "matlab": 0.003919858546277661,
+      "delta": 1.734723475976807e-18,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "se_phase",
+      "python": 0.0007394550167982193,
+      "matlab": 0.0007394550167982195,
+      "delta": 2.168404344971009e-19,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "se_amplitude",
+      "python": 0.0005001142733695175,
+      "matlab": 0.0005001142733695175,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "covariance",
+      "python": 1.2865391469635586e-07,
+      "matlab": 1.286539146963559e-07,
+      "delta": 5.293955920339377e-23,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "upper",
+      "python": 0.003212729590399944,
+      "matlab": 0.003212729590399943,
+      "delta": -8.673617379884035e-19,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "lower",
+      "python": 0.000428690989772365,
+      "matlab": 0.000428690989772365,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "cv",
+      "python": 0.007312984514893048,
+      "matlab": 0.007312984514893056,
+      "delta": 7.806255641895632e-18,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "rms",
+      "python": 0.03966680847324936,
+      "matlab": 0.039666808473249354,
+      "delta": -6.938893903907228e-18,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "cv_improvement",
+      "python": 2.8668934656833948e-05,
+      "matlab": 2.866893465683579e-05,
+      "delta": 1.8431436932253575e-18,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "free_cv_improvement",
+      "python": -2.620697156236222e-06,
+      "matlab": -2.6206971562343787e-06,
+      "delta": 1.8431436932253575e-18,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "eta",
+      "python": 0.004973834369131423,
+      "matlab": 0.004973834369131423,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "eta_se",
+      "python": 0.0005999999999999998,
+      "matlab": 0.0005999999999999998,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "support",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "source_reject",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "conflict",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "loss",
+      "python": 0.26048994946806897,
+      "matlab": 0.26048994946806897,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "on",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "rejected",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "5_zero_shared_no_anchor_regular",
+      "field": "gain_db",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "paired_equiv",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "adaptive_equiv",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "adaptive_guard",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "unwrap",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "high_leverage",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "choose_delay",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "tau",
+      "python": 0.00030114818724475876,
+      "matlab": 0.00030114818724475854,
+      "delta": -2.168404344971009e-19,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "gap",
+      "python": -0.0012881335273932889,
+      "matlab": -0.0012881335273932889,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "gap_full",
+      "python": -0.0034724924334145397,
+      "matlab": -0.0034724924334145414,
+      "delta": -1.734723475976807e-18,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "se",
+      "python": 0.001485637698830198,
+      "matlab": 0.0014856376988301976,
+      "delta": -4.336808689942018e-19,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "se_full",
+      "python": 0.006320008267275238,
+      "matlab": 0.006320008267275239,
+      "delta": 8.673617379884035e-19,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "se_phase",
+      "python": 0.0013338102761345882,
+      "matlab": 0.0013338102761345878,
+      "delta": -4.336808689942018e-19,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "se_amplitude",
+      "python": 0.0007257081379851172,
+      "matlab": 0.0007257081379851172,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "covariance",
+      "python": 4.929139103728333e-08,
+      "matlab": 4.929139103728364e-08,
+      "delta": 3.110199103199384e-22,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "upper",
+      "python": 0.004103416966676514,
+      "matlab": 0.0041034169666765135,
+      "delta": -8.673617379884035e-19,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "lower",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "cv",
+      "python": 0.007102724455197249,
+      "matlab": 0.007102724455197246,
+      "delta": -3.469446951953614e-18,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "rms",
+      "python": 0.0451606364685844,
+      "matlab": 0.0451606364685844,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "cv_improvement",
+      "python": -1.6881346210684202e-05,
+      "matlab": -1.688134621068908e-05,
+      "delta": -4.87890977618477e-18,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "free_cv_improvement",
+      "python": -3.2277164698853774e-05,
+      "matlab": -3.227716469885735e-05,
+      "delta": -3.577867169202165e-18,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "eta",
+      "python": 0.005280121347274246,
+      "matlab": 0.005280121347274246,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "eta_se",
+      "python": 0.000455553961419178,
+      "matlab": 0.000455553961419178,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "support",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "source_reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "conflict",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "loss",
+      "python": 0.6711258163315194,
+      "matlab": 0.6711258163315194,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "on",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "rejected",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "6_zero_bad_anchor_regular",
+      "field": "gain_db",
+      "python": 4.013066110583407,
+      "matlab": 4.013066110583408,
+      "delta": 8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "paired_equiv",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "adaptive_equiv",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "adaptive_guard",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "reject",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "unwrap",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "high_leverage",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "choose_delay",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "tau",
+      "python": 0.0008358770146717422,
+      "matlab": 0.0008358770146716783,
+      "delta": -6.385950795939621e-17,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "gap",
+      "python": null,
+      "matlab": null,
+      "delta": null,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "gap_full",
+      "python": null,
+      "matlab": null,
+      "delta": null,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "se",
+      "python": null,
+      "matlab": null,
+      "delta": null,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "se_full",
+      "python": null,
+      "matlab": null,
+      "delta": null,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "se_phase",
+      "python": 0.0018399035684536753,
+      "matlab": 0.0018399035684536734,
+      "delta": -1.951563910473908e-18,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "se_amplitude",
+      "python": null,
+      "matlab": null,
+      "delta": null,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "covariance",
+      "python": null,
+      "matlab": null,
+      "delta": null,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "upper",
+      "python": null,
+      "matlab": null,
+      "delta": null,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "lower",
+      "python": null,
+      "matlab": null,
+      "delta": null,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "cv",
+      "python": null,
+      "matlab": null,
+      "delta": null,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "rms",
+      "python": 0.07765428417614285,
+      "matlab": 0.07765428417614285,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "cv_improvement",
+      "python": null,
+      "matlab": null,
+      "delta": null,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "free_cv_improvement",
+      "python": -7.571276454975502e-05,
+      "matlab": -7.571276454977085e-05,
+      "delta": -1.5829351718288365e-17,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "eta",
+      "python": 0.009277030071243444,
+      "matlab": 0.009277030071243444,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "eta_se",
+      "python": 0.0006011512642501911,
+      "matlab": 0.0006011512642501911,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "support",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "source_reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "conflict",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "loss",
+      "python": 0.4739977859369106,
+      "matlab": 0.4739977859369106,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "on",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "rejected",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "7_wide_missing_precision_invalid_centroid",
+      "field": "gain_db",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "paired_equiv",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "adaptive_equiv",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "adaptive_guard",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "reject",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "unwrap",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "high_leverage",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "choose_delay",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "tau",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "gap",
+      "python": -0.007286224856000776,
+      "matlab": -0.0072862248560007755,
+      "delta": 8.673617379884035e-19,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "gap_full",
+      "python": -0.007286224856000776,
+      "matlab": -0.0072862248560007755,
+      "delta": 8.673617379884035e-19,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "se",
+      "python": 0.0009017579965161316,
+      "matlab": 0.0009017579965161316,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "se_full",
+      "python": 0.0009017579965161316,
+      "matlab": 0.0009017579965161316,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "se_phase",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "se_amplitude",
+      "python": 0.0009017579965161316,
+      "matlab": 0.0009017579965161316,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "covariance",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "upper",
+      "python": 0.008995056259398846,
+      "matlab": 0.008995056259398846,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "lower",
+      "python": 0.005577393452602707,
+      "matlab": 0.005577393452602706,
+      "delta": -8.673617379884035e-19,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "cv",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "rms",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "cv_improvement",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "free_cv_improvement",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "eta",
+      "python": 0.007709718609741542,
+      "matlab": 0.007709718609741543,
+      "delta": 8.673617379884035e-19,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "eta_se",
+      "python": 0.00041669633998388115,
+      "matlab": 0.0004166963399838812,
+      "delta": 5.421010862427522e-20,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "support",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "source_reject",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "conflict",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "loss",
+      "python": 0.38906400747826464,
+      "matlab": 0.38906400747826464,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "on",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "rejected",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "8_wide_one_positive_zero_cross",
+      "field": "gain_db",
+      "python": 0.0,
+      "matlab": 0,
+      "delta": 0.0,
+      "passed": true
+    },
+    {
+      "id": "boundary_1",
+      "field": "adaptive_guard",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "boundary_2",
+      "field": "adaptive_guard",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "boundary_3",
+      "field": "adaptive_guard",
+      "python": true,
+      "matlab": true,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "boundary_4",
+      "field": "adaptive_guard",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "id": "boundary_5",
+      "field": "adaptive_guard",
+      "python": false,
+      "matlab": false,
+      "delta": 0,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

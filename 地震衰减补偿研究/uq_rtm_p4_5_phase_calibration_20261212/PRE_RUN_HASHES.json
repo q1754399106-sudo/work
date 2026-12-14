@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-12T05:23:03+00:00",
+  "sha256": {
+    "uq_rtm_p4_5_phase_calibration_20261212/PLAN_ZH.md": "590c890f1d1102249d2668dbaa0b7efc1b1c3624a45020853f98315829b19fdd",
+    "uq_rtm_p4_5_phase_calibration_20261212/DEVELOPMENT_ZH.md": "34179db917da0d4b53f87ff8ff012103ca9bf91c28eef16cefe3ef50725fb40f",
+    "uq_rtm_p4_5_phase_calibration_20261212/config.json": "00758a178f9824000fdf9d79a6db59d3bb14eb93cca4f559c69ca5da87d1b548",
+    "uq_rtm_p4_5_phase_calibration_20261212/scripts/model.py": "8db0974e1b6e5f59957b7ea0b81ec2f100729205d5ebf6ab8578f285131961d7",
+    "uq_rtm_p4_5_phase_calibration_20261212/scripts/experiment.py": "5b55fe6e4b3ad626dedffa328a63b4c2789e7167b5ef5d7028d8a09f073c2835",
+    "uq_rtm_p4_5_phase_calibration_20261212/scripts/p45_fixture.m": "53b953f010a421157e4c0ddf4e41ac745dda1919bc17d7d749ff103715884038",
+    "uq_rtm_p4_5_phase_calibration_20261212/scripts/fixture.py": "87022415be1078acc4b0bee1e82d94955a7636e3d891d60ad8d0d39c2d8838b3",
+    "uq_rtm_p4_5_phase_calibration_20261212/scripts/audit_report_integrity.py": "fb8b0f77ff46fa33c9aecb23cafea16955debec7f76c13e25d0416e3811886c0",
+    "uq_rtm_p4_4_identifiability_20261212/config.json": "d195036f569fc04e086460e76ba100c3b0e31de35b7b8acc394331f947699af0",
+    "uq_rtm_p4_4_identifiability_20261212/scripts/experiment.py": "d01160463962423bab0a2064782e72f6e43b3133e23aef1ec7c77fae6652d11a"
+  }
+}

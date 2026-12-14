@@ -1,0 +1,8 @@
+wide complete 1000 paired trials 32 methods
+weak complete 1000 paired trials 32 methods
+zero complete 1000 paired trials 32 methods
+mismatch complete 1000 paired trials 32 methods
+confounded complete 1000 paired trials 32 methods
+delay complete 1000 paired trials 32 methods
+alias complete 1000 paired trials 32 methods
+checks {"C1_alias": true, "C2_wide": false, "C3_delay": true, "C4_weak": true, "C5_zero": true, "C6_mismatch": true, "C7_confounded": true, "C8_pair": true}

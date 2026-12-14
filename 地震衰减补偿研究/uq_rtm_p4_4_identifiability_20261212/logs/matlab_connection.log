@@ -1,0 +1,4 @@
+File protocol: fresh ping at 2026-12-12 11:32:48 Asia/Shanghai, done, sqrt4 = 2.
+Native MATLAB Engine: installed R2024b package built into a task-local directory with no global Python install.
+Native named connection succeeded; MATLAB 24.2.0.3212159 (R2024b) Update 9; sqrt(4) = 2.
+Fixed fixture smoke: 30 cross-language checks; maximum absolute difference 3.9968028886505635e-15.

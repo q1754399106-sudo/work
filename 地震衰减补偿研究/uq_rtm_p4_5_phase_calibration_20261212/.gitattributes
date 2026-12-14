@@ -1,0 +1,3 @@
+# Preserve audited SHA-256 byte sequences on checkout.
+* -text
+*.gz binary

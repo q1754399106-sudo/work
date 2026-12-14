@@ -1,0 +1,120 @@
+{
+  "formal_seed": 2026121244,
+  "smoke_seed": 2026121245,
+  "fixture_seed": 2026121246,
+  "trials": 1000,
+  "smoke_trials": 8,
+  "batch": 100,
+  "fixture_trials": 3,
+  "f_min": 10,
+  "f_max": 34,
+  "df": 0.5,
+  "reference_frequency": 25,
+  "times": [
+    1,
+    0.5,
+    0.75
+  ],
+  "blocks": 8,
+  "traces": 6,
+  "alias_bias": 0.005,
+  "delay_s": 0.002,
+  "q_range": [
+    30,
+    600
+  ],
+  "t7": 2.364624,
+  "critical_one_sided": 1.645,
+  "ci_normal": 1.959963984540054,
+  "external_sigma": [
+    0.0005,
+    0.0008,
+    0.0006
+  ],
+  "biased_shift": [
+    0.005,
+    0.003,
+    -0.004
+  ],
+  "shared_shift": [
+    -0.005,
+    0.005,
+    0.005
+  ],
+  "z_agreement": 3,
+  "phase_eta_tolerance": 0.004,
+  "legacy_gain_constant": 360,
+  "max_gain": 10,
+  "tail_fraction": 0.1,
+  "worse_tol": 1e-12,
+  "fixture_tol": 1e-10,
+  "alias_margin": -0.02,
+  "noninferiority_margin": 0.005,
+  "alias_worse_reduction": 0.2,
+  "delay_open_increase": 0.1,
+  "regimes": {
+    "wide": [
+      120,
+      0.45,
+      0,
+      0,
+      0.08,
+      0,
+      0
+    ],
+    "weak": [
+      800,
+      0.2,
+      0.4,
+      0.42,
+      0.08,
+      0,
+      0
+    ],
+    "zero": [
+      null,
+      0,
+      0,
+      0,
+      0.08,
+      0,
+      0
+    ],
+    "mismatch": [
+      120,
+      0.2,
+      0,
+      0,
+      0.08,
+      0.15,
+      0
+    ],
+    "confounded": [
+      120,
+      0.2,
+      0,
+      0,
+      0.08,
+      0.15,
+      0.075
+    ],
+    "delay": [
+      120,
+      0.2,
+      0,
+      0,
+      0.08,
+      0,
+      0
+    ],
+    "alias": [
+      120,
+      0.2,
+      0,
+      0,
+      0.08,
+      0,
+      0
+    ]
+  }
+}
