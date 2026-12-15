@@ -1,0 +1,659 @@
+{
+  "archive_sha256": "13398377424aca6f279917557b90179edc187bd9748212954740a3d64a463128",
+  "archive_bytes": 609421244,
+  "areas": {
+    "AREA_1": {
+      "surface": {},
+      "vsp": {}
+    },
+    "AREA_2": {
+      "surface": {},
+      "vsp": {}
+    },
+    "AREA_3": {
+      "surface": {},
+      "vsp": {}
+    },
+    "AREA_4": {
+      "surface": {
+        "SUMXCOR.SGY": {
+          "meta": {
+            "file": "application\\Disk 2\\AREA_4\\SURFACE\\SUMXCOR.SGY",
+            "bytes": 34444682,
+            "endian": ">",
+            "dt_us": 2000,
+            "dt_s": 0.002,
+            "ns": 751,
+            "t_max_s": 1.5,
+            "fmt_code": 3,
+            "n_traces_total": 19771,
+            "n_traces_read": 2000,
+            "gain_n_min_max_uniq": [
+              -10,
+              6,
+              17
+            ],
+            "fldr_min_max_uniq": [
+              16,
+              464,
+              29
+            ],
+            "tracf_min_max_uniq": [
+              1,
+              48,
+              48
+            ],
+            "gelev_min_max_uniq": [
+              0,
+              4193000,
+              79
+            ],
+            "offset_min_max_uniq": [
+              -3080,
+              3080,
+              788
+            ],
+            "trid_uniq": [
+              1
+            ],
+            "ebcdic_head": [
+              "MADISON LINE 4, RECORDED OVER REDBIRD OIL FIELD, WYOMING, NOV 20-DEC 16, 1978.",
+              "SOURCE: VIBROSEIS; SWEEP: 75-15 HZ, 14S LONG; 110' GROUP & VP INTERVAL.",
+              "RECORD LENGTH=3 SEC  SAMPLE INTERVAL=2 MSEC",
+              "THE DATA ON THIS FILE ARE DEMULTIPLEXED, SUMMED, AND CROSSCORRELATED",
+              "RECORDS.  THE DATA WERE \"WHITENED\" BEFORE CROSSCORRELATION BY APPLYING",
+              "A 1S AGC AFTER SUMMING.",
+              "***  ONLY 1.5S OF DATA WERE OUPUT TO THIS FILE  ***",
+              "Data sample format is 16-bit integer.  Use the weighting factor stored in",
+              "bytes 169-170 of the trace header to recover the floating point",
+              "amplitudes of each trace.  The weighting factor is defined as 2**-N where"
+            ]
+          },
+          "zero_agc": {
+            "n_live_traces": 1819,
+            "t_eval_window_s": [
+              0.5,
+              1.3
+            ],
+            "rms_slope_db_per_s": -26.68488521977817,
+            "rms_decay_r2": 0.9965650788366913,
+            "rms_total_drop_db": -10.459431148379167,
+            "rms_range_db": 10.459431148379167,
+            "rms_p90_p10_med_db": 13.716672163354133,
+            "passband_20db_hz": [
+              11.71875,
+              44.921875
+            ],
+            "spec_fit_band_hz": [
+              12.0,
+              44.921875
+            ],
+            "shallow_win_s": [
+              0.5,
+              0.8200000000000001
+            ],
+            "deep_win_s": [
+              0.98,
+              1.3
+            ],
+            "dt_win_s": 0.4800000000000001,
+            "lsr_slope_per_hz": -0.04886724433637449,
+            "lsr_r2": 0.8930590122200159,
+            "raw_invq1000_est": 32.40609788088927,
+            "raw_q_est": 30.858389790574765,
+            "shallow_abs_slope": -0.06481382475827271,
+            "deep_abs_slope": -0.11368106909464724,
+            "centroid_shallow_hz": 23.521210880579243,
+            "centroid_deep_hz": 20.64005121881371,
+            "pass_zero_agc_rms_slope": true
+          }
+        },
+        "FINALSTK.SGY": {
+          "meta": {
+            "file": "application\\Disk 2\\AREA_4\\SURFACE\\FINALSTK.SGY",
+            "bytes": 2830866,
+            "endian": ">",
+            "dt_us": 2000,
+            "dt_s": 0.002,
+            "ns": 751,
+            "t_max_s": 1.5,
+            "fmt_code": 3,
+            "n_traces_total": 1623,
+            "n_traces_read": 1623,
+            "gain_n_min_max_uniq": [
+              15,
+              19,
+              5
+            ],
+            "fldr_min_max_uniq": [
+              2,
+              864,
+              85
+            ],
+            "tracf_min_max_uniq": [
+              1,
+              47,
+              26
+            ],
+            "gelev_min_max_uniq": [
+              3976000,
+              4413000,
+              283
+            ],
+            "offset_min_max_uniq": [
+              -2309,
+              2968,
+              172
+            ],
+            "trid_uniq": [
+              1
+            ],
+            "ebcdic_head": [
+              "MADISON LINE 4, RECORDED OVER REDBIRD OIL FIELD, WY, NOV 20 - DEC 20, 1978.",
+              "SOURCE: VIBROSEIS; SWEEP: 75-15 HZ, 14S LONG; 110' GROUP & VP INTERVAL.",
+              "CROSSCORRELATED RECORD LENGTH= 3SEC; SAMPLE INTERVAL=2 MSEC",
+              "The data in this file were reprocessed in 1995 by the USGS using a",
+              "state-of-the-art seismic data processing system.  Only 1.5 s of data",
+              "were stacked.",
+              "Input were crosscorrelated records that were \"whitened\" before",
+              "crosscorrelation by applying a 1s agc immediately prior to the",
+              "crosscorrelation process.",
+              "Generalized Processing flow:"
+            ]
+          },
+          "zero_agc": {
+            "n_live_traces": 1623,
+            "t_eval_window_s": [
+              0.5,
+              1.3
+            ],
+            "rms_slope_db_per_s": -9.17251048400265,
+            "rms_decay_r2": 0.930174522557968,
+            "rms_total_drop_db": -3.3596571352850333,
+            "rms_range_db": 3.4506346906823353,
+            "rms_p90_p10_med_db": 5.1978355276767125,
+            "passband_20db_hz": [
+              10.7421875,
+              75.1953125
+            ],
+            "spec_fit_band_hz": [
+              12.0,
+              45.0
+            ],
+            "shallow_win_s": [
+              0.5,
+              0.8200000000000001
+            ],
+            "deep_win_s": [
+              0.98,
+              1.3
+            ],
+            "dt_win_s": 0.4800000000000001,
+            "lsr_slope_per_hz": -0.024779370110465174,
+            "lsr_r2": 0.6483200057823204,
+            "raw_invq1000_est": 16.43233016576707,
+            "raw_q_est": 60.85564189084193,
+            "shallow_abs_slope": 0.030528527383135665,
+            "deep_abs_slope": 0.005749157272670495,
+            "centroid_shallow_hz": 31.33530131448362,
+            "centroid_deep_hz": 29.094832089146756,
+            "pass_zero_agc_rms_slope": true
+          }
+        }
+      },
+      "vsp": {
+        "COLLINS\\RAWVSP.SGY": {
+          "meta": {
+            "file": "application\\Disk 2\\AREA_4\\VSP\\COLLINS\\RAWVSP.SGY",
+            "bytes": 3111120,
+            "endian": ">",
+            "dt_us": 1000,
+            "dt_s": 0.001,
+            "ns": 3000,
+            "t_max_s": 2.9989999999999997,
+            "fmt_code": 3,
+            "n_traces_total": 498,
+            "n_traces_read": 498,
+            "gain_n_min_max_uniq": [
+              -10,
+              3,
+              14
+            ],
+            "fldr_min_max_uniq": [
+              0,
+              0,
+              1
+            ],
+            "tracf_min_max_uniq": [
+              1,
+              134,
+              134
+            ],
+            "gelev_min_max_uniq": [
+              0,
+              0,
+              1
+            ],
+            "offset_min_max_uniq": [
+              15,
+              29089,
+              131
+            ],
+            "trid_uniq": [
+              1
+            ],
+            "ebcdic_head": [
+              "VSP Data from the Coronado Collins no. W-1 Well,",
+              "Weston County, WY; T. 45 N., R. 61 W., sec 33.",
+              "Water supply well for the Newcastle Oil Field.",
+              "This file contains 6 data sets from 3 VSP's as follows:",
+              "Set #1: Zero offset VSP",
+              "Set #2: Zero offset VSP w/ time break corrections",
+              "Set #2: 1 mile offset VSP",
+              "Set #3: 1 mile offset VSP w/ time break corrections",
+              "Set #4: 1/2 mile offset VSP",
+              "Set #6: 1/2 mile offset VSP w/ time break corrections"
+            ]
+          },
+          "vsp_audit": {
+            "best_ch": null,
+            "channel_stats": {}
+          }
+        },
+        "ETSI\\AIRVSP.SGY": {
+          "meta": {
+            "file": "application\\Disk 2\\AREA_4\\VSP\\ETSI\\AIRVSP.SGY",
+            "bytes": 2191440,
+            "endian": ">",
+            "dt_us": 1000,
+            "dt_s": 0.001,
+            "ns": 2000,
+            "t_max_s": 1.9989999999999999,
+            "fmt_code": 3,
+            "n_traces_total": 516,
+            "n_traces_read": 516,
+            "gain_n_min_max_uniq": [
+              -10,
+              2,
+              10
+            ],
+            "fldr_min_max_uniq": [
+              0,
+              989,
+              129
+            ],
+            "tracf_min_max_uniq": [
+              1,
+              4,
+              4
+            ],
+            "gelev_min_max_uniq": [
+              0,
+              0,
+              1
+            ],
+            "offset_min_max_uniq": [
+              10,
+              3030,
+              124
+            ],
+            "trid_uniq": [
+              1
+            ],
+            "ebcdic_head": [
+              "Stacked VSP data from the Bechtel ETSI no. 0-1;",
+              "NW1/4NE1/4 sec. 28, T. 36 N., R. 62 E., Niobrara County, Wyoming",
+              "Recorded August, 1978",
+              "4-channel reccords",
+              "Files 1-6, 7-129, depths 10-110, 3030-670 ft. @ 20 ft. intervals",
+              "Mean source distance from well = 500 ft.",
+              "Channel 1: Downhole geophone",
+              "Channel 2: Time-break Accelerometer",
+              "Channel 3: Monitor Geophone",
+              "Channel 4: Surface Geophone (400' from well)"
+            ]
+          },
+          "vsp_audit": {
+            "best_ch": 1,
+            "channel_stats": {
+              "1": {
+                "n": 129,
+                "fb_p05_p95_s": [
+                  0.15,
+                  0.30279999999999996
+                ],
+                "fb_mono_abs_r": 0.616,
+                "pk_p90_p10_ratio": 6.6
+              },
+              "2": {
+                "n": 129,
+                "fb_p05_p95_s": [
+                  0.05,
+                  0.051000000000000004
+                ],
+                "fb_mono_abs_r": 0.0,
+                "pk_p90_p10_ratio": 2.01
+              },
+              "3": {
+                "n": 129,
+                "fb_p05_p95_s": [
+                  0.0874,
+                  0.088
+                ],
+                "fb_mono_abs_r": 0.0,
+                "pk_p90_p10_ratio": 1.13
+              },
+              "4": {
+                "n": 129,
+                "fb_p05_p95_s": [
+                  0.088,
+                  0.08959999999999999
+                ],
+                "fb_mono_abs_r": 0.0,
+                "pk_p90_p10_ratio": 1.85
+              }
+            },
+            "n_valid_levels": 129,
+            "t_1w_range_s": [
+              0.108,
+              0.309
+            ],
+            "dt_1w_mean_s": 0.11332558139534879,
+            "direct_amp_slope_db_per_s": -122.46497967253761,
+            "passband_20db_hz": [
+              7.8125,
+              117.1875
+            ],
+            "q_fit_band_hz": [
+              12.0,
+              65.0
+            ],
+            "lsr_slope_per_hz": 0.0020941752649324048,
+            "lsr_r2": 0.01946774100046189,
+            "invq1000_vsp": -5.882137837034759,
+            "Q_vsp": null,
+            "fc_shallow_hz": 37.086688007725755,
+            "fc_deep_hz": 37.18324359618539
+          }
+        },
+        "ETSI\\EXPLVSP1.SGY": {
+          "meta": {
+            "file": "application\\Disk 2\\AREA_4\\VSP\\ETSI\\EXPLVSP1.SGY",
+            "bytes": 139280,
+            "endian": ">",
+            "dt_us": 1000,
+            "dt_s": 0.001,
+            "ns": 2000,
+            "t_max_s": 1.9989999999999999,
+            "fmt_code": 3,
+            "n_traces_total": 32,
+            "n_traces_read": 32,
+            "gain_n_min_max_uniq": [
+              0,
+              2,
+              3
+            ],
+            "fldr_min_max_uniq": [
+              1,
+              56,
+              32
+            ],
+            "tracf_min_max_uniq": [
+              1,
+              1,
+              1
+            ],
+            "gelev_min_max_uniq": [
+              0,
+              0,
+              1
+            ],
+            "offset_min_max_uniq": [
+              100,
+              3025,
+              32
+            ],
+            "trid_uniq": [
+              1
+            ],
+            "ebcdic_head": [
+              "Explosive source VSP data from the Bechtel ETSI no. 0-1;",
+              "NW1/4NE1/4 sec. 28, T. 36 N., R. 62 E., Niobrara County, Wyoming",
+              "Recorded March, 1975",
+              "Mean source distance from well = 150 ft.",
+              "Downhole geophone only",
+              "Files 1-32, depths 3025,3000,2875,2800-100 ft. @ 100 ft. intervals"
+            ]
+          },
+          "vsp_audit": {
+            "best_ch": 1,
+            "channel_stats": {
+              "1": {
+                "n": 32,
+                "fb_p05_p95_s": [
+                  0.05365,
+                  0.2469
+                ],
+                "fb_mono_abs_r": 0.826,
+                "pk_p90_p10_ratio": 6.56
+              }
+            },
+            "n_valid_levels": 31,
+            "t_1w_range_s": [
+              0.052000000000000005,
+              0.543
+            ],
+            "dt_1w_mean_s": 0.17040000000000002,
+            "direct_amp_slope_db_per_s": 16.538583330314726,
+            "passband_20db_hz": [
+              7.8125,
+              117.1875
+            ],
+            "q_fit_band_hz": [
+              12.0,
+              65.0
+            ],
+            "lsr_slope_per_hz": 0.022172704209725655,
+            "lsr_r2": 0.3239373984681433,
+            "invq1000_vsp": -41.41896099404125,
+            "Q_vsp": null,
+            "fc_shallow_hz": 37.07345218046949,
+            "fc_deep_hz": 41.370973062270245
+          }
+        },
+        "ETSI\\EXPLVSP2.SGY": {
+          "meta": {
+            "file": "application\\Disk 2\\AREA_4\\VSP\\ETSI\\EXPLVSP2.SGY",
+            "bytes": 491200,
+            "endian": ">",
+            "dt_us": 1000,
+            "dt_s": 0.001,
+            "ns": 2000,
+            "t_max_s": 1.9989999999999999,
+            "fmt_code": 3,
+            "n_traces_total": 115,
+            "n_traces_read": 115,
+            "gain_n_min_max_uniq": [
+              -10,
+              4,
+              12
+            ],
+            "fldr_min_max_uniq": [
+              1,
+              115,
+              115
+            ],
+            "tracf_min_max_uniq": [
+              1,
+              1,
+              1
+            ],
+            "gelev_min_max_uniq": [
+              0,
+              0,
+              1
+            ],
+            "offset_min_max_uniq": [
+              25,
+              12875,
+              113
+            ],
+            "trid_uniq": [
+              1
+            ],
+            "ebcdic_head": [
+              "Explosive source VSP data from the Bechtel ETSI no. 0-1;",
+              "NW1/4NE1/4 sec. 28, T. 36 N., R. 62 E., Niobrara County, Wyoming",
+              "Recorded July, 1976",
+              "Mean source distance from well = 150 ft.",
+              "Downhole geophone only",
+              "Files 1-115, depths 2875-25 ft. @ 25 ft. intervals"
+            ]
+          },
+          "vsp_audit": {
+            "best_ch": 1,
+            "channel_stats": {
+              "1": {
+                "n": 115,
+                "fb_p05_p95_s": [
+                  0.02,
+                  0.1976
+                ],
+                "fb_mono_abs_r": 0.993,
+                "pk_p90_p10_ratio": 103.96
+              }
+            },
+            "n_valid_levels": 90,
+            "t_1w_range_s": [
+              0.051000000000000004,
+              0.20700000000000002
+            ],
+            "dt_1w_mean_s": 0.09676666666666661,
+            "direct_amp_slope_db_per_s": -54.56483728100474,
+            "passband_20db_hz": [
+              7.8125,
+              117.1875
+            ],
+            "q_fit_band_hz": [
+              12.0,
+              65.0
+            ],
+            "lsr_slope_per_hz": 0.017597317913889916,
+            "lsr_r2": 0.2536431576204451,
+            "invq1000_vsp": -57.885638260182056,
+            "Q_vsp": null,
+            "fc_shallow_hz": 39.00261656203132,
+            "fc_deep_hz": 42.699631750263094
+          }
+        },
+        "REDBIRD\\RAWVSP.SGY": {
+          "meta": {
+            "file": "application\\Disk 2\\AREA_4\\VSP\\REDBIRD\\RAWVSP.SGY",
+            "bytes": 1593600,
+            "endian": ">",
+            "dt_us": 1000,
+            "dt_s": 0.001,
+            "ns": 2000,
+            "t_max_s": 1.9989999999999999,
+            "fmt_code": 3,
+            "n_traces_total": 375,
+            "n_traces_read": 375,
+            "gain_n_min_max_uniq": [
+              -5,
+              16,
+              10
+            ],
+            "fldr_min_max_uniq": [
+              8,
+              999,
+              125
+            ],
+            "tracf_min_max_uniq": [
+              1,
+              3,
+              3
+            ],
+            "gelev_min_max_uniq": [
+              0,
+              0,
+              1
+            ],
+            "offset_min_max_uniq": [
+              100,
+              3325,
+              118
+            ],
+            "trid_uniq": [
+              1
+            ],
+            "ebcdic_head": [
+              "Stacked VSP data from the Mule Creek Oil co. Fee No. 1 well,",
+              "NE1/4SE1/4 sec. 25, T. 38 N., R. 62 E., Niobrara County, Wyoming",
+              "Recorded July 26-August 1, 1977",
+              "3-channel reccords, 1-125, depths 3325 - 500 ft. @ 25 ft. intervals",
+              "                                  400 - 100 ft. @ 100 ft. intervals",
+              "NOTE:  there are 2 records for the following levels because either",
+              "the source location changed or the water bell was filled with more",
+              "water, therefore changing the source waveform.",
+              "Levels: 2650, 2300, 1975, 1650, 1425, 1075, 625.",
+              "Channel 1: Downhole geophone"
+            ]
+          },
+          "vsp_audit": {
+            "best_ch": 1,
+            "channel_stats": {
+              "1": {
+                "n": 125,
+                "fb_p05_p95_s": [
+                  0.10260000000000001,
+                  0.32780000000000004
+                ],
+                "fb_mono_abs_r": 0.99,
+                "pk_p90_p10_ratio": 7.81
+              },
+              "2": {
+                "n": 125,
+                "fb_p05_p95_s": [
+                  0.008,
+                  0.013000000000000001
+                ],
+                "fb_mono_abs_r": 0.0,
+                "pk_p90_p10_ratio": 2.0
+              },
+              "3": {
+                "n": 125,
+                "fb_p05_p95_s": [
+                  0.0,
+                  0.04
+                ],
+                "fb_mono_abs_r": 0.0,
+                "pk_p90_p10_ratio": 1.86
+              }
+            },
+            "n_valid_levels": 125,
+            "t_1w_range_s": [
+              0.067,
+              0.332
+            ],
+            "dt_1w_mean_s": 0.17170731707317072,
+            "direct_amp_slope_db_per_s": -98.64923550202866,
+            "passband_20db_hz": [
+              7.8125,
+              113.28125
+            ],
+            "q_fit_band_hz": [
+              12.0,
+              65.0
+            ],
+            "lsr_slope_per_hz": -0.009633956310930331,
+            "lsr_r2": 0.12881284157076733,
+            "invq1000_vsp": 17.859364348026375,
+            "Q_vsp": 55.993034271150265,
+            "fc_shallow_hz": 38.399919488976956,
+            "fc_deep_hz": 37.480399071291565
+          }
+        }
+      }
+    }
+  }
+}

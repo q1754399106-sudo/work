@@ -1,0 +1,22 @@
+{
+  "all_pass": true,
+  "M1_p2_parity": {
+    "status": "PASS",
+    "max_w_diff": 0,
+    "max_ts_diff": 0
+  },
+  "M2_l302_table_bisection_stop": {
+    "status": "PASS",
+    "max_terrain_stop_err_m": 1.8900436771218665E-12,
+    "used_table": true
+  },
+  "M3_cached_table_bit_parity": {
+    "status": "PASS",
+    "max_diff": 0
+  },
+  "M4_inc60_cap_and_zero_nan": {
+    "status": "PASS",
+    "max_w_above_60deg": 9.9999997473787516E-5,
+    "bad_entries": 0
+  }
+}

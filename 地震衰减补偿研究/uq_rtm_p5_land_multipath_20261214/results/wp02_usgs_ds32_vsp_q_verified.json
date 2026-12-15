@@ -1,0 +1,237 @@
+{
+  "AREA_1_RAWVSP": {
+    "n_valid_depth_levels": 16,
+    "n_below_weathering": 13,
+    "depth_m_range": [
+      792.5,
+      975.4
+    ],
+    "depth_m_eval_range": [
+      829.1,
+      975.4
+    ],
+    "t_1w_range_s": [
+      0.4,
+      0.467
+    ],
+    "v_avg_m_s": 1215.5,
+    "r_depth_vs_t1w": 0.9996,
+    "direct_amp_slope_db_s": -56.16,
+    "passband_20db_hz": [
+      5.9,
+      119.1
+    ],
+    "fit_band_hz": [
+      15.0,
+      55.0
+    ],
+    "q_downhole_only": {
+      "invq1000_panel": 18.413,
+      "se_jk8_invq1000": 29.611,
+      "Q_panel": 54.3,
+      "r2_2d": 0.014,
+      "invq1000_sr": 15.905,
+      "Q_sr": 62.9,
+      "r2_sr": 0.368,
+      "dt_1w_thirds_s": 0.041
+    },
+    "q_monitor_normalized": {
+      "invq1000_panel": 17.052,
+      "se_jk8_invq1000": 29.569,
+      "Q_panel": 58.6,
+      "r2_2d": 0.012,
+      "invq1000_sr": 14.352,
+      "Q_sr": 69.7,
+      "r2_sr": 0.303,
+      "dt_1w_thirds_s": 0.041
+    }
+  },
+  "AREA_2_AIRVSP": {
+    "n_valid_depth_levels": 96,
+    "n_below_weathering": 81,
+    "depth_m_range": [
+      116.4,
+      1054.9
+    ],
+    "depth_m_eval_range": [
+      256.3,
+      1054.9
+    ],
+    "t_1w_range_s": [
+      0.15,
+      0.372
+    ],
+    "v_avg_m_s": 4118.0,
+    "r_depth_vs_t1w": 0.9956,
+    "direct_amp_slope_db_s": -93.37,
+    "passband_20db_hz": [
+      5.9,
+      98.6
+    ],
+    "fit_band_hz": [
+      15.0,
+      55.0
+    ],
+    "q_downhole_only": {
+      "invq1000_panel": 5.236,
+      "se_jk8_invq1000": 22.224,
+      "Q_panel": 191.0,
+      "r2_2d": 0.002,
+      "invq1000_sr": 15.809,
+      "Q_sr": 63.3,
+      "r2_sr": 0.621,
+      "dt_1w_thirds_s": 0.13
+    },
+    "q_monitor_normalized": {
+      "invq1000_panel": 30.674,
+      "se_jk8_invq1000": 13.455,
+      "Q_panel": 32.6,
+      "r2_2d": 0.061,
+      "invq1000_sr": 29.314,
+      "Q_sr": 34.1,
+      "r2_sr": 0.306,
+      "dt_1w_thirds_s": 0.13
+    }
+  },
+  "AREA_3_BELLCREEK_RAWVSP": {
+    "n_valid_depth_levels": 366,
+    "n_below_weathering": 311,
+    "depth_m_range": [
+      54.9,
+      2164.1
+    ],
+    "depth_m_eval_range": [
+      384.0,
+      2164.1
+    ],
+    "t_1w_range_s": [
+      0.16,
+      0.835
+    ],
+    "v_avg_m_s": 2947.1,
+    "r_depth_vs_t1w": 0.9963,
+    "direct_amp_slope_db_s": -48.98,
+    "passband_20db_hz": [
+      5.9,
+      74.2
+    ],
+    "fit_band_hz": [
+      15.0,
+      55.0
+    ],
+    "q_downhole_only": {
+      "invq1000_panel": 20.004,
+      "se_jk8_invq1000": 4.267,
+      "Q_panel": 50.0,
+      "r2_2d": 0.103,
+      "invq1000_sr": 19.63,
+      "Q_sr": 50.9,
+      "r2_sr": 0.774,
+      "dt_1w_thirds_s": 0.383
+    },
+    "q_monitor_normalized": {
+      "invq1000_panel": 3.811,
+      "se_jk8_invq1000": 5.473,
+      "Q_panel": 262.4,
+      "r2_2d": 0.003,
+      "invq1000_sr": -14.334,
+      "Q_sr": null,
+      "r2_sr": 0.365,
+      "dt_1w_thirds_s": 0.383
+    }
+  },
+  "AREA_4_REDBIRD_RAWVSP": {
+    "n_valid_depth_levels": 124,
+    "n_below_weathering": 105,
+    "depth_m_range": [
+      61.0,
+      1013.5
+    ],
+    "depth_m_eval_range": [
+      266.7,
+      1013.5
+    ],
+    "t_1w_range_s": [
+      0.067,
+      0.332
+    ],
+    "v_avg_m_s": 3515.3,
+    "r_depth_vs_t1w": 0.9911,
+    "direct_amp_slope_db_s": -95.87,
+    "passband_20db_hz": [
+      5.9,
+      72.3
+    ],
+    "fit_band_hz": [
+      15.0,
+      45.0
+    ],
+    "q_downhole_only": {
+      "invq1000_panel": -3.902,
+      "se_jk8_invq1000": 23.32,
+      "Q_panel": null,
+      "r2_2d": 0.0,
+      "invq1000_sr": -4.237,
+      "Q_sr": null,
+      "r2_sr": 0.003,
+      "dt_1w_thirds_s": 0.131
+    },
+    "q_monitor_normalized": {
+      "invq1000_panel": 178.622,
+      "se_jk8_invq1000": 66.6,
+      "Q_panel": 5.6,
+      "r2_2d": 0.264,
+      "invq1000_sr": 209.791,
+      "Q_sr": 4.8,
+      "r2_sr": 0.447,
+      "dt_1w_thirds_s": 0.131
+    }
+  },
+  "AREA_4_ETSI_AIRVSP": {
+    "n_valid_depth_levels": 124,
+    "n_below_weathering": 105,
+    "depth_m_range": [
+      33.5,
+      923.5
+    ],
+    "depth_m_eval_range": [
+      301.8,
+      923.5
+    ],
+    "t_1w_range_s": [
+      0.115,
+      0.31
+    ],
+    "v_avg_m_s": 4668.7,
+    "r_depth_vs_t1w": 0.9967,
+    "direct_amp_slope_db_s": -115.8,
+    "passband_20db_hz": [
+      5.9,
+      119.1
+    ],
+    "fit_band_hz": [
+      15.0,
+      45.0
+    ],
+    "q_downhole_only": {
+      "invq1000_panel": 53.924,
+      "se_jk8_invq1000": 23.139,
+      "Q_panel": 18.5,
+      "r2_2d": 0.041,
+      "invq1000_sr": 50.749,
+      "Q_sr": 19.7,
+      "r2_sr": 0.231,
+      "dt_1w_thirds_s": 0.084
+    },
+    "q_monitor_normalized": {
+      "invq1000_panel": 22.154,
+      "se_jk8_invq1000": 70.444,
+      "Q_panel": 45.1,
+      "r2_2d": 0.004,
+      "invq1000_sr": 23.594,
+      "Q_sr": 42.4,
+      "r2_sr": 0.018,
+      "dt_1w_thirds_s": 0.084
+    }
+  }
+}

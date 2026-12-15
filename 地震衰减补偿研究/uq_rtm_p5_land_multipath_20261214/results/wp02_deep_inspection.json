@@ -1,0 +1,253 @@
+{
+  "ebcdic": {
+    "NVSP1.SGY": "C 1 CLIENT UNION PACIFIC RESOURCES CO.                         CREW N0\nC 2 LINE           AREA  STRATTON               MAP ID WARDNER GP 202\nC 3 REEL NO          DAY-START OF REEL      YEAR               OBSERVER\nC 4 INSTRUMENT: MFG SERVIC    MODEL             SERIAL NO\nC 5 DATA TRACES/RECORD  1     AUXILIARY TRACES/RECORD         CDP FOLD\nC 6 SAMPLE INTERVAL  2000   SAMPLES/TRACE 2000  BITS/IN      BYTES/SAMPLE 4\nC 7 RECORDING FORMAT         FORMAT THIS REEL       MEASUREMENT SYSTEM\nC 8 SAMPLE CODE: FLOATING PT\nC 9 GAIN TYPE:\nC10 FILTERS: ALIAS 250 HZ  NOTCH   0 HZ  BAND  10 - 120 HZ  SLOPE  18- 36 DB/OCT\nC11 SOURCE: TYPE:VIB        NUMBER/POINT        POINT INTERVAL\nC12     PATTERN:                           LENGTH        WIDTH\nC13 SWEEP: START  10HZ   END 120 HZ  LENGTH 14000MS  CHANNEL NO     TYPE\nC14 TAPER: START LENGTH   300 MS  END LENGTH   300 MS  TYPE COS**2\nC15 SPREAD: OFFSET        MAX DISTANCE        GROUP INTERVAL\nC16 GEOPHONES: PER GROUP    SPACING      FREQUENCY     MFG          MODEL\nC17     PATTERN:                           LENGTH        WIDTH\nC18 TRACES SORTED BY:\nC19 AMPLITUDE RECOVERY:SPHERICAL DIV\nC20 MAP PROJECTION                      ZONE ID       COORDINATE UNITS\nC21 PROCESSING:\nC22 PROCESSING:\nC23 COMPANY:     UNION PACIFIC RESOURCES CO.\nC24 FIELD:       STRATTON\nC25 WELL:        WARDNER GP 202\nC26 .\nC27 UPGOING WAVEFIELD AFTER NORMALIZATION AND WAVESHAPE\nC28 DECONVOLUTION\nC29 ************   NOT SHIFTED TO DATUM   ******************\nC30 .\nC31 SOURCE OFFSET: 2113.44 FT.  AZI.= 5.13 DEG. N. ELEV.= 104.9FT.\nC32 .\nC33 THE SOURCE OFFSET USED IN MODEL WAS : 1913.26 FT.\nC34 THIS WAS USED BECAUSE WELL WAS -200.33 FT. SOUTH OF MODEL ZERO\nC35 WHICH IS AT THE 175 WELL.\nC36 .\nC37 TRACE IN EACH RECORD IS THE VERTICAL COMPONENT RECORDED IN ONEWAY TIME.\nC38\nC39\nC40 END EBCDIC",
+    "NVSP2.SGY": "C 1 CLIENT UNION PACIFIC RESOURCES CO.                         CREW N0\nC 2 LINE           AREA  STRATTON               MAP ID WARDNER GP 202\nC 3 REEL NO          DAY-START OF REEL      YEAR               OBSERVER\nC 4 INSTRUMENT: MFG SERVIC    MODEL             SERIAL NO\nC 5 DATA TRACES/RECORD  1     AUXILIARY TRACES/RECORD         CDP FOLD\nC 6 SAMPLE INTERVAL  4000   SAMPLES/TRACE  500  BITS/IN      BYTES/SAMPLE 4\nC 7 RECORDING FORMAT         FORMAT THIS REEL       MEASUREMENT SYSTEM\nC 8 SAMPLE CODE: FLOATING PT\nC 9 GAIN TYPE:\nC10 FILTERS: ALIAS 250 HZ  NOTCH   0 HZ  BAND  10 - 120 HZ  SLOPE  18- 36 DB/OCT\nC11 SOURCE: TYPE:VIB        NUMBER/POINT        POINT INTERVAL\nC12     PATTERN:                           LENGTH        WIDTH\nC13 SWEEP: START  10HZ   END 120 HZ  LENGTH 14000MS  CHANNEL NO     TYPE\nC14 TAPER: START LENGTH   300 MS  END LENGTH   300 MS  TYPE COS**2\nC15 SPREAD: OFFSET        MAX DISTANCE        GROUP INTERVAL\nC16 GEOPHONES: PER GROUP    SPACING      FREQUENCY     MFG          MODEL\nC17     PATTERN:                           LENGTH        WIDTH\nC18 TRACES SORTED BY:\nC19 AMPLITUDE RECOVERY:SPHERICAL DIV\nC20 MAP PROJECTION                      ZONE ID       COORDINATE UNITS\nC21 PROCESSING:\nC22 PROCESSING:\nC23 COMPANY:     UNION PACIFIC RESOURCES CO.\nC24 FIELD:       STRATTON\nC25 WELL:        WARDNER GP 202\nC26 .\nC27 SOURCE OFFSET: 2113.44 FT.  AZI.= 5.13 DEG. N. ELEV.= 104.9FT.\nC28 THE SOURCE IN HEADERS IS THAT USED FOR MIGRATION : 1913.26 FT.\nC29 THIS WAS USED BECAUSE WELL WAS -200.33 FT. SOUTH OF MODEL ZERO\nC30 WHICH IS AT THE 175 WELL.\nC31 .\nC32 MUTED TIME MIGRATION OF THE UPGOING WAVEFIELD AFTER\nC33 WAVESHAPE DECONVOLUTION OVER TIME INTERVAL 1.0 TO 3.0 SEC.\nC34 LATERAL EXTENT OF MIGRATION: -500 TO 1500 FT.)\nC35 80 CDP TRACES ( 25 FT. SPACING )   500 SAMPLES PER TRACE\nC36 CENTERDIP= 0  APERATURE= +-20      FLAT2.MOD USED\nC37 ********  SHIFTED TO DATUM  -0.041 SEC.  *******\nC38 TRACES IN RECORD ARE IN TWO-WAY TIME.\nC39\nC40 END EBCDIC",
+    "swath_1_head25mb.sgy": "C 1 CLIENT: BUREAU OF ECONOMIC GEOLOGY  COMPANY: HALLIBURTON GS CREW: #1768\nC 2 SURVEY: WARDNER LEASE 3-D (STRATTON FIELD)       AREA: NUECES CO, TEXAS\nC 3 RECORDING DATE: 1992\nC 4 2MS SAMPLE INTERVAL   3000 SAMPLES/TRACE   4 BYTES/SAMPLE\nC 5\nC 6 DATA STORED AS SEG-Y FORMAT #1 (IBM FLOATING POINT)\nC 7 KEY STANDARD TRACE HEADERS USED:\nC 8 FFID =  9-12\nC 9 SOURCE X = 73-76  SOURCE Y = 77-80 SOURCE Z = 45-48\nC10    REC X = 81-84     REC Y = 85-88    REC Z = 41-44\nC11 COORD SCALER = 71-72   ELEV. SCALER = 69-70\nC12\nC13 NOTE: X = NORTHING, Y = EASTING (RIGHT-HAND Z-DOWN COORDINATES)\nC14\nC15 NON-STANDARD TRACE HEADERS:\nC16 CHANNEL  = 25-28\nC17    CHANNELS 1-720 ARE LIVE DATA, 996-999 ARE AUXILIARY TRACES\nC18 RECEIVER LINE = 181-184  RECEIVER NUMBER = 185-188\nC19 SOURCE LINE = 189-192  SOURCE NUMBER = 193-196\nC20\nC21 PROCESSED BY EGL: EXPLORATION GEOPHYSICS LABORATORY (PAUL E MURRAY)\nC22 BUREAU OF ECONOMIC GEOLOGY, JACKSON SCHOOL OF GEOSCIENCES, UT - AUSTIN\nC23 **********PROCESSING**********\nC24 1) FIELD SEG-Y FILES REFORMAT TO EGLTOOLS SDF FORMAT\nC25 2) CHANNEL RENUMBERING AND GEOMETRY LOADED TO HEADERS\nC26 3) PADDED TRACES, BAD AND TEST RECORDS REMOVED\nC27 4) REFORMAT TO SEG-Y\nC28\nC29\nC30 SWATH 1 OF 4 CONTAINS FFIDS 1-262\nC31\nC32 COORDINATES ARE IN FEET\nC33 ELLIPSOID: CLARKE 1866\nC34 DATUM = NAD27\nC35 TEXAS STATE PLANE SOUTH ZONE, LAMBERT PROJECTION\nC36 FALSE NORTHING =  485012.85\nC37 FALSE EASTING =  2000000.00\nC38\nC39 written from EGLTools for Matlab on 14-Dec-2009\nC40 END EBCDIC",
+    "cdpgathers_2_80_head25mb.sgy": "C 1 CLIENT                        COMPANY                       CREW NO\nC 2 LINE\nC 3 REEL NO 123456\nC 4\nC 5\nC 6\nC 7\nC 8\nC 9\nC10\nC11\nC12\nC13\nC14\nC15\nC16\nC17\nC18\nC19\nC20\nC21\nC22\nC23  / JOB  xss00000     7 APR 93 / JOB  xss00000     7 APR 93    INPUT    00000\nC24 1   SEGYI.24   EDRMV..7   EDLST..3 / JOB  xss00000     8 APR 93    INPUT\nC25 BEG.L001L024 BEG.L025L040   EDRMV..7   PROFL.17   EDLAB.10   EDLAB.10   EDLA\nC26 B.10   EDLST..3   SEGYOU24\nC27\nC28\nC29\nC30\nC31\nC32\nC33\nC34\nC35\nC36\nC37\nC38\nC39\nC40",
+    "Stratton3D_32bit_head25mb.sgy": "C01 STRATTON 3D Data Set\nC02\nC03 32-bit 3-D Volume\nC04\nC05\nC06 DATA FORMAT      : IBM FLOATING POINT\nC07\nC08 HEADER PARAMETER VALUE LOCATIONS:\nC09 PARAMETER NAME       HEADER CONTAINING VALUE    BYTE RANGE\nC10 ==========================================================\nC11   LINE NUMBER          BINARY                       5 - 8\nC12   DATA FORMAT CODE     BINARY                      25 - 26\nC13\nC14   LINE NUMBER          TRACE                        9 - 12\nC15   CDP NUMBER           TRACE                       21 - 24\nC16   X LOCATION           TRACE                       73 - 76\nC17   Y LOCATION           TRACE                       77 - 80\nC18   X LOCATION           TRACE                       81 - 84\nC19   Y LOCATION           TRACE                       85 - 88\nC20   START TIME           TRACE                      109 - 110\nC21   NUMBER OF SAMPLES    TRACE                      115 - 116\nC22   SAMPLE RATE (USEC)   TRACE                      117 - 118\nC23\nC24\nC25\nC26\nC27\nC28\nC29\nC30\nC31\nC32\nC33\nC34\nC35\nC36\nC37\nC38\nC39 written from EGLTools for Matlab on 16-Mar-2007\nC40  EGL Archive Copy"
+  },
+  "cdpgathers_zero_agc": {
+    "n_live_traces": 1272,
+    "t_eval_window_s": [
+      0.5,
+      2.5
+    ],
+    "rms_slope_db_per_s": -5.622004995159045,
+    "rms_decay_r2": 0.901324666535799,
+    "rms_total_drop_db": -6.3963775634765625,
+    "rms_range_db": 8.869251251220703,
+    "rms_p90_p10_med_db": 10.247937774658205,
+    "passband_20db_hz": [
+      12.6953125,
+      89.84375
+    ],
+    "spec_fit_band_hz": [
+      12.6953125,
+      45.0
+    ],
+    "shallow_win_s": [
+      0.5,
+      1.1
+    ],
+    "deep_win_s": [
+      1.9,
+      2.5
+    ],
+    "dt_win_s": 1.4000000000000001,
+    "lsr_slope_per_hz": -0.09928170996623638,
+    "lsr_r2": 0.9725572746568274,
+    "raw_invq1000_est": 22.573106999632014,
+    "raw_q_est": 44.30050325000905,
+    "shallow_abs_slope": 0.05762342279648833,
+    "deep_abs_slope": -0.041658287169748016,
+    "centroid_shallow_hz": 33.319217662428215,
+    "centroid_deep_hz": 25.311395758311892,
+    "pass_zero_agc_rms_slope": true
+  },
+  "vsp_details": {
+    "NVSP1.SGY": {
+      "n_traces": 72,
+      "dt_ms": 2.0,
+      "ns": 2000,
+      "offset_hdr": 1913,
+      "gelev_range": [
+        3870,
+        6710
+      ],
+      "gelev_step_med": -40.0,
+      "sample_rows_head": [
+        [
+          0,
+          6710,
+          48.1937255859375,
+          10.311659812927246,
+          0.29,
+          2.94
+        ],
+        [
+          1,
+          6670,
+          40.65318298339844,
+          9.47789192199707,
+          0.28200000000000003,
+          2.866
+        ],
+        [
+          2,
+          6630,
+          50.385406494140625,
+          11.746807098388672,
+          0.278,
+          3.96
+        ],
+        [
+          3,
+          6575,
+          47.82264709472656,
+          11.792533874511719,
+          0.278,
+          3.966
+        ],
+        [
+          4,
+          6550,
+          61.86180114746094,
+          13.69225788116455,
+          0.268,
+          2.906
+        ]
+      ],
+      "sample_rows_tail": [
+        [
+          67,
+          4030,
+          46.19288635253906,
+          7.8864240646362305,
+          0.246,
+          3.88
+        ],
+        [
+          68,
+          4000,
+          41.519866943359375,
+          9.20392894744873,
+          0.242,
+          3.394
+        ],
+        [
+          69,
+          3950,
+          36.49900817871094,
+          8.44851016998291,
+          0.24,
+          0.38
+        ],
+        [
+          70,
+          3910,
+          29.516693115234375,
+          7.003478527069092,
+          0.232,
+          0.382
+        ],
+        [
+          71,
+          3870,
+          44.39671325683594,
+          7.408671855926514,
+          0.228,
+          0.248
+        ]
+      ],
+      "q_check_15_65hz": {
+        "dt_1w_s": -0.41950592885375393,
+        "slope": -0.01659989166429196,
+        "r2": 0.38977858367095053,
+        "invq1000": -12.59555410995414,
+        "Q": null
+      }
+    },
+    "NVSP2.SGY": {
+      "n_traces": 80,
+      "dt_ms": 4.0,
+      "ns": 500,
+      "offset_hdr": 0,
+      "gelev_range": [
+        -500,
+        1475
+      ],
+      "gelev_step_med": 25.0,
+      "sample_rows_head": [
+        [
+          0,
+          -500,
+          0.0,
+          0.0,
+          NaN,
+          NaN
+        ],
+        [
+          1,
+          -475,
+          0.0,
+          0.0,
+          NaN,
+          NaN
+        ],
+        [
+          2,
+          -450,
+          0.0,
+          0.0,
+          NaN,
+          NaN
+        ],
+        [
+          3,
+          -425,
+          0.0,
+          0.0,
+          NaN,
+          NaN
+        ],
+        [
+          4,
+          -400,
+          0.0,
+          0.0,
+          NaN,
+          NaN
+        ]
+      ],
+      "sample_rows_tail": [
+        [
+          75,
+          1375,
+          0.0,
+          0.0,
+          NaN,
+          NaN
+        ],
+        [
+          76,
+          1400,
+          0.0,
+          0.0,
+          NaN,
+          NaN
+        ],
+        [
+          77,
+          1425,
+          0.0,
+          0.0,
+          NaN,
+          NaN
+        ],
+        [
+          78,
+          1450,
+          8.992402464747928e-16,
+          4.021524829000491e-17,
+          1.74,
+          1.74
+        ],
+        [
+          79,
+          1475,
+          6.187798025841318e-16,
+          2.7672673920277624e-17,
+          1.74,
+          1.74
+        ]
+      ],
+      "q_check_15_65hz": {
+        "dt_1w_s": 1.3065882352941174,
+        "slope": -0.027148956668316845,
+        "r2": 0.8994270957836092,
+        "invq1000": 6.614005142297417,
+        "Q": 151.19431849317306
+      }
+    }
+  }
+}

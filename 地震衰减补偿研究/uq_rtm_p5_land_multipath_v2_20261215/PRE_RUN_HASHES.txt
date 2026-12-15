@@ -1,0 +1,23 @@
+# UQ-RTM P5 Gate-0 v2 Pre-Run SHA-256 Freeze Manifest
+# Frozen UTC: 2026-12-15T14:44:34+00:00
+# ZERO edits permitted after freeze; v2 confirm/stress seeds untouched prior to freeze.
+
+# --- P5 Gate-0 v2 Frozen Files ---
+04d08de8a9daf6f88a23f9dd49cd93016eba47fd42746dea003a47175831b9fa  PLAN_ZH.md
+7323e6da565f230e7a68b8673a7d0eba1e6fa74a0a76fad7ad51ed1051ef3b13  config.json
+f6bc8d94014e3d021d10951fbd4067b1dafb66594579994331b9908b775a63e7  scripts/mp_core_v2.py
+517ab02f4aeab019d61889bf6d56cdd345a601f360e346aa070521871e751ac1  scripts/wp01_v2_theory_and_synth.py
+6edf97f11ceb32be29041d62ae2e4603a802414c1707e15cbc85498dba7bce90  scripts/build_dsa_bent_land_v2.m
+f6273c08835b5dcdcb8d127a7661bb0ae160d99da4bc78adca82f2391b0a99f4  scripts/wp03a_v2_utah_zero_lu.m
+760d785f51488bbfd4026e2ac385a532b6cac688d093ee1a00e5340146f7901e  scripts/wp03b_v2_usgs_ds32_real_land.py
+c60b844abc3a82e86a208b7abefee255048a3991bf5c46cf093cdc32fea1c8da  scripts/render_and_audit_p5_v2.py
+1a0e6661856fcd3f9b8614f7071b1d4a1c2106a378d9c384b1048f8a3f09adbd  tests/test_p5_v2.py
+a7191fb65287accf9963c50a13365c1933526031f12708d6220f0653bf706245  tests/test_p5_v2_land_rays.m
+
+# --- Read-Only Anchor Files (P5 v1 + Historical P2/P4/P4.5) ---
+3f4c3b09df92d2c5e31e601bbe744ddd1a90ac00f24e60e60a9c5bd3cafea123  uq_rtm_p5_land_multipath_20261214/PRE_RUN_HASHES.txt
+33270c14ea042244ed580144c78a5dcfa9f9f2106fa64fc9a7ab92a8df6e28e3  uq_rtm_p5_land_multipath_20261214/scripts/mp_core.py
+75f2fb62a724218ef4d4539ef6cb1969ceb9a0658d8a41b7f2a6639054936821  uq_rtm_p5_land_multipath_20261214/scripts/build_dsa_bent_land.m
+0c2a84d289256ab17dfc2290632e6007895066468c3f36a2877962d2074a069a  uq_rtm_p2_geophysics_20261207/scripts/uq_rtm_p2_core.m
+025975ffa9cb8b0597a8129f0dade6eaa790227d833d4a5d4dfc77a22ed00269  uq_rtm_p4_land_20261209/scripts/run_p4_land_line.m
+8db0974e1b6e5f59957b7ea0b81ec2f100729205d5ebf6ab8578f285131961d7  uq_rtm_p4_5_phase_calibration_20261212/scripts/model.py

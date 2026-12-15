@@ -1,0 +1,102 @@
+{
+  "utc": "2026-12-15T03:09:27+00:00",
+  "overall_pass": false,
+  "passed_count": 5,
+  "total_gates": 6,
+  "failed_gates": [
+    "P5_G0_3"
+  ],
+  "stage1_unlocked": false,
+  "gates": {
+    "P5_G0_0": {
+      "status": "PASS",
+      "checks": {
+        "pre_run_hashes_match": true,
+        "pre_run_hashes_count": 17,
+        "pre_run_hashes_mismatches": [],
+        "python_unit_tests_pass": true,
+        "matlab_unit_tests_pass": true,
+        "l302_terrain_stop_err_zero": true,
+        "zero_nan_inf": true,
+        "nonfinite_count": 0,
+        "audit_errors_zero": true
+      }
+    },
+    "P5_G0_1": {
+      "status": "PASS",
+      "checks": {
+        "boundary_A_analytic": true,
+        "boundary_Ap_analytic": true,
+        "boundary_B_analytic": true,
+        "boundary_B_minimax_lb": true,
+        "boundary_B_analytic_no_anchor_reject": true,
+        "noisy_land_prop_vel_safe": true,
+        "noisy_land_unstruct_delay_safe": true,
+        "noisy_land_shared_bias_no_anchor_safe": true,
+        "noisy_land_shared_bias_no_anchor_reject_100": true
+      }
+    },
+    "P5_G0_2": {
+      "status": "PASS",
+      "checks": {
+        "delay_beats_p45": true,
+        "delay_rand_path_beats_p45": true,
+        "wide_noninf_p45_and_tail": true,
+        "alias_noninf_p45_and_tail": true,
+        "H1_clean_source_safety_noninf_tail": true,
+        "H2_no_anchor_zero_open": true,
+        "H3_shared_anchor_usefulness": true,
+        "H4_anchor_noninf": true,
+        "zero_main_open_le_0p5pct": true,
+        "zero_shared_pos_anchor_open_le_2pct": true,
+        "safe_weak": true,
+        "safe_mismatch": true,
+        "safe_confounded": true,
+        "safe_land_shallow_deep": true,
+        "safe_narrow": true,
+        "safe_land_statics": true,
+        "safe_land_offset_nmo": true,
+        "land_statics_beats_r0": true,
+        "land_offset_nmo_beats_r0": true
+      }
+    },
+    "P5_G0_3": {
+      "status": "FAIL",
+      "checks": {
+        "l301_ovb_clip_le_1e4": true,
+        "l301_res_clip_zero": true,
+        "l301_tanc_diff_sstr_le_0p30ms": true,
+        "l301_neff_ratio_sc18_ge_0p85": false,
+        "l302_steep_gt50_rel_drop_ge_50pct": true,
+        "l302_res_clip_zero": true,
+        "l302_terrain_stop_err_zero": false,
+        "l302_steep_gt50_rel_drop_val": 1.0
+      }
+    },
+    "P5_G0_4": {
+      "status": "PASS",
+      "checks": {
+        "l302_blind_unclamped_ghf_exact_1": true,
+        "l302_provenance_ghf_exact_1": true,
+        "l301_no_anchor_ghf_exact_1": true,
+        "l301_opportunity_loss_recorded": true,
+        "nonblocking_ebv2_recommended_alpha": 0.0,
+        "nonblocking_ebv2_l302_paired_hf_gain": 0.0,
+        "nonblocking_ebv2_decision": "STRIP_DEFAULT_ALPHA_0"
+      }
+    },
+    "P5_G0_5": {
+      "status": "PASS",
+      "checks": {
+        "archive_sha256_verified": true,
+        "zero_agc_rms_slope_neg": true,
+        "well_lateral_offset_le_250m": true,
+        "band_overlap_ge_15hz": true,
+        "segmented_vsp_q_positive_and_finite": true
+      }
+    }
+  },
+  "schema_lookup_fix_note": "Frozen render_and_audit_p5_gate0.py:L298 raised KeyError('AREA_3_SURFACE_SUMXCOR') because wp03_usgs_ds32_vsp_and_surface.py:L453 queried flat keys on nested wp02_usgs_ds32_audit.json. Resolved read-only via wp03b['area3_surface_and_provenance']['raw_sumxcor_full_unmuted']['rms_slope_db_s'] (-4.21 dB/s; WP0-2 full-window slope -6.21 dB/s). ALL 10 frozen files in PRE_RUN_HASHES.txt remain 100% unmodified.",
+  "audit_errors": 0,
+  "audit_error_list": []
+}

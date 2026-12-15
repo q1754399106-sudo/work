@@ -1,0 +1,83 @@
+{
+  "all_pass": true,
+  "tests": {
+    "T1_permutation_invariance": {
+      "status": "PASS",
+      "detail": {
+        "eta": 1.8908485888147197e-16,
+        "se": 1.9255430583342559e-16,
+        "gap": 1.8908485888147197e-16,
+        "cv": 6.938893903907228e-18,
+        "rms": 1.3877787807814457e-17
+      }
+    },
+    "T2_theorem_5_1_exact": {
+      "status": "PASS",
+      "detail": {
+        "boundary_A_max_r_diff": 1.1102230246251565e-15,
+        "boundary_Ap_max_r_diff": 5.551115123125783e-16,
+        "boundary_B_max_obs_diff": 3.554908510227194e-15
+      }
+    },
+    "T3_surface_statics_invariance": {
+      "status": "PASS",
+      "detail": {
+        "max_err": 3.563539207208429e-15
+      }
+    },
+    "T4_p45_parity_and_collocated": {
+      "status": "PASS",
+      "detail": {
+        "parity_max_diff": 0.0,
+        "offline_reject_rate": 1.0
+      }
+    },
+    "T5_edge_cases": {
+      "status": "PASS",
+      "detail": {
+        "all_4_edge_cases_rejected": true
+      }
+    },
+    "T7_anchor_precision_ceiling": {
+      "status": "PASS",
+      "detail": {
+        "effective_flags": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "rejected_flags": [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    "T8_zero_agc_cogate": {
+      "status": "PASS",
+      "detail": {
+        "agc_blocked": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "T9_v1_and_historical_readonly": {
+      "status": "PASS",
+      "detail": {
+        "historical_p0_p45_verified": 77,
+        "p5_v1_frozen_verified": 17,
+        "mismatches": []
+      }
+    }
+  }
+}

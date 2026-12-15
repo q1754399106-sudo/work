@@ -1,0 +1,147 @@
+{
+  "experiment_id": "uq_rtm_p5_land_multipath_20261214",
+  "stage": "Gate-0",
+  "design_version": "v1.1",
+  "seeds": {
+    "dev_seed": 202612150,
+    "confirm_seed": 202612151,
+    "stress_seed": 202612152
+  },
+  "sample_counts": {
+    "dev_n": 120,
+    "main_n": 1000,
+    "stress_n": 240,
+    "batch": 100
+  },
+  "float_tol": 1e-12,
+  "mp_phase": {
+    "clip_tau_loc_s": 0.015,
+    "clip_tau_full_s": 0.008,
+    "cv_gain_01": 0.0004,
+    "cv_gain_12": 0.0003,
+    "cv_se_factor": 0.5,
+    "comp_tau_z": 2.364624,
+    "comp_tau_min_s": 0.00035,
+    "cv_max_loss": 0.35,
+    "rms_max": 0.5,
+    "guard_tol": 0.004,
+    "guard_max_se": 0.008,
+    "equiv_tol": 0.01,
+    "equiv_max_se": 0.005,
+    "t_90": 1.895,
+    "leverage_limit": 2.5,
+    "unwrap_step": 2.85,
+    "nmo_clip_c2": 0.012
+  },
+  "source": {
+    "anchor_sigma": 0.0007,
+    "min_independent_primary": 2,
+    "anchor_z": 3.0,
+    "shared_eta": 0.005
+  },
+  "land_regimes": {
+    "delay_rand_path": {
+      "q": 120.0,
+      "sd": 0.2,
+      "noise": 0.08,
+      "tau_s": 0.002
+    },
+    "land_statics": {
+      "q": 120.0,
+      "sd": 0.2,
+      "noise": 0.08,
+      "surf_static_range_s": [0.005, 0.012],
+      "loc_resid_range_s": [0.004, 0.012]
+    },
+    "land_offset_nmo": {
+      "q": 120.0,
+      "sd": 0.2,
+      "noise": 0.08,
+      "offsets_km": [0.2, 0.6, 1.0, 1.4],
+      "z_target_km": 1.5,
+      "dt0_s": 0.5,
+      "c2_range_s_per_km2": [0.001, 0.004],
+      "surf_static_max_s": 0.010
+    },
+    "land_shallow_deep": {
+      "q_deep": null,
+      "tstar_weath_s": 0.01275,
+      "noise": 0.08,
+      "surf_static_max_s": 0.010,
+      "loc_resid_s": 0.002
+    },
+    "land_prop_vel": {
+      "q": 120.0,
+      "sd": 0.2,
+      "noise": 0.08,
+      "alpha_v": 0.004
+    },
+    "land_unstruct_delay": {
+      "q": 120.0,
+      "sd": 0.2,
+      "noise": 0.08,
+      "tau_max_s": 0.004
+    },
+    "land_shared_bias": {
+      "q": null,
+      "bias": 0.005,
+      "noise": 0.08
+    }
+  },
+  "utah_zero_lu": {
+    "inc_max_deg_primary": 50.0,
+    "inc_max_deg_ablations": [55.0, 45.0],
+    "surf_max_deg": 32.0,
+    "steep_angle_cut_deg": 50.0,
+    "ebv2_shrink_alphas": [0.0, 0.25, 0.50, 0.75, 1.0],
+    "ebv2_coherence_adapt_r0": 0.35
+  },
+  "usgs_ds32": {
+    "archive_sha256": "13398377424aca6f279917557b90179edc187bd9748212954740a3d64a463128",
+    "area3_well_station": 128,
+    "area3_refill_depths_ft": [6860, 5400, 5060, 5040, 4520, 4320, 4310, 3060, 1940, 580, 260],
+    "area3_fit_band_hz": [15.0, 52.0],
+    "area3_depth_min_m": 384.0,
+    "area3_surface_windows_s": [[0.45, 0.95], [0.95, 1.45], [1.45, 1.95]],
+    "area3_offset_bins_m": [[200.0, 650.0], [650.0, 1150.0], [1150.0, 1750.0]],
+    "ground_roll_vel_m_s": 1150.0,
+    "ground_roll_pad_s": 0.12
+  },
+  "gates": {
+    "P5_G0_1": {
+      "analytic_max_err": 1e-14,
+      "minimax_lb_min": 0.18766,
+      "noisy_r0_high_max": 0.005,
+      "no_anchor_reject_min": 1.0
+    },
+    "P5_G0_2": {
+      "delay_delta_p45_high_max": -0.005,
+      "noninf_delta_p45_high_max": 0.005,
+      "tail10_noninf_max": 0.005,
+      "zero_main_open_max": 0.005,
+      "zero_source_clean_open_max": 0.02,
+      "safety_r0_high_max": 0.005,
+      "land_positive_r0_high_max": 0.0,
+      "min_wide_open": 0.60,
+      "min_delay_open": 0.25,
+      "max_relative_to_anchor": 0.005
+    },
+    "P5_G0_3": {
+      "l301_max_ovb_clip": 1e-4,
+      "l301_res_clip_max": 1e-12,
+      "l301_tanc_diff_sstr_ms_max": 0.30,
+      "l301_neff_ratio_sc18_min": 0.85,
+      "l302_steep_frac_rel_drop_min": 0.50
+    },
+    "P5_G0_4": {
+      "l302_gate_off_ghf_target": 1.0,
+      "l302_gate_off_tol": 1e-12,
+      "ebv2_l301_noninf_min": -0.005
+    },
+    "P5_G0_5": {
+      "max_well_offset_m": 250.0,
+      "min_band_overlap_hz": 15.0,
+      "max_surface_rms_slope_db_s": -0.5
+    }
+  }
+}

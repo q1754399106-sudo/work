@@ -1,0 +1,675 @@
+{
+  "stratton": {
+    "NVSP1.SGY": {
+      "meta": {
+        "file": "D:\\tmp_uqrtm_p5_land_multipath_20261214\\stratton\\NVSP1.SGY",
+        "bytes_read": 596880,
+        "endian": ">",
+        "dt_us": 2000,
+        "dt_s": 0.002,
+        "ns": 2000,
+        "t_max_s": 3.9979999999999998,
+        "fmt_code": 1,
+        "n_traces_avail_in_slice": 72,
+        "n_traces_read": 72
+      },
+      "sha256": "287e0ef1921874264d1821074018c7a2a26a8c5525c4875a110cca5911219757",
+      "ebcdic": "C 1 CLIENT UNION PACIFIC RESOURCES CO.                         CREW N0\nC 2 LINE           AREA  STRATTON               MAP ID WARDNER GP 202\nC 3 REEL NO          DAY-START OF REEL      YEAR               OBSERVER\nC 4 INSTRUMENT: MFG SERVIC    MODEL             SERIAL NO\nC 5 DATA TRACES/RECORD  1     AUXILIARY TRACES/RECORD         CDP FOLD\nC 6 SAMPLE INTERVAL  2000   SAMPLES/TRACE 2000  BITS/IN      BYTES/SAMPLE 4\nC 7 RECORDING FORMAT         FORMAT THIS REEL       MEASUREMENT SYSTEM\nC 8 SAMPLE CODE: FLOATING PT\nC 9 GAIN TYPE:\nC10 FILTERS: ALIAS 250 HZ  NOTCH   0 HZ  BAND  10 - 120 HZ  SLOPE  18- 36 DB/OCT\nC11 SOURCE: TYPE:VIB        NUMBER/POINT        POINT INTERVAL\nC12     PATTERN:                           LENGTH        WIDTH\nC13 SWEEP: START  10HZ   END 120 HZ  LENGTH 14000MS  CHANNEL NO     TYPE\nC14 TAPER: START LENGTH   300 MS  END LENGTH   300 MS  TYPE COS**2\nC15 SPREAD: OFFSET        MAX DISTANCE        GROUP INTERVAL\nC16 GEOPHONES: PER GROUP    SPACING      FREQUENCY     MFG          MODEL\nC17     PATTERN:                           LENGTH        WIDTH\nC18 TRACES SORTED BY:\nC19 AMPLITUDE RECOVERY:SPHERICAL DIV\nC20 MAP PROJECTION                      ZONE ID       COORDINATE UNITS\nC21 PROCESSING:\nC22 PROCESSING:\nC23 COMPANY:     UNION PACIFIC RESOURCES CO.\nC24 FIELD:       STRATTON\nC25 WELL:        WARDNER GP 202\nC26 .\nC27 UPGOING WAVEFIELD AFTER NORMALIZATION AND WAVESHAPE\nC28 DECONVOLUTION\nC29 ************   NOT SHIFTED TO DATUM   ******************\nC30 .\nC31 SOURCE OFFSET: 2113.44 FT.  AZI.= 5.13 DEG. N. ELEV.= 104.9FT.\nC32 .\nC33 THE SOURCE OFFSET USED IN MODEL WAS : 1913.26 FT.\nC34 THIS WAS USED BECAUSE WELL WAS -200.33 FT. SOUTH OF MODEL ZERO\nC35 WHICH IS AT THE 175 WELL.\nC36 .\nC37 TRACE IN EACH RECORD IS THE VERTICAL COMPONENT RECORDED IN ONEWAY TIME.\nC38\nC39\nC40 END EBCDIC",
+      "kw_hits": {
+        "GAIN": [
+          "C 9 GAIN TYPE:"
+        ],
+        "DECON": [
+          "C28 DECONVOLUTION"
+        ],
+        "TAR": [
+          "C 3 REEL NO          DAY-START OF REEL      YEAR               OBSERVER",
+          "C13 SWEEP: START  10HZ   END 120 HZ  LENGTH 14000MS  CHANNEL NO     TYPE",
+          "C14 TAPER: START LENGTH   300 MS  END LENGTH   300 MS  TYPE COS**2"
+        ],
+        "SPHERICAL": [
+          "C19 AMPLITUDE RECOVERY:SPHERICAL DIV"
+        ],
+        "NORMALIZ": [
+          "C27 UPGOING WAVEFIELD AFTER NORMALIZATION AND WAVESHAPE"
+        ],
+        "SWEEP": [
+          "C13 SWEEP: START  10HZ   END 120 HZ  LENGTH 14000MS  CHANNEL NO     TYPE"
+        ]
+      },
+      "n_live": 72,
+      "header_summary_min_max_uniq": {
+        "tracl": [
+          1,
+          72,
+          72
+        ],
+        "fldr": [
+          1,
+          1,
+          1
+        ],
+        "tracf": [
+          1,
+          1,
+          1
+        ],
+        "cdp": [
+          1,
+          1,
+          1
+        ],
+        "trid": [
+          1,
+          1,
+          1
+        ],
+        "offset": [
+          1913,
+          1913,
+          1
+        ],
+        "gelev": [
+          3870,
+          6710,
+          72
+        ],
+        "selev": [
+          105,
+          105,
+          1
+        ],
+        "sdepth": [
+          0,
+          0,
+          1
+        ],
+        "scalel": [
+          1,
+          1,
+          1
+        ],
+        "scalco": [
+          1,
+          1,
+          1
+        ],
+        "sx": [
+          0,
+          0,
+          1
+        ],
+        "sy": [
+          0,
+          0,
+          1
+        ],
+        "gx": [
+          0,
+          0,
+          1
+        ],
+        "gy": [
+          0,
+          0,
+          1
+        ]
+      },
+      "peak_t_range_s": [
+        0.248,
+        3.97
+      ],
+      "fb_t_range_s": [
+        0.228,
+        0.314
+      ],
+      "fb_monotonic_corr_vs_trace": -0.2413168874808859,
+      "rms_p90_p10_ratio": 2.0248396349339486,
+      "peak_p90_p10_ratio": 2.0577048000514147,
+      "passband_20db_hz": [
+        10.009765625,
+        115.234375
+      ],
+      "direct_wave_centroid_slope_hz_per_s": -29.822892325485565,
+      "direct_wave_centroid_corr_vs_t": -0.17769882469677506
+    },
+    "NVSP2.SGY": {
+      "meta": {
+        "file": "D:\\tmp_uqrtm_p5_land_multipath_20261214\\stratton\\NVSP2.SGY",
+        "bytes_read": 183118,
+        "endian": ">",
+        "dt_us": 4000,
+        "dt_s": 0.004,
+        "ns": 500,
+        "t_max_s": 1.996,
+        "fmt_code": 1,
+        "n_traces_avail_in_slice": 80,
+        "n_traces_read": 80
+      },
+      "sha256": "806b4d7165cd5d00825f778e8296e2958d64eb17700006e69049be83a01dbbd5",
+      "ebcdic": "C 1 CLIENT UNION PACIFIC RESOURCES CO.                         CREW N0\nC 2 LINE           AREA  STRATTON               MAP ID WARDNER GP 202\nC 3 REEL NO          DAY-START OF REEL      YEAR               OBSERVER\nC 4 INSTRUMENT: MFG SERVIC    MODEL             SERIAL NO\nC 5 DATA TRACES/RECORD  1     AUXILIARY TRACES/RECORD         CDP FOLD\nC 6 SAMPLE INTERVAL  4000   SAMPLES/TRACE  500  BITS/IN      BYTES/SAMPLE 4\nC 7 RECORDING FORMAT         FORMAT THIS REEL       MEASUREMENT SYSTEM\nC 8 SAMPLE CODE: FLOATING PT\nC 9 GAIN TYPE:\nC10 FILTERS: ALIAS 250 HZ  NOTCH   0 HZ  BAND  10 - 120 HZ  SLOPE  18- 36 DB/OCT\nC11 SOURCE: TYPE:VIB        NUMBER/POINT        POINT INTERVAL\nC12     PATTERN:                           LENGTH        WIDTH\nC13 SWEEP: START  10HZ   END 120 HZ  LENGTH 14000MS  CHANNEL NO     TYPE\nC14 TAPER: START LENGTH   300 MS  END LENGTH   300 MS  TYPE COS**2\nC15 SPREAD: OFFSET        MAX DISTANCE        GROUP INTERVAL\nC16 GEOPHONES: PER GROUP    SPACING      FREQUENCY     MFG          MODEL\nC17     PATTERN:                           LENGTH        WIDTH\nC18 TRACES SORTED BY:\nC19 AMPLITUDE RECOVERY:SPHERICAL DIV\nC20 MAP PROJECTION                      ZONE ID       COORDINATE UNITS\nC21 PROCESSING:\nC22 PROCESSING:\nC23 COMPANY:     UNION PACIFIC RESOURCES CO.\nC24 FIELD:       STRATTON\nC25 WELL:        WARDNER GP 202\nC26 .\nC27 SOURCE OFFSET: 2113.44 FT.  AZI.= 5.13 DEG. N. ELEV.= 104.9FT.\nC28 THE SOURCE IN HEADERS IS THAT USED FOR MIGRATION : 1913.26 FT.\nC29 THIS WAS USED BECAUSE WELL WAS -200.33 FT. SOUTH OF MODEL ZERO\nC30 WHICH IS AT THE 175 WELL.\nC31 .\nC32 MUTED TIME MIGRATION OF THE UPGOING WAVEFIELD AFTER\nC33 WAVESHAPE DECONVOLUTION OVER TIME INTERVAL 1.0 TO 3.0 SEC.\nC34 LATERAL EXTENT OF MIGRATION: -500 TO 1500 FT.)\nC35 80 CDP TRACES ( 25 FT. SPACING )   500 SAMPLES PER TRACE\nC36 CENTERDIP= 0  APERATURE= +-20      FLAT2.MOD USED\nC37 ********  SHIFTED TO DATUM  -0.041 SEC.  *******\nC38 TRACES IN RECORD ARE IN TWO-WAY TIME.\nC39\nC40 END EBCDIC",
+      "kw_hits": {
+        "GAIN": [
+          "C 9 GAIN TYPE:"
+        ],
+        "DECON": [
+          "C33 WAVESHAPE DECONVOLUTION OVER TIME INTERVAL 1.0 TO 3.0 SEC."
+        ],
+        "TAR": [
+          "C 3 REEL NO          DAY-START OF REEL      YEAR               OBSERVER",
+          "C13 SWEEP: START  10HZ   END 120 HZ  LENGTH 14000MS  CHANNEL NO     TYPE",
+          "C14 TAPER: START LENGTH   300 MS  END LENGTH   300 MS  TYPE COS**2"
+        ],
+        "SPHERICAL": [
+          "C19 AMPLITUDE RECOVERY:SPHERICAL DIV"
+        ],
+        "SWEEP": [
+          "C13 SWEEP: START  10HZ   END 120 HZ  LENGTH 14000MS  CHANNEL NO     TYPE"
+        ]
+      },
+      "n_live": 53,
+      "header_summary_min_max_uniq": {
+        "tracl": [
+          1,
+          80,
+          80
+        ],
+        "fldr": [
+          1,
+          1,
+          1
+        ],
+        "tracf": [
+          1,
+          1,
+          1
+        ],
+        "cdp": [
+          1,
+          1,
+          1
+        ],
+        "trid": [
+          1,
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0,
+          1
+        ],
+        "gelev": [
+          -500,
+          1475,
+          80
+        ],
+        "selev": [
+          105,
+          105,
+          1
+        ],
+        "sdepth": [
+          0,
+          0,
+          1
+        ],
+        "scalel": [
+          1,
+          1,
+          1
+        ],
+        "scalco": [
+          1,
+          1,
+          1
+        ],
+        "sx": [
+          0,
+          0,
+          1
+        ],
+        "sy": [
+          0,
+          0,
+          1
+        ],
+        "gx": [
+          0,
+          0,
+          1
+        ],
+        "gy": [
+          0,
+          0,
+          1
+        ]
+      },
+      "peak_t_range_s": [
+        0.36,
+        1.74
+      ],
+      "fb_t_range_s": [
+        0.1,
+        1.74
+      ],
+      "fb_monotonic_corr_vs_trace": 0.9493487314711493,
+      "rms_p90_p10_ratio": 2309.8060333152275,
+      "peak_p90_p10_ratio": 604.2211944037358,
+      "passband_20db_hz": [
+        11.23046875,
+        94.23828125
+      ],
+      "direct_wave_centroid_slope_hz_per_s": -3.8893616890885214,
+      "direct_wave_centroid_corr_vs_t": -0.574435165965431
+    },
+    "swath_1_head25mb.sgy": {
+      "meta": {
+        "file": "D:\\tmp_uqrtm_p5_land_multipath_20261214\\stratton\\swath_1_head25mb.sgy",
+        "bytes_read": 26214400,
+        "endian": ">",
+        "dt_us": 2000,
+        "dt_s": 0.002,
+        "ns": 3000,
+        "t_max_s": 5.997999999999999,
+        "fmt_code": 1,
+        "n_traces_avail_in_slice": 2141,
+        "n_traces_read": 1500
+      },
+      "ebcdic": "C 1 CLIENT: BUREAU OF ECONOMIC GEOLOGY  COMPANY: HALLIBURTON GS CREW: #1768\nC 2 SURVEY: WARDNER LEASE 3-D (STRATTON FIELD)       AREA: NUECES CO, TEXAS\nC 3 RECORDING DATE: 1992\nC 4 2MS SAMPLE INTERVAL   3000 SAMPLES/TRACE   4 BYTES/SAMPLE\nC 5\nC 6 DATA STORED AS SEG-Y FORMAT #1 (IBM FLOATING POINT)\nC 7 KEY STANDARD TRACE HEADERS USED:\nC 8 FFID =  9-12\nC 9 SOURCE X = 73-76  SOURCE Y = 77-80 SOURCE Z = 45-48\nC10    REC X = 81-84     REC Y = 85-88    REC Z = 41-44\nC11 COORD SCALER = 71-72   ELEV. SCALER = 69-70\nC12\nC13 NOTE: X = NORTHING, Y = EASTING (RIGHT-HAND Z-DOWN COORDINATES)\nC14\nC15 NON-STANDARD TRACE HEADERS:\nC16 CHANNEL  = 25-28\nC17    CHANNELS 1-720 ARE LIVE DATA, 996-999 ARE AUXILIARY TRACES\nC18 RECEIVER LINE = 181-184  RECEIVER NUMBER = 185-188\nC19 SOURCE LINE = 189-192  SOURCE NUMBER = 193-196\nC20\nC21 PROCESSED BY EGL: EXPLORATION GEOPHYSICS LABORATORY (PAUL E MURRAY)\nC22 BUREAU OF ECONOMIC GEOLOGY, JACKSON SCHOOL OF GEOSCIENCES, UT - AUSTIN\nC23 **********PROCESSING**********\nC24 1) FIELD SEG-Y FILES REFORMAT TO EGLTOOLS SDF FORMAT\nC25 2) CHANNEL RENUMBERING AND GEOMETRY LOADED TO HEADERS\nC26 3) PADDED TRACES, BAD AND TEST RECORDS REMOVED\nC27 4) REFORMAT TO SEG-Y\nC28\nC29\nC30 SWATH 1 OF 4 CONTAINS FFIDS 1-262\nC31\nC32 COORDINATES ARE IN FEET\nC33 ELLIPSOID: CLARKE 1866\nC34 DATUM = NAD27\nC35 TEXAS STATE PLANE SOUTH ZONE, LAMBERT PROJECTION\nC36 FALSE NORTHING =  485012.85\nC37 FALSE EASTING =  2000000.00\nC38\nC39 written from EGLTools for Matlab on 14-Dec-2009\nC40 END EBCDIC",
+      "kw_hits": {},
+      "hdr_summary": {
+        "fldr": [
+          1,
+          5,
+          5
+        ],
+        "cdp": [
+          0,
+          0,
+          1
+        ],
+        "offset": [
+          0,
+          8365,
+          1307
+        ],
+        "sx": [
+          0,
+          70716089,
+          6
+        ],
+        "sy": [
+          0,
+          219412572,
+          6
+        ],
+        "gx": [
+          0,
+          71145038,
+          312
+        ],
+        "gy": [
+          0,
+          219337890,
+          324
+        ],
+        "inline": [
+          0,
+          494,
+          2
+        ],
+        "xline": [
+          0,
+          105,
+          6
+        ],
+        "scalco": [
+          -100,
+          1,
+          2
+        ]
+      },
+      "zero_agc_audit": {
+        "n_live_traces": 1500,
+        "t_eval_window_s": [
+          0.6,
+          2.6
+        ],
+        "rms_slope_db_per_s": -16.165164872711806,
+        "rms_decay_r2": 0.9899114621642139,
+        "rms_total_drop_db": -24.46221160888672,
+        "rms_range_db": 24.46221160888672,
+        "rms_p90_p10_med_db": 10.874587249755862,
+        "passband_20db_hz": [
+          11.71875,
+          18.5546875
+        ],
+        "spec_fit_band_hz": [
+          12.0,
+          18.5546875
+        ],
+        "shallow_win_s": [
+          0.6,
+          1.2
+        ],
+        "deep_win_s": [
+          2.0,
+          2.6
+        ],
+        "dt_win_s": 1.4,
+        "lsr_slope_per_hz": 0.5573919211261528,
+        "lsr_r2": 0.7176405665757084,
+        "raw_invq1000_est": -126.73097069530722,
+        "raw_q_est": null,
+        "shallow_abs_slope": -0.1662116977430288,
+        "deep_abs_slope": 0.39118022338312364,
+        "centroid_shallow_hz": 15.231675449574844,
+        "centroid_deep_hz": 17.03195768670108,
+        "pass_zero_agc_rms_slope": true
+      }
+    },
+    "cdpgathers_2_80_head25mb.sgy": {
+      "meta": {
+        "file": "D:\\tmp_uqrtm_p5_land_multipath_20261214\\stratton\\cdpgathers_2_80_head25mb.sgy",
+        "bytes_read": 26214400,
+        "endian": ">",
+        "dt_us": 2000,
+        "dt_s": 0.002,
+        "ns": 1650,
+        "t_max_s": 3.298,
+        "fmt_code": 1,
+        "n_traces_avail_in_slice": 3831,
+        "n_traces_read": 1500
+      },
+      "ebcdic": "�@�@������@@@@@@@@@@@@@@@@@@@@@@@@�������@@@@@@@@@@@@@@@@@@@@@@@����@��@@@@@@@@@\n�@�@����@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n�@�@����@��@������@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n�@�@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n�@�@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n�@�@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n�@�@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n�@�@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n�@�@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@a@���@@��������@@@@@�@���@��@a@���@@��������@@@@@�@���@��@@@@�����@@@@�����\n���@�@@@�����K��@@@�����KK�@@@�����KK�@a@���@@��������@@@@@�@���@��@@@@�����@@@@\n���@���K��������@���K��������@@@�����KK�@@@�����K��@@@�����K��@@@�����K��@@@����\n���@�K��@@@�����KK�@@@��������@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+      "kw_hits": {},
+      "hdr_summary": {
+        "fldr": [
+          2,
+          4,
+          2
+        ],
+        "cdp": [
+          1,
+          230,
+          230
+        ],
+        "offset": [
+          1427,
+          6781,
+          540
+        ],
+        "sx": [
+          2181112,
+          2194126,
+          16
+        ],
+        "sy": [
+          1207486176,
+          2060371689,
+          22
+        ],
+        "gx": [
+          1211154762,
+          2011414869,
+          112
+        ],
+        "gy": [
+          704842,
+          704853,
+          12
+        ],
+        "inline": [
+          65536,
+          15073280,
+          230
+        ],
+        "xline": [
+          0,
+          0,
+          1
+        ],
+        "scalco": [
+          1,
+          1,
+          1
+        ]
+      },
+      "zero_agc_audit": {
+        "n_live_traces": 1272,
+        "t_eval_window_s": [
+          0.5,
+          2.5
+        ],
+        "rms_slope_db_per_s": -5.622004995159045,
+        "rms_decay_r2": 0.901324666535799,
+        "rms_total_drop_db": -6.3963775634765625,
+        "rms_range_db": 8.869251251220703,
+        "rms_p90_p10_med_db": 10.247937774658205,
+        "passband_20db_hz": [
+          12.6953125,
+          89.84375
+        ],
+        "spec_fit_band_hz": [
+          12.6953125,
+          45.0
+        ],
+        "shallow_win_s": [
+          0.5,
+          1.1
+        ],
+        "deep_win_s": [
+          1.9,
+          2.5
+        ],
+        "dt_win_s": 1.4000000000000001,
+        "lsr_slope_per_hz": -0.09928170996623638,
+        "lsr_r2": 0.9725572746568274,
+        "raw_invq1000_est": 22.573106999632014,
+        "raw_q_est": 44.30050325000905,
+        "shallow_abs_slope": 0.05762342279648833,
+        "deep_abs_slope": -0.041658287169748016,
+        "centroid_shallow_hz": 33.319217662428215,
+        "centroid_deep_hz": 25.311395758311892,
+        "pass_zero_agc_rms_slope": true
+      }
+    },
+    "Stratton3D_32bit_head25mb.sgy": {
+      "meta": {
+        "file": "D:\\tmp_uqrtm_p5_land_multipath_20261214\\stratton\\Stratton3D_32bit_head25mb.sgy",
+        "bytes_read": 26214400,
+        "endian": ">",
+        "dt_us": 2000,
+        "dt_s": 0.002,
+        "ns": 1501,
+        "t_max_s": 3.0,
+        "fmt_code": 1,
+        "n_traces_avail_in_slice": 4197,
+        "n_traces_read": 1500
+      },
+      "ebcdic": "���@��������@��@����@���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@��`���@�`�@������@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@����@������@@@@@@z@���@��������@�����@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@������@���������@�����@���������z@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@���������@����@@@@@@@������@����������@�����@@@@����@�����@@@@@@@@@@@@@@@@@@\n���@~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~@@@@@@@@@@@@@@@@@@\n���@@@����@������@@@@@@@@@@������@@@@@@@@@@@@@@@@@@@@@@@�@`@�@@@@@@@@@@@@@@@@@@@\n���@@@����@������@����@@@@@������@@@@@@@@@@@@@@@@@@@@@@��@`@��@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@����@������@@@@@@@@@@�����@@@@@@@@@@@@@@@@@@@@@@@@�@`@��@@@@@@@@@@@@@@@@@@\n���@@@���@������@@@@@@@@@@@�����@@@@@@@@@@@@@@@@@@@@@@@��@`@��@@@@@@@@@@@@@@@@@@\n���@@@�@��������@@@@@@@@@@@�����@@@@@@@@@@@@@@@@@@@@@@@��@`@��@@@@@@@@@@@@@@@@@@\n���@@@�@��������@@@@@@@@@@@�����@@@@@@@@@@@@@@@@@@@@@@@��@`@��@@@@@@@@@@@@@@@@@@\n���@@@�@��������@@@@@@@@@@@�����@@@@@@@@@@@@@@@@@@@@@@@��@`@��@@@@@@@@@@@@@@@@@@\n���@@@�@��������@@@@@@@@@@@�����@@@@@@@@@@@@@@@@@@@@@@@��@`@��@@@@@@@@@@@@@@@@@@\n���@@@�����@����@@@@@@@@@@@�����@@@@@@@@@@@@@@@@@@@@@@���@`@���@@@@@@@@@@@@@@@@@\n���@@@������@��@�������@@@@�����@@@@@@@@@@@@@@@@@@@@@@���@`@���@@@@@@@@@@@@@@@@@\n���@@@������@����@M����]@@@�����@@@@@@@@@@@@@@@@@@@@@@���@`@���@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@�������@����@��������@���@������@��@��`���`����@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n���@@���@�������@����@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+      "kw_hits": {},
+      "hdr_summary": {
+        "fldr": [
+          2,
+          8,
+          7
+        ],
+        "cdp": [
+          1,
+          230,
+          230
+        ],
+        "offset": [
+          0,
+          0,
+          1
+        ],
+        "sx": [
+          2181150,
+          2193745,
+          230
+        ],
+        "sy": [
+          705550,
+          705880,
+          7
+        ],
+        "gx": [
+          2181150,
+          2193745,
+          230
+        ],
+        "gy": [
+          705550,
+          705880,
+          7
+        ],
+        "inline": [
+          0,
+          0,
+          1
+        ],
+        "xline": [
+          0,
+          0,
+          1
+        ],
+        "scalco": [
+          0,
+          0,
+          1
+        ]
+      },
+      "zero_agc_audit": {
+        "n_live_traces": 1500,
+        "t_eval_window_s": [
+          0.4,
+          2.4
+        ],
+        "rms_slope_db_per_s": 0.4527676339243281,
+        "rms_decay_r2": 0.028120695744819124,
+        "rms_total_drop_db": 3.2287521362304688,
+        "rms_range_db": 5.415679931640625,
+        "rms_p90_p10_med_db": 2.9516326904296903,
+        "passband_20db_hz": [
+          6.8359375,
+          89.84375
+        ],
+        "spec_fit_band_hz": [
+          12.0,
+          45.0
+        ],
+        "shallow_win_s": [
+          0.4,
+          1.0
+        ],
+        "deep_win_s": [
+          1.7999999999999998,
+          2.4
+        ],
+        "dt_win_s": 1.3999999999999997,
+        "lsr_slope_per_hz": -0.0710165675669487,
+        "lsr_r2": 0.8657181157891187,
+        "raw_invq1000_est": 16.14662538528495,
+        "raw_q_est": 61.93244570542518,
+        "shallow_abs_slope": 0.0370646701542355,
+        "deep_abs_slope": -0.033951897412713185,
+        "centroid_shallow_hz": 32.31990925935824,
+        "centroid_deep_hz": 25.977315580508915,
+        "pass_zero_agc_rms_slope": false
+      }
+    }
+  },
+  "controls_utah_forge": {
+    "utah_l301_raw_control": {
+      "meta": {
+        "file": "D:\\tmp_uqrtm_p4_land_20261209\\utah_forge\\raw2d_1015\\2D\\Correlated_Shot_Gathers\\100_1511555540_30100_63700_20171127_150424_100.sgy",
+        "bytes_read": 2716348,
+        "endian": "<",
+        "dt_us": 1000,
+        "dt_s": 0.001,
+        "ns": 4001,
+        "t_max_s": 4.0,
+        "fmt_code": 5,
+        "n_traces_avail_in_slice": 167,
+        "n_traces_read": 167
+      },
+      "kw_hits": {
+        "GAIN": [
+          "C 6 GAIN TYPE:        Analog:G4"
+        ],
+        "SWEEP": [
+          "C30 SWEEP COMMENTS:",
+          "C31 Linear sweep 4-84 Hz (12000 ms), Blackman taper 300/300 ms"
+        ]
+      },
+      "zero_agc_audit": {
+        "n_live_traces": 166,
+        "t_eval_window_s": [
+          0.5,
+          2.5
+        ],
+        "rms_slope_db_per_s": -6.281296973134966,
+        "rms_decay_r2": 0.7697187426494125,
+        "rms_total_drop_db": -4.3855743408203125,
+        "rms_range_db": 9.7769775390625,
+        "rms_p90_p10_med_db": 39.30430603027344,
+        "passband_20db_hz": [
+          6.8359375,
+          83.984375
+        ],
+        "spec_fit_band_hz": [
+          12.0,
+          45.0
+        ],
+        "shallow_win_s": [
+          0.5,
+          1.1
+        ],
+        "deep_win_s": [
+          1.9,
+          2.5
+        ],
+        "dt_win_s": 1.4000000000000001,
+        "lsr_slope_per_hz": -0.14730208314079757,
+        "lsr_r2": 0.6209831594242627,
+        "raw_invq1000_est": 33.491220942273245,
+        "raw_q_est": 29.858571048324528,
+        "shallow_abs_slope": -0.00014063141799323391,
+        "deep_abs_slope": -0.14744271455879082,
+        "centroid_shallow_hz": 28.795611698141872,
+        "centroid_deep_hz": 19.283776591757277,
+        "pass_zero_agc_rms_slope": true
+      }
+    },
+    "utah_l301_lsns_psdm_control": {
+      "meta": {
+        "file": "D:\\tmp_uqrtm_p4_land_20261209\\utah_forge\\proc_1141\\Line-301_PSDM_UNEnh.segy",
+        "bytes_read": 7785924,
+        "endian": ">",
+        "dt_us": 1000,
+        "dt_s": 0.001,
+        "ns": 6001,
+        "t_max_s": 6.0,
+        "fmt_code": 1,
+        "n_traces_avail_in_slice": 321,
+        "n_traces_read": 321
+      },
+      "kw_hits": {
+        "DECON": [
+          "C17 QCOMP 100, DECON (OP 180 ms PRW 0.01%)",
+          "C19 POST DECON NOISE ATTENUATION -  SPECTRAL EDIT and DESPIKE"
+        ],
+        "QCOMP": [
+          "C17 QCOMP 100, DECON (OP 180 ms PRW 0.01%)"
+        ]
+      },
+      "zero_agc_audit": {
+        "note": "depth_domain_segy_skipped_time_envelope",
+        "dt_us": 1000
+      }
+    }
+  }
+}

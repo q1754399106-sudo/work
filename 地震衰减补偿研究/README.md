@@ -363,3 +363,11 @@
 ## 2026-12-12 相位检查与校准来源（P4.5）
 
 [正式结果](uq_rtm_p4_5_phase_calibration_20261212/RESULTS_ZH.md) · [复跑说明](uq_rtm_p4_5_phase_calibration_20261212/README_ZH.md)。7,000 个正式配对主样本和 3,120 个独立压力样本，13 项冻结判据全部通过。delay 仍劣于 P4.4 新检查，锚点同源污染或来源误标时可发生有害补偿。
+
+## 2026-12-15 P5 陆地多路径幅相解耦 Gate-0（第一版）
+
+[结果](uq_rtm_p5_land_multipath_20261214/RESULTS_ZH.md) · [预登记方案](uq_rtm_p5_land_multipath_20261214/PLAN_ZH.md) · [数据准入体检](uq_rtm_p5_land_multipath_20261214/WP02_LAND_ADMISSION_AUDIT_20261215_ZH.md)。5/6 通过，P5_G0_3 未通过（L301 有效覆盖比 0.804 < 0.85；L302 查表地形停止误差 0.330 m），Stage 1 锁定。数据准入：Teapot Dome 公网 403 不可达，准入 USGS DS-32（Bell Creek AREA_3 VSP 有震源漂移）。原在 `Downloads/研究/` 下运行，2026-12-15 补归档（不含数据缓存）。
+
+## 2026-12-15 P5 Gate-0 第二版（新种子确认）
+
+[结果](uq_rtm_p5_land_multipath_v2_20261215/RESULTS_ZH.md) · [预登记方案](uq_rtm_p5_land_multipath_v2_20261215/PLAN_ZH.md)。4/6 通过：P5_G0_3 修复通过；P5_G0_2 未通过（delay 场景尾部差 +0.0070~+0.0091 > +0.005，门槛把高开启方法与大面积关停的 P4.5 比，属设计失误）；P5_G0_5 未通过（Bell Creek VSP 锚点标准误 4.071/1000 超上限 4.0/1000，策略按规则拒算）。Stage 1 仍锁定。

@@ -1,0 +1,24 @@
+{
+  "all_pass": true,
+  "M1_p2_parity": {
+    "status": "PASS",
+    "max_w_diff": 0,
+    "max_ts_diff": 0
+  },
+  "M2_l302_true_terrain_stop": {
+    "status": "PASS",
+    "max_terrain_stop_err_m": 1.1368683772161603E-13,
+    "l302_flat_median_max_err_m": 144.70874786376953,
+    "l302_relief_m": 258.4000244140625
+  },
+  "M3_inc50_steep_cap": {
+    "status": "PASS",
+    "n_steep_rays_tested": 357466,
+    "max_w_above_50deg": 9.9999997473787516E-5,
+    "w_floor": 0.0001
+  },
+  "M4_zero_nan_inf": {
+    "status": "PASS",
+    "bad_entries": 0
+  }
+}
