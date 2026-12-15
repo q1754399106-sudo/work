@@ -1,0 +1,60 @@
+{
+ "label": "POST_HOC_PATCH_1_NOT_PREREGISTERED",
+ "source": "field_windows_analytic.json",
+ "windows": [
+  {
+   "window": "volve5065",
+   "eta80_1000_white_rho0": 5.15384241307197,
+   "eta80_1000_white_rho02": 6.0364456619053275,
+   "Q80_white_rho0": 194.02999157747735,
+   "p_on_true_Q120_white_rho0": 0.9940859278583335,
+   "p_on_true_Q300_white_rho0": 0.44591650294142254,
+   "p_on_true_Q500_white_rho0": 0.19434101584141353
+  },
+  {
+   "window": "viking_w4",
+   "eta80_1000_white_rho0": 2.664479427495088,
+   "eta80_1000_white_rho02": 3.1328545786278306,
+   "Q80_white_rho0": 375.3078329976498,
+   "p_on_true_Q120_white_rho0": 0.9999999999904463,
+   "p_on_true_Q300_white_rho0": 0.9432186603132552,
+   "p_on_true_Q500_white_rho0": 0.5333539909820574
+  },
+  {
+   "window": "viking_w5",
+   "eta80_1000_white_rho0": 2.8696619049548624,
+   "eta80_1000_white_rho02": 3.3733049458376163,
+   "Q80_white_rho0": 348.4731069793845,
+   "p_on_true_Q120_white_rho0": 0.9999999991415818,
+   "p_on_true_Q300_white_rho0": 0.9041038413255241,
+   "p_on_true_Q500_white_rho0": 0.48001281553041514
+  },
+  {
+   "window": "volve5081_4_25hz",
+   "eta80_1000_white_rho0": 2.4303485310713975,
+   "eta80_1000_white_rho02": 2.8520315813034856,
+   "Q80_white_rho0": 411.4636181663866,
+   "p_on_true_Q120_white_rho0": 0.9999999999999988,
+   "p_on_true_Q300_white_rho0": 0.977732324815317,
+   "p_on_true_Q500_white_rho0": 0.6053661760718112
+  },
+  {
+   "window": "volve5081_4_45hz",
+   "eta80_1000_white_rho0": 2.214353548797228,
+   "eta80_1000_white_rho02": 2.5751675212309486,
+   "Q80_white_rho0": 451.59906851512966,
+   "p_on_true_Q120_white_rho0": 1.0000000000000016,
+   "p_on_true_Q300_white_rho0": 0.9959845816620693,
+   "p_on_true_Q500_white_rho0": 0.6869828287309013
+  },
+  {
+   "window": "viking_wc",
+   "eta80_1000_white_rho0": 4.506683620420869,
+   "eta80_1000_white_rho02": 5.279608154011801,
+   "Q80_white_rho0": 221.8926563801282,
+   "p_on_true_Q120_white_rho0": 0.999154834008109,
+   "p_on_true_Q300_white_rho0": 0.5483043640582744,
+   "p_on_true_Q500_white_rho0": 0.23924703623659258
+  }
+ ]
+}

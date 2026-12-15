@@ -1,0 +1,1 @@
+{"V1": {"pass": true, "n_ok": 12, "n": 12, "max_abs_diff_1000": 4.9485418459394026e-05}, "V2": {"pass": true, "rho0_ok": 6, "rho0_n": 6, "rho02_ok": 6, "rho02_n": 6}, "V3": {"pass": true, "n_ok": 192, "n": 192, "frac_ok": 1.0, "max_abs_diff": 0.01707225997258116}, "V4": {"pass": true, "n_ok": 6, "n": 6}}

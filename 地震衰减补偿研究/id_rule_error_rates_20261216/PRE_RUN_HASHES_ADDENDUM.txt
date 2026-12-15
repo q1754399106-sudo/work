@@ -1,0 +1,4 @@
+# POST-HOC addendum (after bias/pilot/apply runs; main MC running): patch 1 added; frozen files unchanged
+# v1 of patch 1 (hi = 0.999*U) still returned NaN because P_ON(0.999U) ~ 0.5; v2 brackets at grid argmax
+# 2026-12-15T16:39:52Z
+76a4db71ea836472b49c332ef303f80cffd054d397331b4144e6b01921bd4919 *scripts/posthoc_patch1_eta80.py

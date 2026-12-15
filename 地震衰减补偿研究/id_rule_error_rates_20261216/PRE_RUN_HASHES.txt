@@ -1,0 +1,7 @@
+# id_rule_error_rates_20261216 pre-run SHA-256 (frozen before bias/pilot/main runs)
+# frozen: 2026-12-15T16:38:07Z
+75ee62e65fd18b147e9e88e7d933388768d10e454852443b8109d21499b75e4e *PLAN_ZH.md
+cee484bac71e43dffaa4ff6fe0fa174d5d9ddab180726d0774a3209c113e97f5 *THEORY_ZH.md
+680c868917eb8cf0bf0d9c5746bb11da86263ec1c91f906b4d481f0dbe397ebf *scripts/id_rule_theory.py
+60251d3135bb62da73a0c23b69e0aad62e40522fb1c81053a417ea30a7e8e862 *scripts/id_rule_mc.py
+0cb5c05d32b2d88a3028061ba235ea8908a543e92a3fcfbea7628eadae7ef57f *scripts/apply_field_windows.py
