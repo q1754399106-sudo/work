@@ -1,0 +1,47 @@
+proposal (10-34 Hz, h 300/400)         res1 DD mean -0.18 sd 7.78 (jk se med 5.59) | loc mean -0.48 sd 21.32 (jk 14.58) | P(|DD0|<=1.5) 0.13 | P(ratio10 in .75-1.25) 0.17 | paired resp 0.99+-0.18
+proposal (10-34 Hz, h 300/400)         res2 DD mean 0.93 sd 6.04 (jk se med 3.98) | loc mean -1.02 sd 13.99 (jk 8.56) | P(|DD0|<=1.5) 0.21 | P(ratio10 in .75-1.25) 0.24 | paired resp 1.03+-0.16
+proposal + Ricker20                    res1 DD mean -0.59 sd 5.09 (jk se med 3.60) | loc mean -0.32 sd 21.15 (jk 14.29) | P(|DD0|<=1.5) 0.23 | P(ratio10 in .75-1.25) 0.33 | paired resp 1.05+-0.18
+proposal + Ricker20                    res2 DD mean 0.12 sd 4.39 (jk se med 2.57) | loc mean -0.91 sd 13.84 (jk 8.45) | P(|DD0|<=1.5) 0.25 | P(ratio10 in .75-1.25) 0.37 | paired resp 1.11+-0.16
+band 4-50 Hz                           res1 DD mean 2.59 sd 6.13 (jk se med 4.33) | loc mean -1.71 sd 20.98 (jk 14.59) | P(|DD0|<=1.5) 0.17 | P(ratio10 in .75-1.25) 0.24 | paired resp 0.98+-0.17
+band 4-50 Hz                           res2 DD mean 1.19 sd 5.03 (jk se med 2.87) | loc mean -1.19 sd 13.44 (jk 8.41) | P(|DD0|<=1.5) 0.19 | P(ratio10 in .75-1.25) 0.25 | paired resp 0.96+-0.17
+band 4-50, h 800/1000                  res1 DD mean 2.55 sd 6.13 (jk se med 4.31) | loc mean -1.71 sd 20.98 (jk 14.59) | P(|DD0|<=1.5) 0.15 | P(ratio10 in .75-1.25) 0.26 | paired resp 0.99+-0.17
+band 4-50, h 800/1000                  res2 DD mean 1.16 sd 5.03 (jk se med 2.84) | loc mean -1.19 sd 13.44 (jk 8.41) | P(|DD0|<=1.5) 0.19 | P(ratio10 in .75-1.25) 0.24 | paired resp 0.96+-0.17
+band 4-50, h 800/1000, half-win x1.5   res1 DD mean 0.98 sd 2.92 (jk se med 2.07) | loc mean -1.37 sd 19.35 (jk 13.14) | P(|DD0|<=1.5) 0.36 | P(ratio10 in .75-1.25) 0.51 | paired resp 0.99+-0.17
+band 4-50, h 800/1000, half-win x1.5   res2 DD mean 0.21 sd 2.02 (jk se med 1.43) | loc mean -0.70 sd 12.55 (jk 7.47) | P(|DD0|<=1.5) 0.51 | P(ratio10 in .75-1.25) 0.55 | paired resp 0.98+-0.12
+gate open rate, proposal config, noise-free, N=400
+dbc 0.0 eta  0.0 res1 open: R1 0.077 loc 0.020 R2 0.110 | RMSE R1 8.2 loc 21.5 R2 7.8 | median wV 0.09
+dbc 0.0 eta  0.0 res2 open: R1 0.090 loc 0.058 R2 0.113 | RMSE R1 5.7 loc 12.8 R2 5.4 | median wV 0.10
+dbc 0.0 eta  4.0 res1 open: R1 0.150 loc 0.022 R2 0.210 | RMSE R1 8.7 loc 21.5 R2 8.2 | median wV 0.09
+dbc 0.0 eta  4.0 res2 open: R1 0.228 loc 0.085 R2 0.310 | RMSE R1 6.0 loc 12.8 R2 5.7 | median wV 0.12
+dbc 0.0 eta 10.0 res1 open: R1 0.323 loc 0.052 R2 0.430 | RMSE R1 9.4 loc 21.5 R2 8.8 | median wV 0.10
+dbc 0.0 eta 10.0 res2 open: R1 0.490 loc 0.152 R2 0.630 | RMSE R1 6.7 loc 12.8 R2 6.3 | median wV 0.14
+dbc -0.2 eta  0.0 res1 open: R1 0.083 loc 0.022 R2 0.117 | RMSE R1 8.4 loc 22.3 R2 8.0 | median wV 0.09
+dbc -0.2 eta  0.0 res2 open: R1 0.087 loc 0.080 R2 0.120 | RMSE R1 5.9 loc 12.8 R2 5.6 | median wV 0.12
+dbc -0.2 eta  4.0 res1 open: R1 0.150 loc 0.050 R2 0.230 | RMSE R1 8.8 loc 22.3 R2 8.4 | median wV 0.09
+dbc -0.2 eta  4.0 res2 open: R1 0.237 loc 0.122 R2 0.333 | RMSE R1 6.3 loc 12.8 R2 5.9 | median wV 0.13
+dbc -0.2 eta 10.0 res1 open: R1 0.333 loc 0.045 R2 0.468 | RMSE R1 9.6 loc 22.4 R2 9.0 | median wV 0.10
+dbc -0.2 eta 10.0 res2 open: R1 0.480 loc 0.193 R2 0.627 | RMSE R1 6.9 loc 12.9 R2 6.5 | median wV 0.16
+dbc -0.4 eta  0.0 res1 open: R1 0.087 loc 0.060 R2 0.130 | RMSE R1 8.7 loc 24.3 R2 8.4 | median wV 0.08
+dbc -0.4 eta  0.0 res2 open: R1 0.100 loc 0.115 R2 0.135 | RMSE R1 6.2 loc 13.6 R2 5.9 | median wV 0.13
+dbc -0.4 eta  4.0 res1 open: R1 0.163 loc 0.048 R2 0.253 | RMSE R1 9.1 loc 24.4 R2 8.7 | median wV 0.08
+dbc -0.4 eta  4.0 res2 open: R1 0.230 loc 0.163 R2 0.357 | RMSE R1 6.5 loc 13.7 R2 6.2 | median wV 0.14
+dbc -0.4 eta 10.0 res1 open: R1 0.333 loc 0.052 R2 0.472 | RMSE R1 9.7 loc 24.5 R2 9.3 | median wV 0.10
+dbc -0.4 eta 10.0 res2 open: R1 0.475 loc 0.273 R2 0.637 | RMSE R1 7.1 loc 13.8 R2 6.7 | median wV 0.16
+dbc -0.8 eta  0.0 res1 open: R1 0.090 loc 0.058 R2 0.163 | RMSE R1 9.4 loc 30.9 R2 9.4 | median wV 0.07
+dbc -0.8 eta  0.0 res2 open: R1 0.130 loc 0.188 R2 0.212 | RMSE R1 6.9 loc 17.0 R2 6.8 | median wV 0.11
+dbc -0.8 eta  4.0 res1 open: R1 0.180 loc 0.085 R2 0.292 | RMSE R1 9.7 loc 31.1 R2 9.7 | median wV 0.07
+dbc -0.8 eta  4.0 res2 open: R1 0.253 loc 0.285 R2 0.400 | RMSE R1 7.2 loc 17.2 R2 7.0 | median wV 0.13
+dbc -0.8 eta 10.0 res1 open: R1 0.338 loc 0.075 R2 0.460 | RMSE R1 10.3 loc 31.3 R2 10.2 | median wV 0.08
+dbc -0.8 eta 10.0 res2 open: R1 0.458 loc 0.360 R2 0.642 | RMSE R1 7.7 loc 17.3 R2 7.5 | median wV 0.14
+dbc 0.4 eta  0.0 res1 open: R1 0.072 loc 0.020 R2 0.095 | RMSE R1 7.9 loc 23.9 R2 7.7 | median wV 0.07
+dbc 0.4 eta  0.0 res2 open: R1 0.083 loc 0.015 R2 0.090 | RMSE R1 5.3 loc 14.9 R2 5.2 | median wV 0.08
+dbc 0.4 eta  4.0 res1 open: R1 0.155 loc 0.018 R2 0.177 | RMSE R1 8.4 loc 23.9 R2 8.2 | median wV 0.07
+dbc 0.4 eta  4.0 res2 open: R1 0.215 loc 0.028 R2 0.265 | RMSE R1 5.7 loc 15.0 R2 5.6 | median wV 0.09
+dbc 0.4 eta 10.0 res1 open: R1 0.338 loc 0.015 R2 0.395 | RMSE R1 9.2 loc 23.8 R2 8.9 | median wV 0.08
+dbc 0.4 eta 10.0 res2 open: R1 0.500 loc 0.085 R2 0.595 | RMSE R1 6.3 loc 15.0 R2 6.1 | median wV 0.11
+joint pass, one seed (both windows, all cells): G0_NULL dbc=0 |DD|<=1.5              0.0275 ; two independent seeds 0.00076
+joint pass, one seed (both windows, all cells): G0_TRUTH raw ratio                   0.0025 ; two independent seeds 0.00001
+joint pass, one seed (both windows, all cells): G0_TRUTH if paired difference        0.5975 ; two independent seeds 0.35701
+joint pass, one seed (both windows, all cells): G0_COLOR paired suppression>=80%     0.7050 ; two independent seeds 0.49702
+joint pass, one seed (both windows, all cells): G0_COLOR |DD|<=2.0                   0.0200 ; two independent seeds 0.00040
+joint pass, one seed (both windows, all cells): NULL+TRUTH raw+COLOR all             0.0025 ; two independent seeds 0.00001

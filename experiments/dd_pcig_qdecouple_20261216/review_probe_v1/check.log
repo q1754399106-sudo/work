@@ -1,0 +1,13 @@
+res1 a0 0.6645 colour bias/unit -22.42 A_unif-A(0) [0.     0.0244 0.0707 0.125  0.2008 0.3048] ovb pred 3.16
+  sd ratio DD/vertical(theta=0 only), equal white cell noise: 2.57 ; vertical using all 6 angles as stack: 6.30
+  rho0 -1.0 bias for gam -.8 -.4 -.2 .2 .4 .8: [np.float64(-31.44), np.float64(-14.97), np.float64(-7.35), np.float64(7.18), np.float64(14.26), np.float64(28.43)]
+  rho0 -0.5 bias for gam -.8 -.4 -.2 .2 .4 .8: [np.float64(-11.75), np.float64(-5.7), np.float64(-2.81), np.float64(2.76), np.float64(5.49), np.float64(10.89)]
+  rho0 0.5 bias for gam -.8 -.4 -.2 .2 .4 .8: [np.float64(7.77), np.float64(3.82), np.float64(1.9), np.float64(-1.87), np.float64(-3.73), np.float64(-7.39)]
+res2 a0 1.1266 colour bias/unit -13.23 A_unif-A(0) [0.     0.0398 0.1149 0.2027 0.3247 0.4914] ovb pred 0.12
+  sd ratio DD/vertical(theta=0 only), equal white cell noise: 2.71 ; vertical using all 6 angles as stack: 6.63
+  rho0 -1.0 bias for gam -.8 -.4 -.2 .2 .4 .8: [np.float64(-19.5), np.float64(-9.29), np.float64(-4.56), np.float64(4.45), np.float64(8.84), np.float64(17.63)]
+  rho0 -0.5 bias for gam -.8 -.4 -.2 .2 .4 .8: [np.float64(-7.29), np.float64(-3.53), np.float64(-1.75), np.float64(1.71), np.float64(3.4), np.float64(6.76)]
+  rho0 0.5 bias for gam -.8 -.4 -.2 .2 .4 .8: [np.float64(4.82), np.float64(2.37), np.float64(1.18), np.float64(-1.16), np.float64(-2.31), np.float64(-4.58)]
+anc T win 0.289 s, Hann -3dB 5.0 Hz, -6dB 6.9 Hz, p(38deg)=0.297 ms/m
+res1 T win 0.327 s, Hann -3dB 4.4 Hz, -6dB 6.1 Hz, p(38deg)=0.251 ms/m
+res2 T win 0.291 s, Hann -3dB 4.9 Hz, -6dB 6.9 Hz, p(38deg)=0.224 ms/m

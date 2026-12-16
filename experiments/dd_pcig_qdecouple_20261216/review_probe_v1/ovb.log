@@ -1,0 +1,32 @@
+gradient res1 a0 0.6645 | range A_int 0.3608 (0.543 a0) | range A_unif (used by estimator) 0.3048 (0.459 a0)
+    proposal formula (only dA_ovb*25/1000): -4.57
+    Q=40 above 400 m: exact DD -3.18  vertical(B0) 0.00
+    Q=40 above 550 m: exact DD -4.57  vertical(B0) 0.00
+    Q=40 above 700 m: exact DD 1.22  vertical(B0) 5.34
+    Q=40 above 750 m: exact DD 3.16  vertical(B0) 7.08
+    Q=40 above 400 + deep eta=4: DD 1.33 vertical 4.00
+    Q=40 above 400 + deep eta=10: DD 8.09 vertical 10.00
+gradient res2 a0 1.1266 | range A_int 0.5727 (0.508 a0) | range A_unif (used by estimator) 0.4914 (0.436 a0)
+    proposal formula (only dA_ovb*25/1000): -4.12
+    Q=40 above 400 m: exact DD -2.87  vertical(B0) 0.00
+    Q=40 above 550 m: exact DD -4.12  vertical(B0) 0.00
+    Q=40 above 700 m: exact DD -0.94  vertical(B0) 3.15
+    Q=40 above 750 m: exact DD 0.12  vertical(B0) 4.18
+    Q=40 above 400 + deep eta=4: DD 1.59 vertical 4.00
+    Q=40 above 400 + deep eta=10: DD 8.28 vertical 10.00
+const2400 res1 a0 0.6250 | range A_int 0.3815 (0.610 a0) | range A_unif (used by estimator) 0.3815 (0.610 a0)
+    proposal formula (only dA_ovb*25/1000): 0.00
+    Q=40 above 400 m: exact DD 0.00  vertical(B0) 0.00
+    Q=40 above 550 m: exact DD 0.00  vertical(B0) 0.00
+    Q=40 above 700 m: exact DD 5.00  vertical(B0) 5.00
+    Q=40 above 750 m: exact DD 6.67  vertical(B0) 6.67
+    Q=40 above 400 + deep eta=4: DD 4.00 vertical 4.00
+    Q=40 above 400 + deep eta=10: DD 10.00 vertical 10.00
+const2400 res2 a0 1.1250 | range A_int 0.6867 (0.610 a0) | range A_unif (used by estimator) 0.6867 (0.610 a0)
+    proposal formula (only dA_ovb*25/1000): 0.00
+    Q=40 above 400 m: exact DD 0.00  vertical(B0) 0.00
+    Q=40 above 550 m: exact DD 0.00  vertical(B0) 0.00
+    Q=40 above 700 m: exact DD 2.78  vertical(B0) 2.78
+    Q=40 above 750 m: exact DD 3.70  vertical(B0) 3.70
+    Q=40 above 400 + deep eta=4: DD 4.00 vertical 4.00
+    Q=40 above 400 + deep eta=10: DD 10.00 vertical 10.00

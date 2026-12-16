@@ -1,0 +1,48 @@
+flat eta=0 dbc=0               res1 DD  -0.72+- 9.96  loc  -0.37+-27.87 | res2 DD   0.30+- 7.08  loc   0.15+-13.95
+flat eta=0 dbc=-0.8            res1 DD   0.64+-11.61  loc  21.43+-28.88 | res2 DD   1.77+- 8.62  loc  13.07+-14.13
+flat eta=0 dbc=-0.4            res1 DD  -0.26+-10.69  loc  10.54+-28.37 | res2 DD   0.86+- 7.78  loc   6.62+-14.03
+flat eta=0 dbc=0.4             res1 DD  -0.91+- 9.39  loc -11.22+-27.40 | res2 DD  -0.04+- 6.50  loc  -6.28+-13.88
+flat eta=4 dbc=0               res1 DD   3.18+-10.43  loc   3.54+-27.88 | res2 DD   4.23+- 7.54  loc   4.18+-13.86
+flat eta=4 dbc=-0.8            res1 DD   4.46+-12.00  loc  25.45+-28.84 | res2 DD   5.71+- 9.07  loc  17.17+-14.05
+flat eta=4 dbc=-0.4            res1 DD   3.62+-11.13  loc  14.49+-28.35 | res2 DD   4.81+- 8.24  loc  10.68+-13.94
+flat eta=4 dbc=0.4             res1 DD   2.98+- 9.88  loc  -7.33+-27.44 | res2 DD   3.87+- 6.95  loc  -2.26+-13.78
+flat eta=10 dbc=0              res1 DD   9.03+-11.21  loc   9.37+-27.87 | res2 DD  10.18+- 8.35  loc  10.21+-13.70
+flat eta=10 dbc=-0.8           res1 DD  10.25+-12.67  loc  31.41+-28.74 | res2 DD  11.71+- 9.85  loc  23.27+-13.92
+flat eta=10 dbc=-0.4           res1 DD   9.47+-11.87  loc  20.37+-28.29 | res2 DD  10.80+- 9.04  loc  16.73+-13.81
+flat eta=10 dbc=0.4            res1 DD   8.80+-10.70  loc  -1.52+-27.46 | res2 DD   9.76+- 7.76  loc   3.76+-13.60
+rick eta=0 dbc=0               res1 DD  -0.89+- 6.66  loc  -0.09+-27.53 | res2 DD   0.15+- 4.83  loc   0.28+-14.10
+rick eta=0 dbc=-0.8            res1 DD   0.78+- 7.99  loc  20.38+-28.41 | res2 DD   1.67+- 5.99  loc  12.33+-14.17
+rick eta=0 dbc=-0.4            res1 DD  -0.20+- 7.23  loc  10.12+-27.95 | res2 DD   0.80+- 5.35  loc   6.29+-14.13
+rick eta=0 dbc=0.4             res1 DD  -1.41+- 6.26  loc -10.21+-27.14 | res2 DD  -0.34+- 4.42  loc  -5.66+-14.08
+rick eta=4 dbc=0               res1 DD   3.23+- 6.82  loc   3.56+-27.58 | res2 DD   4.41+- 5.13  loc   4.00+-14.00
+rick eta=4 dbc=-0.8            res1 DD   4.86+- 8.16  loc  24.12+-28.41 | res2 DD   5.93+- 6.30  loc  16.11+-14.08
+rick eta=4 dbc=-0.4            res1 DD   3.92+- 7.40  loc  13.80+-27.98 | res2 DD   5.06+- 5.66  loc  10.03+-14.03
+rick eta=4 dbc=0.4             res1 DD   2.72+- 6.41  loc  -6.58+-27.21 | res2 DD   3.90+- 4.70  loc  -1.97+-13.98
+rick eta=10 dbc=0              res1 DD   9.43+- 7.28  loc   9.01+-27.64 | res2 DD  10.83+- 5.73  loc   9.55+-13.84
+rick eta=10 dbc=-0.8           res1 DD  11.01+- 8.60  loc  29.68+-28.40 | res2 DD  12.39+- 6.92  loc  21.74+-13.93
+rick eta=10 dbc=-0.4           res1 DD  10.11+- 7.85  loc  19.30+-28.01 | res2 DD  11.51+- 6.27  loc  15.62+-13.88
+rick eta=10 dbc=0.4            res1 DD   8.91+- 6.86  loc  -1.17+-27.30 | res2 DD  10.29+- 5.28  loc   3.56+-13.80
+flat res1 dbc -0.8 paired shift DD 1.36+-2.41 loc 21.80 ; suppression mean 0.91, P(>=0.8) 0.85 ; P(|DD|<=2) 0.10
+flat res1 dbc -0.4 paired shift DD 0.46+-1.12 loc 10.91 ; suppression mean 0.92, P(>=0.8) 0.93 ; P(|DD|<=2) 0.15
+flat res1 dbc 0.4 paired shift DD -0.19+-0.99 loc -10.85 ; suppression mean 0.94, P(>=0.8) 0.93 ; P(|DD|<=2) 0.17
+flat res1 P(|DD null|<=1.5) 0.12 ; response eta=4: DD 0.97+-0.21 loc 0.98 ; eta=10: DD 0.97+-0.21 loc 0.97 ; raw ratio in band P eta4 0.05 eta10 0.10
+flat res2 dbc -0.8 paired shift DD 1.47+-1.92 loc 12.92 ; suppression mean 0.85, P(>=0.8) 0.70 ; P(|DD|<=2) 0.23
+flat res2 dbc -0.4 paired shift DD 0.56+-0.89 loc 6.47 ; suppression mean 0.88, P(>=0.8) 0.80 ; P(|DD|<=2) 0.23
+flat res2 dbc 0.4 paired shift DD -0.33+-0.78 loc -6.43 ; suppression mean 0.90, P(>=0.8) 0.85 ; P(|DD|<=2) 0.38
+flat res2 P(|DD null|<=1.5) 0.23 ; response eta=4: DD 0.98+-0.17 loc 1.01 ; eta=10: DD 0.99+-0.17 loc 1.01 ; raw ratio in band P eta4 0.15 eta10 0.30
+rick res1 dbc -0.8 paired shift DD 1.67+-2.21 loc 20.48 ; suppression mean 0.90, P(>=0.8) 0.85 ; P(|DD|<=2) 0.10
+rick res1 dbc -0.4 paired shift DD 0.70+-1.02 loc 10.21 ; suppression mean 0.91, P(>=0.8) 0.88 ; P(|DD|<=2) 0.20
+rick res1 dbc 0.4 paired shift DD -0.51+-0.88 loc -10.12 ; suppression mean 0.93, P(>=0.8) 0.90 ; P(|DD|<=2) 0.23
+rick res1 P(|DD null|<=1.5) 0.12 ; response eta=4: DD 1.03+-0.22 loc 0.91 ; eta=10: DD 1.03+-0.22 loc 0.91 ; raw ratio in band P eta4 0.05 eta10 0.17
+rick res2 dbc -0.8 paired shift DD 1.52+-1.51 loc 12.05 ; suppression mean 0.85, P(>=0.8) 0.72 ; P(|DD|<=2) 0.40
+rick res2 dbc -0.4 paired shift DD 0.65+-0.69 loc 6.00 ; suppression mean 0.87, P(>=0.8) 0.78 ; P(|DD|<=2) 0.40
+rick res2 dbc 0.4 paired shift DD -0.49+-0.59 loc -5.94 ; suppression mean 0.90, P(>=0.8) 0.82 ; P(|DD|<=2) 0.40
+rick res2 P(|DD null|<=1.5) 0.40 ; response eta=4: DD 1.06+-0.15 loc 0.93 ; eta=10: DD 1.07+-0.16 loc 0.93 ; raw ratio in band P eta4 0.33 eta10 0.45
+Q40 above 400, deep inf        res1 DD  -3.84+-11.37  loc  -0.42+-27.98 | res2 DD  -2.47+- 8.02  loc   0.20+-13.64
+Q40 above 750, deep inf        res1 DD   2.93+-11.75  loc   6.63+-27.98 | res2 DD   0.90+- 8.86  loc   4.42+-13.54
+noise 15 dB (per f-p sample)   res1 DD  -0.15+-11.03  loc  -0.50+-28.05 | res2 DD   0.17+- 6.63  loc   0.17+-13.86
+   noise-only sd res1 DD 4.13 loc 1.19 ratio 3.47
+   noise-only sd res2 DD 2.08 loc 0.64 ratio 3.24
+noise 6 dB (per f-p sample)    res1 DD   1.06+-15.47  loc  -0.75+-28.25 | res2 DD  -0.03+- 7.41  loc   0.22+-13.74
+   noise-only sd res1 DD 11.31 loc 3.24 ratio 3.49
+   noise-only sd res2 DD 5.72 loc 1.83 ratio 3.12
