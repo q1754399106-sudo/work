@@ -1,0 +1,15 @@
+S0 DEV W verified
+summary 0
+summary 20
+summary 40
+summary 60
+summary 80
+summary 100
+summary 120
+summary 140
+summary 160
+summary 180
+summary 200
+PASS 214 cells x 2 windows, 1772 rows all columns, 4 permutation summaries, 428 method comparisons, A1-A5c + W, finite, report matched
+sha256 e6381c2fcdaa105565c8c514ba5d72fc48428a5db1cf3999a1947691bfc77ef9 eac0aecb3e44b927412967a103a4172f930c7b444d129afff5d50c7149cc1d0c e3fef15520422ecf2912e72767f37ed54d59be564a76ab7dc6bc3e262273b10f
+exit_code=0
