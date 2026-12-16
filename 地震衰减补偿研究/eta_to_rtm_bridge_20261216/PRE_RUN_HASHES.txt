@@ -1,0 +1,10 @@
+# eta_to_rtm_bridge_20261216 pre-run SHA-256 (frozen before seeds 20261221 / 20261222)
+# frozen: 2026-12-16T02:24:07Z
+# uq_rtm_p2_core.m (used unmodified): 0c2a84d289256ab17dfc2290632e6007895066468c3f36a2877962d2074a069a
+768296cd882ca43d2e3455a931174314273823d63a67114d6df2741d5f78c0fe *PLAN_ZH.md
+24b51eec88b3a41023b6f80dabef437f19ea67bb6369741b086306e80073d1cc *THEORY_ZH.md
+1a7b4266da00708c8fd8cb4bb98460216fd13ba464f224220c8077d7baf4c932 *scripts/wave_bridge.m
+1e171887707fbd8b4e1f801477b7b1fca03edde70553fbcbd4ef682d3df71c94 *scripts/bridge_theory.py
+2bdd31d58c32711e3fd49f4fe564a04c3adf49e0b7b62f57db90d340a79b221d *scripts/analyse_bridge.py
+c27f574a4dd0d37e46ee450be3f0372db6fffdca73b9328e9494c600e29bd3ca *scripts/judge.py
+afe28ff64aeb5447c5eaa05c118b99f6254f69778c26f174f386fd6a9d374f6d *scripts/apply_field_bridge.py
