@@ -1,0 +1,33 @@
+== population (N=1200), gate wavelets: flat only, t_cal target 0.050 on colours (0,)
+ std  10-34  t_cal 2.85 | flat/res1 Pon10 0.23 0.24 null max 0.048 gain +32% +25% | flat/res2 Pon10 0.47 0.43 null max 0.076 gain +10% -6%
+ std  8-38t3 t_cal 2.65 | flat/res1 Pon10 0.38 0.38 null max 0.047 gain -3% -5% | flat/res2 Pon10 0.67 0.63 null max 0.070 gain -30% -39%
+ mid  10-34  t_cal 2.85 | flat/res1 Pon10 0.45 0.42 null max 0.058 gain -19% -18% | flat/res2 Pon10 0.77 0.71 null max 0.061 gain -53% -58%
+ mid  8-38t3 t_cal 2.66 | flat/res1 Pon10 0.61 0.57 null max 0.058 gain -43% -42% | flat/res2 Pon10 0.90 0.87 null max 0.060 gain -72% -75%
+ wide 10-34  t_cal 2.60 | flat/res1 Pon10 0.58 0.55 null max 0.046 gain -40% -39% | flat/res2 Pon10 0.91 0.87 null max 0.053 gain -75% -78%
+ wide 8-38t3 t_cal 2.49 | flat/res1 Pon10 0.67 0.66 null max 0.039 gain -52% -51% | flat/res2 Pon10 0.96 0.95 null max 0.057 gain -83% -85%
+== population (N=1200), gate wavelets: flat only, t_cal target 0.025 on colours (0, 1, 2, 3)
+ std  10-34  t_cal 3.74 | flat/res1 Pon10 0.13 0.13 null max 0.018 gain +33% +26% | flat/res2 Pon10 0.30 0.28 null max 0.025 gain +18% +4%
+ std  8-38t3 t_cal 3.62 | flat/res1 Pon10 0.23 0.21 null max 0.018 gain +6% +4% | flat/res2 Pon10 0.46 0.43 null max 0.025 gain -13% -22%
+ mid  10-34  t_cal 3.97 | flat/res1 Pon10 0.23 0.23 null max 0.017 gain -3% -3% | flat/res2 Pon10 0.53 0.48 null max 0.025 gain -32% -36%
+ mid  8-38t3 t_cal 3.69 | flat/res1 Pon10 0.37 0.35 null max 0.016 gain -21% -21% | flat/res2 Pon10 0.75 0.70 null max 0.025 gain -59% -62%
+ wide 10-34  t_cal 3.62 | flat/res1 Pon10 0.33 0.32 null max 0.020 gain -19% -18% | flat/res2 Pon10 0.74 0.71 null max 0.025 gain -61% -63%
+ wide 8-38t3 t_cal 3.38 | flat/res1 Pon10 0.43 0.43 null max 0.019 gain -31% -30% | flat/res2 Pon10 0.88 0.87 null max 0.025 gain -76% -78%
+== population (N=1200), gate wavelets: flat+Ricker (as written), t_cal target 0.050 on colours (0,)
+ std  10-34  t_cal 3.13 | flat/res1 Pon10 0.19 0.19 null max 0.036 gain +33% +26% | flat/res2 Pon10 0.41 0.39 null max 0.058 gain +14% -2% | rick/res1 Pon10 0.34 0.37 null max 0.068 gain +91% +72% | rick/res2 Pon10 0.56 0.59 null max 0.056 gain +26% +2%
+ std  8-38t3 t_cal 3.10 | flat/res1 Pon10 0.31 0.29 null max 0.032 gain +2% +0% | flat/res2 Pon10 0.57 0.54 null max 0.045 gain -22% -31% | rick/res1 Pon10 0.35 0.41 null max 0.077 gain +81% +65% | rick/res2 Pon10 0.62 0.66 null max 0.058 gain +16% -6%
+ mid  10-34  t_cal 2.95 | flat/res1 Pon10 0.43 0.39 null max 0.053 gain -17% -16% | flat/res2 Pon10 0.75 0.69 null max 0.058 gain -51% -56% | rick/res1 Pon10 0.49 0.57 null max 0.070 gain +1% -1% | rick/res2 Pon10 0.80 0.83 null max 0.061 gain -49% -56%
+ mid  8-38t3 t_cal 2.86 | flat/res1 Pon10 0.55 0.53 null max 0.038 gain -37% -36% | flat/res2 Pon10 0.88 0.84 null max 0.052 gain -71% -74% | rick/res1 Pon10 0.53 0.62 null max 0.072 gain -5% -5% | rick/res2 Pon10 0.84 0.87 null max 0.064 gain -54% -61%
+ wide 10-34  t_cal 3.12 | flat/res1 Pon10 0.44 0.43 null max 0.031 gain -28% -27% | flat/res2 Pon10 0.82 0.80 null max 0.037 gain -68% -71% | rick/res1 Pon10 0.52 0.60 null max 0.062 gain -10% -10% | rick/res2 Pon10 0.88 0.91 null max 0.057 gain -65% -70%
+ wide 8-38t3 t_cal 3.04 | flat/res1 Pon10 0.53 0.51 null max 0.026 gain -40% -39% | flat/res2 Pon10 0.91 0.91 null max 0.037 gain -79% -81% | rick/res1 Pon10 0.55 0.63 null max 0.067 gain -14% -13% | rick/res2 Pon10 0.89 0.92 null max 0.060 gain -67% -71%
+== population (N=1200), gate wavelets: flat+Ricker (as written), t_cal target 0.025 on colours (0, 1, 2, 3)
+ std  10-34  t_cal 4.35 | flat/res1 Pon10 0.08 0.09 null max 0.007 gain +24% +19% | flat/res2 Pon10 0.21 0.20 null max 0.016 gain +18% +7% | rick/res1 Pon10 0.15 0.19 null max 0.025 gain +60% +47% | rick/res2 Pon10 0.32 0.35 null max 0.017 gain +34% +14%
+ std  8-38t3 t_cal 4.50 | flat/res1 Pon10 0.12 0.12 null max 0.008 gain +10% +8% | flat/res2 Pon10 0.31 0.28 null max 0.013 gain -3% -10% | rick/res1 Pon10 0.15 0.19 null max 0.025 gain +56% +44% | rick/res2 Pon10 0.33 0.37 null max 0.017 gain +27% +9%
+ mid  10-34  t_cal 3.99 | flat/res1 Pon10 0.23 0.22 null max 0.017 gain -3% -3% | flat/res2 Pon10 0.52 0.48 null max 0.025 gain -31% -36% | rick/res1 Pon10 0.28 0.34 null max 0.025 gain +13% +11% | rick/res2 Pon10 0.60 0.65 null max 0.022 gain -32% -38%
+ mid  8-38t3 t_cal 4.04 | flat/res1 Pon10 0.30 0.29 null max 0.012 gain -17% -16% | flat/res2 Pon10 0.68 0.66 null max 0.021 gain -53% -56% | rick/res1 Pon10 0.27 0.34 null max 0.025 gain +10% +9% | rick/res2 Pon10 0.63 0.68 null max 0.017 gain -36% -42%
+ wide 10-34  t_cal 4.18 | flat/res1 Pon10 0.24 0.23 null max 0.013 gain -13% -12% | flat/res2 Pon10 0.64 0.59 null max 0.019 gain -52% -54% | rick/res1 Pon10 0.31 0.36 null max 0.023 gain +3% +3% | rick/res2 Pon10 0.69 0.74 null max 0.025 gain -49% -53%
+ wide 8-38t3 t_cal 4.12 | flat/res1 Pon10 0.29 0.28 null max 0.008 gain -19% -18% | flat/res2 Pon10 0.76 0.74 null max 0.015 gain -65% -67% | rick/res1 Pon10 0.32 0.38 null max 0.025 gain +1% +1% | rick/res2 Pon10 0.73 0.78 null max 0.021 gain -52% -56%
+== simulated studies: DEV 150 picks config+t_cal, CONFIRM 300; pass probability of each gate
+v2 as written, flat+Ricker | picks {'wide 8-38t3': 147, 'mid 8-38t3': 208, 'none': 213, 'wide 10-34': 14, 'mid 10-34': 18} | A1 0.27 A2 0.44 A3 0.65 A4a_null_open 0.09 A4b_open 0.32 A4c_loss 0.02 A4a_null_loss 0.02 | ALL A1-A4 0.000
+v2 rules but flat only | picks {'wide 8-38t3': 439, 'mid 8-38t3': 137, 'wide 10-34': 19, 'none': 4, 'mid 10-34': 1} | A1 0.99 A2 0.99 A3 0.99 A4a_null_open 0.30 A4b_open 0.94 A4c_loss 0.99 A4a_null_loss 0.96 | ALL A1-A4 0.255
+flat only, t_cal target 0.025 on 4 colours | picks {'wide 8-38t3': 373, 'mid 8-38t3': 177, 'mid 10-34': 9, 'wide 10-34': 34, 'std 8-38t3': 7} | A1 0.99 A2 1.00 A3 1.00 A4a_null_open 0.96 A4b_open 0.07 A4c_loss 0.83 A4a_null_loss 0.98 | ALL A1-A4 0.052
+flat+Ricker, t_cal 0.025 on 4 colours | picks {'wide 8-38t3': 116, 'mid 8-38t3': 206, 'none': 225, 'wide 10-34': 36, 'mid 10-34': 17} | A1 0.26 A2 0.42 A3 0.62 A4a_null_open 0.60 A4b_open 0.00 A4c_loss 0.00 A4a_null_loss 0.38 | ALL A1-A4 0.000

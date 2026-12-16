@@ -1,0 +1,22 @@
+300001 0 res1 spec -0.1561 2.4117  pk3 -0.1561 2.4118  a0 0.5927
+300001 0 res2 spec 1.4254 1.9108  pk3 1.4254 1.9107  a0 1.0549
+300001 10 res1 spec 9.4795 2.2322  pk3 9.4795 2.2322  a0 0.5927
+300001 10 res2 spec 12.1587 2.0361  pk3 12.1587 2.0361  a0 1.0549
+300002 0 res1 spec -2.1318 3.1342  pk3 -2.1317 3.1342  a0 0.5927
+300002 0 res2 spec -0.0185 1.1073  pk3 -0.0185 1.1073  a0 1.0549
+300002 10 res1 spec 8.0398 3.6166  pk3 8.0399 3.6166  a0 0.5927
+300002 10 res2 spec 10.2222 1.7503  pk3 10.2221 1.7502  a0 1.0549
+max abs difference 0.0001168035437064674
+loc_h0 14-30 res1 eta0   mean   9.43 sd  12.00
+loc_h0 12-24 res1 eta0   mean  23.00 sd  21.43
+DD_f res1 eta0           mean   9.09 sd  89.54
+loc_h0 14-30 res2 eta0   mean   5.03 sd   7.09
+loc_h0 12-24 res2 eta0   mean  10.12 sd  11.20
+DD_f res2 eta0           mean  -5.06 sd  63.45
+loc_h0 14-30 res1 eta10  mean  14.11 sd  11.58
+loc_h0 12-24 res1 eta10  mean  25.53 sd  21.58
+DD_f res1 eta10          mean  16.59 sd  88.88
+loc_h0 14-30 res2 eta10  mean  10.96 sd   7.14
+loc_h0 12-24 res2 eta10  mean  15.37 sd  11.07
+DD_f res2 eta10          mean   4.74 sd  63.96
+paired response [0.467 0.253 0.751 0.593 0.525 0.98 ]

@@ -1,0 +1,28 @@
+alternative: DEV/CONFIRM n each, t_cal target on all 4 colours, wide 8-38t3, bootstrap with replacement from the 1200 pool (correlated pool, optimistic)
+ flat        n  300 target 0.050 t_cal 2.83 min P_ON 0.56 | A1 1.00 A2 1.00 A3 1.00 A4a_null_open 0.55 A4b_open 0.72 A4c_loss 1.00 A4a_null_loss 1.00 | ALL 0.28
+ flat        n  300 target 0.040 t_cal 3.12 min P_ON 0.49 | A1 1.00 A2 1.00 A3 1.00 A4a_null_open 0.81 A4b_open 0.40 A4c_loss 1.00 A4a_null_loss 1.00 | ALL 0.23
+ flat        n  300 target 0.035 t_cal 3.30 min P_ON 0.45 | A1 1.00 A2 1.00 A3 1.00 A4a_null_open 0.89 A4b_open 0.25 A4c_loss 0.97 A4a_null_loss 1.00 | ALL 0.15
+ flat        n 1000 target 0.050 t_cal 2.76 min P_ON 0.58 | A1 1.00 A2 1.00 A3 1.00 A4a_null_open 0.57 A4b_open 0.89 A4c_loss 1.00 A4a_null_loss 1.00 | ALL 0.46
+ flat        n 1000 target 0.040 t_cal 3.12 min P_ON 0.49 | A1 1.00 A2 1.00 A3 1.00 A4a_null_open 0.95 A4b_open 0.31 A4c_loss 1.00 A4a_null_loss 1.00 | ALL 0.26
+ flat        n 1000 target 0.035 t_cal 3.28 min P_ON 0.45 | A1 1.00 A2 1.00 A3 1.00 A4a_null_open 0.98 A4b_open 0.07 A4c_loss 1.00 A4a_null_loss 1.00 | ALL 0.06
+ flat+Ricker n  300 target 0.050 t_cal 3.49 min P_ON 0.41 | A1 0.09 A2 1.00 A3 1.00 A4a_null_open 0.62 A4b_open 0.06 A4c_loss 0.01 A4a_null_loss 0.37 | ALL 0.00
+ flat+Ricker n  300 target 0.040 t_cal 3.80 min P_ON 0.34 | A1 0.08 A2 1.00 A3 1.00 A4a_null_open 0.88 A4b_open 0.00 A4c_loss 0.00 A4a_null_loss 0.65 | ALL 0.00
+ flat+Ricker n  300 target 0.035 t_cal 4.06 min P_ON 0.30 | A1 0.12 A2 1.00 A3 1.00 A4a_null_open 0.96 A4b_open 0.00 A4c_loss 0.00 A4a_null_loss 0.80 | ALL 0.00
+ flat+Ricker n 1000 target 0.050 t_cal 3.46 min P_ON 0.41 | A1 0.02 A2 1.00 A3 1.00 A4a_null_open 0.79 A4b_open 0.01 A4c_loss 0.00 A4a_null_loss 0.42 | ALL 0.00
+ flat+Ricker n 1000 target 0.040 t_cal 3.82 min P_ON 0.34 | A1 0.01 A2 1.00 A3 1.00 A4a_null_open 0.97 A4b_open 0.00 A4c_loss 0.00 A4a_null_loss 0.79 | ALL 0.00
+ flat+Ricker n 1000 target 0.035 t_cal 3.97 min P_ON 0.31 | A1 0.01 A2 1.00 A3 1.00 A4a_null_open 1.00 A4b_open 0.00 A4c_loss 0.00 A4a_null_loss 0.92 | ALL 0.00
+B3 mid flat seeds 4 mean gate 0.83 sd gate 0.85 both 0.71
+B3 mid both seeds 4 mean gate 0.42 sd gate 0.73 both 0.30
+B3 mid flat seeds 8 mean gate 0.95 sd gate 0.93 both 0.88
+B3 mid both seeds 8 mean gate 0.67 sd gate 0.89 both 0.60
+B3 wide flat seeds 4 mean gate 0.87 sd gate 0.85 both 0.73
+B3 wide both seeds 4 mean gate 0.50 sd gate 0.73 both 0.37
+B3 wide flat seeds 8 mean gate 0.96 sd gate 0.94 both 0.90
+B3 wide both seeds 8 mean gate 0.71 sd gate 0.89 both 0.64
+rho_AB 1.00 (B/A=-0.5, sin2, flat, wide, t=2.6): sd res1 3.36 res2 2.02 | P_ON eta10 0.61 0.95 | false open 0.042 0.072
+rho_AB 0.99 (B/A=-0.5, sin2, flat, wide, t=2.6): sd res1 4.12 res2 2.40 | P_ON eta10 0.52 0.91 | false open 0.060 0.072
+rho_AB 0.97 (B/A=-0.5, sin2, flat, wide, t=2.6): sd res1 5.21 res2 3.02 | P_ON eta10 0.41 0.82 | false open 0.054 0.068
+rho_AB 0.95 (B/A=-0.5, sin2, flat, wide, t=2.6): sd res1 6.06 res2 3.52 | P_ON eta10 0.33 0.75 | false open 0.054 0.066
+rho_AB 0.90 (B/A=-0.5, sin2, flat, wide, t=2.6): sd res1 7.65 res2 4.46 | P_ON eta10 0.26 0.61 | false open 0.054 0.058
+rho_AB 0.80 (B/A=-0.5, sin2, flat, wide, t=2.6): sd res1 9.76 res2 5.72 | P_ON eta10 0.20 0.46 | false open 0.048 0.056
+rho_AB 0.70 (B/A=-0.5, sin2, flat, wide, t=2.6): sd res1 11.12 res2 6.53 | P_ON eta10 0.16 0.38 | false open 0.048 0.056

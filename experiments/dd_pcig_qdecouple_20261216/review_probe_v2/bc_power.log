@@ -1,0 +1,20 @@
+mid flat t_cal 2.66 seeds 4 : B3mean 0.43 B3sd 0.72 C1mean 0.84 C1max 0.73 C2_15pct 0.97 C2_CI_cell 0.81 C2_open 0.95 C2_all 0.80 B3_all 0.31 C1_all 0.73
+mid flat t_cal 2.66 seeds 6 : B3mean 0.55 B3sd 0.83 C1mean 0.86 C1max 0.63 C2_15pct 0.97 C2_CI_cell 0.86 C2_open 0.97 C2_all 0.84 B3_all 0.47 C1_all 0.63
+mid flat t_cal 2.66 seeds 8 : B3mean 0.68 B3sd 0.89 C1mean 0.88 C1max 0.55 C2_15pct 0.98 C2_CI_cell 0.91 C2_open 0.98 C2_all 0.90 B3_all 0.61 C1_all 0.55
+mid flat t_cal 2.66 seeds 12 : B3mean 0.79 B3sd 0.94 C1mean 0.89 C1max 0.40 C2_15pct 0.99 C2_CI_cell 0.94 C2_open 0.99 C2_all 0.93 B3_all 0.76 C1_all 0.40
+mid flat t_cal 2.66 seeds 16 : B3mean 0.85 B3sd 0.97 C1mean 0.93 C1max 0.30 C2_15pct 1.00 C2_CI_cell 0.96 C2_open 1.00 C2_all 0.96 B3_all 0.83 C1_all 0.30
+   max single-cell worsening at eta=0 among open: {'W1b20': '2.75', 'UQWSym20': '2.62'} P(cell>0.15) 0.022
+wide flat t_cal 2.49 seeds 4 : B3mean 0.51 B3sd 0.72 C1mean 0.93 C1max 0.88 C2_15pct 0.99 C2_CI_cell 0.94 C2_open 0.99 C2_all 0.93 B3_all 0.36 C1_all 0.87
+wide flat t_cal 2.49 seeds 6 : B3mean 0.64 B3sd 0.84 C1mean 0.95 C1max 0.81 C2_15pct 1.00 C2_CI_cell 0.97 C2_open 0.99 C2_all 0.97 B3_all 0.55 C1_all 0.81
+wide flat t_cal 2.49 seeds 8 : B3mean 0.70 B3sd 0.90 C1mean 0.95 C1max 0.76 C2_15pct 1.00 C2_CI_cell 0.98 C2_open 1.00 C2_all 0.98 B3_all 0.63 C1_all 0.76
+wide flat t_cal 2.49 seeds 12 : B3mean 0.79 B3sd 0.96 C1mean 0.97 C1max 0.67 C2_15pct 1.00 C2_CI_cell 1.00 C2_open 1.00 C2_all 1.00 B3_all 0.76 C1_all 0.67
+wide flat t_cal 2.49 seeds 16 : B3mean 0.85 B3sd 0.98 C1mean 0.97 C1max 0.57 C2_15pct 1.00 C2_CI_cell 1.00 C2_open 1.00 C2_all 1.00 B3_all 0.84 C1_all 0.57
+   max single-cell worsening at eta=0 among open: {'W1b20': '0.59', 'UQWSym20': '0.64'} P(cell>0.15) 0.009
+half-node arithmetic averaging of m_rho (v2 does not fix this): bias in 1000/Q, flat closed form, window centres
+std B/A 1.0 {'avg': [0.0, 0.0], 'exact half-node sampling': [0.0, 0.0]}
+std B/A -0.5 {'avg': [2.01, 1.86], 'exact half-node sampling': [-0.01, -0.01]}
+std B/A -1.0 {'avg': [-0.09, -0.08], 'exact half-node sampling': [-0.09, -0.08]}
+wide B/A 1.0 {'avg': [0.0, 0.0], 'exact half-node sampling': [0.0, 0.0]}
+wide B/A -0.5 {'avg': [1.98, 1.83], 'exact half-node sampling': [-0.01, -0.01]}
+wide B/A -1.0 {'avg': [-0.09, -0.08], 'exact half-node sampling': [-0.09, -0.08]}
+per-shot products GB/freq/dataset 0.117 -> 76 f x 4 seeds x 6 datasets = 213 GB ; J0,J1,J2 instead: 7.8 GB (10 datasets)
