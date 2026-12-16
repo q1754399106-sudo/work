@@ -1,0 +1,30 @@
+diff --git a/results/selfcheck/failed/tier_a.py b/results/selfcheck/repaired/tier_a.py
+index 56531ee..a355171 100644
+--- a/results/selfcheck/failed/tier_a.py
++++ b/results/selfcheck/repaired/tier_a.py
+@@ -88,12 +88,12 @@ def forward(v,eta,ov,p):
+ def angle(v,p,kind):
+     s2=np.minimum(abs(p[:,None])*speed(v,Z),.97)**2
+     return {'sin':s2,'tan':s2/(1-s2),'A':1}[kind]
+-def migration(w='wide',v='VG',h=400,abl=0,taper=True,full=False):
+-    p=P if full else P[100:]
++def migration(w='wide',v='VG',h=400,abl=0,taper=True):
++    p=P
+     _,wave=forward(v,0,False,p)
+-    # plus and minus p have equal signal. For noise keep independent p.
++    # Section 3.3 fixes +kh only. Each signed p has its own aperture weight.
+     grid=4*pi*F[:,None]*p
+-    weights=1 if full else np.where(p==0,1,2)
++    weights=np.ones_like(p)
+     hh=np.arange(0,h+1,10)
+     wh=np.where(hh==0,1,2)*(.5+.5*np.cos(pi*np.clip((hh-.75*h)/(.25*h),0,1)))
+     cc=(np.cos(grid.reshape(-1,1)*hh)*wh).T.copy()
+@@ -116,7 +116,7 @@ def compose(pair,d,jac=True,ricker=False):
+     mat=(d*scale[:,None,None]).reshape(-1,len(Z))
+     return pair[0]@mat+pair[1]@mat.conj()
+ def kernel(w='wide',v='VG',h=400,abl=0,taper=True,eta=0,ov=False,kind='A',jac=True,ricker=False):
+-    d=forward(v,eta,ov,P[100:])[0]*angle(v,P[100:],kind)
++    d=forward(v,eta,ov,P)[0]*angle(v,P,kind)
+     return np.vstack([compose(pair,d,jac,ricker) for pair in migration(w,v,h,abl,taper)])
+ def spectrum(seed):
+     white=np.random.default_rng(seed).standard_normal((4096,64))
