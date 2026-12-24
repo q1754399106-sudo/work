@@ -350,7 +350,8 @@
 
 ## Volve 实测叠前 CIP 道集自校准与 AVO 井震对比框架（2026-11-28）
 
-\olve_avo_well_tie_20261128/\：面向 Volve 实测叠前 CIP 道集的自校准 Q 补偿与 AVO 截距/梯度井震定量对比对接框架（**实测闭环框架，占位算子首跑 Overall Verdict: FAIL，尚未接入生产版 CW-BOSR / A2-EB 与实测 VSP Q**；实验规格见 \docs/EXPERIMENT_SPEC.md\，全量零省略结果与红队核查见 \RESULTS_ZH.md\，数据拉取见 \scripts/hydrate_volve_data.py\）。打通了 OSDU S3 公开 \ST0202R08_PZ_PrSDM_CIP_gathers_in_PP_Time.segy\ 的 HTTP Range 精准截道（11.86 MB 替代 20.3 GB）与 /9-F-11 A\（偶极 DTS + 官方 323 点井斜 + Schlumberger VSP 时深）对接。内置占位算子在单井 =1$ 首跑中：Gate 0 通过（近道井震 =0.806$、零滞后）；C1/C2/C4/C5 通过（Protocol A/B 下 NRMSE(G) 分别为 1.329→0.855 与 0.985→0.803，优于 M2 1.021/0.978，25°–35° 角窗及单 CDP 排序一致，1D Kennett 全波核查通过）；**未通过项**：Protocol B 下 C3 未过（$|\Delta\theta_{\mathrm{AVO}}|$：M3 4.83° 对 M2 3.67°、M0 15.50°，且 M2 在 (P)/r(G)$ 上反超 M3），M3 在 35–55 Hz 远角被强阻尼 −15~−20 dB；合成冒烟 C4 未过（占位谱比估 Q=141.5 偏离真值 55.5）。大体积原始二进制未入库，克隆后运行 \python scripts/hydrate_volve_data.py\ 回填并通过 \--q-estimator-hook\ / \--compensator-hook\ 挂载正式版算法。
+\olve_avo_well_tie_20261128/\：面向 Volve 实测叠前 CIP 道集的自校准 Q 补偿与 AVO 截距/梯度井震定量对比对接框架（**实测闭环框架，占位算子首跑 Overall Verdict: FAIL，尚未接入生产版 CW-BOSR / A2-EB 与实测 VSP Q**；实验规格见 \docs/EXPERIMENT_SPEC.md\，全量零省略结果与红队核查见 \RESULTS_ZH.md\，数据拉取见 \scripts/hydrate_volve_data.py\）。打通了 OSDU S3 公开 \ST0202R08_PZ_PrSDM_CIP_gathers_in_PP_Time.segy\ 的 HTTP Range 精准截道（11.86 MB 替代 20.3 GB）与 
+/9-F-11 A\（偶极 DTS + 官方 323 点井斜 + Schlumberger VSP 时深）对接。内置占位算子在单井 =1$ 首跑中：Gate 0 通过（近道井震 =0.806$、零滞后）；C1/C2/C4/C5 通过（Protocol A/B 下 NRMSE(G) 分别为 1.329→0.855 与 0.985→0.803，优于 M2 1.021/0.978，25°–35° 角窗及单 CDP 排序一致，1D Kennett 全波核查通过）；**未通过项**：Protocol B 下 C3 未过（$|\Delta\theta_{\mathrm{AVO}}|$：M3 4.83° 对 M2 3.67°、M0 15.50°，且 M2 在 (P)/r(G)$ 上反超 M3），M3 在 35–55 Hz 远角被强阻尼 −15~−20 dB；合成冒烟 C4 未过（占位谱比估 Q=141.5 偏离真值 55.5）。大体积原始二进制未入库，克隆后运行 \python scripts/hydrate_volve_data.py\ 回填并通过 \--q-estimator-hook\ / \--compensator-hook\ 挂载正式版算法。
 
 ## 叠前弯曲射线 `xmir_bent` 与信噪比定标修复（Round 2 预登记：`uq_rtm_xmir_fix_20261128`）
 
@@ -379,3 +380,7 @@
 ## 2026-12-16 从局部 η 判定到 RTM 补偿算子的推导
 
 [结果](eta_to_rtm_bridge_20261216/RESULTS_ZH.md) · [推导](eta_to_rtm_bridge_20261216/THEORY_ZH.md) · [预登记方案](eta_to_rtm_bridge_20261216/PLAN_ZH.md) · [全量表](eta_to_rtm_bridge_20261216/TABLES_ZH.md)。把 ID-Rule 的输出接到 RTM 图像误差上，波动方程合成核验 6/7 通过：**J1 未通过**（算子造成的谱倾斜 49/56 行合格，最低为理论的 0.800，且 56 行全部偏小，公式系统性高估）；图像损失 288/288、平衡点 24/24、开关优劣方向 159/159 与理论一致。结论：“开”有益要求真实 1/Q 超过平衡点（实测 5 窗为 η̂ 的 0.53–0.63 倍），而 C3 只检验 η > 0；生产的逐频读谱把衰减和颜色差都读小（响应 0.48–0.71）；颜色先验标准差 0.3、真实 Q = 300 时，门控在 36 种组合中都不如始终不补偿。只有合成核验（正演与偏移同核），实测部分是解析代入。
+
+## 2026-12-24 PCDL-AC 论文复现与横向信息融合研究
+
+[完整验证报告](pcdl_ac_lateral_20261224/RESULTS_ZH.md) · [预登记方案](pcdl_ac_lateral_20261224/PLAN_ZH.md) · [冻结哈希](pcdl_ac_lateral_20261224/PRE_RUN_HASHES.json) · [reports 副本](../reports/PCDL_AC_LATERAL_20261224_ZH.md)。复现 Gao et al. (2025, IEEE TGRS) PCDL-AC 并设计 4 级横向信息融合阶梯（`1D → +DipReg → +2D PatchLSTM → +2D StructNet`），在 1D 稀疏、官方 Marmousi-II（15 dB / 5 dB / Q 误差 / 时空变 Q）与北海 Volve F-11A 实测盲井上全量零省略评测。预登记冻结门控 **2/7 PASS**（G0、G4 通过；G1、G2、G3、G5、G6 未通过，AUDIT=0）：① 2D 构造感知无监督网络 `PCDL_2D_StructNet_US` 在 Marmousi-II 15 dB（盲测 10.22 dB）与 5 dB（7.75 dB）均位列全 17 方法第一，超原版 1D `+1.72 / +1.57 dB`、超线性 2D 理论上限 `ACI_2D_Oracle`（9.98 / 6.03 dB），断层核区胜过各向同性平滑 `+0.69 / +0.56 dB`，精确变 Q 达 12.20 dB；② 事后拆解证实 2D 架构与构造导向横向损失缺一不可（纯 2D 架构 5 dB 跌至 2.17 dB，纯 1D 加横损跌至 4.43 dB，二者协同跃升至 7.75 dB）；③ 暴露并定量定位四项硬边界：E1 冻结版 `lam_l1=0.25` 过正则失误、原文 4/5 单道交替 SS 在非均匀构造上单道过拟合、`-20%` 低估 Q 过补偿脆弱性，以及 Volve 实测 Nyquist 基准 `-8 ms` 相移与带限零空间高频泄漏（26–136x）。

@@ -1,0 +1,34 @@
+{
+  "primary_lateral_us": "PCDL_2D_StructNet_US",
+  "gates": {
+    "G0": {
+      "pass": true,
+      "detail": "pytest unit & wiring suite"
+    },
+    "G1": {
+      "pass": false,
+      "detail": "noisy_wins=2/5, Q25_margin=-2.55dB, nf_Q25>ACS=True"
+    },
+    "G2": {
+      "pass": false,
+      "detail": "1D_US(8.51)>ACI(9.07)=False, >DL_AC(0.79)=True, 1D_SS(3.43)>1D_US=False"
+    },
+    "G3": {
+      "pass": false,
+      "primary": "PCDL_2D_StructNet_US",
+      "detail": "primary=PCDL_2D_StructNet_US, d15_blind=+1.72dB, d05_blind=+1.57dB, d15_deep=+1.59, d05_deep=+1.53, d15_fault=+1.65, d05_fault=+0.38"
+    },
+    "G4": {
+      "pass": true,
+      "detail": "15dB blind:10.22>4.95, deep:9.49>4.10; 5dB blind:7.75>3.29, deep:7.23>2.70"
+    },
+    "G5": {
+      "pass": false,
+      "detail": "fault Struct-Iso: 15dB=+0.69, 5dB=+0.56; Q40_ok=False, Q60_ok=True, VarQ_ok=True"
+    },
+    "G6": {
+      "pass": false,
+      "detail": "fc_deep:22.78>18.68=True, oob_x:26.09<3.0=False, coh:0.963>=0.958=True, L0:+0.1985>=+0.2774=False"
+    }
+  }
+}

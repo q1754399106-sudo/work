@@ -1,0 +1,13 @@
+[E4] Running real Volve F-11A zero-leakage field test on cuda
+  Volve curtain: 451x99, dt=4.0ms, Q_harm=101.1 (layered 78.5..135.2), sigma_est=0.0774
+  Uncomp                   | L0=+0.3274 | max_r=+0.3274 (@+0ms) | fc_deep=18.68Hz | oob_x= 1.00x | coh_d=0.973 | dRMS=0.000
+  ACS                      | L0=+0.2087 | max_r=+0.3225 (@-8ms) | fc_deep=21.33Hz | oob_x= 2.11x | coh_d=0.962 | dRMS=1.028
+  ACI                      | L0=+0.2098 | max_r=+0.3220 (@-8ms) | fc_deep=21.14Hz | oob_x= 1.29x | coh_d=0.963 | dRMS=0.982
+  ACI_2D                   | L0=+0.1996 | max_r=+0.3229 (@-8ms) | fc_deep=22.40Hz | oob_x= 5.70x | coh_d=0.963 | dRMS=1.095
+  ACI_2D_Dip               | L0=+0.1986 | max_r=+0.3256 (@-8ms) | fc_deep=22.51Hz | oob_x= 6.17x | coh_d=0.960 | dRMS=1.103
+  PCDL_1D_US               | L0=+0.2122 | max_r=+0.3372 (@-8ms) | fc_deep=22.48Hz | oob_x=50.65x | coh_d=0.958 | dRMS=1.098
+  PCDL_1D_DipReg_US        | L0=+0.2139 | max_r=+0.3275 (@-8ms) | fc_deep=21.94Hz | oob_x=35.91x | coh_d=0.960 | dRMS=1.116
+  PCDL_2D_PatchLSTM_US     | L0=+0.2061 | max_r=+0.3175 (@-8ms) | fc_deep=22.10Hz | oob_x=135.98x | coh_d=0.967 | dRMS=1.119
+  PCDL_2D_IsoSmooth_US     | L0=+0.2039 | max_r=+0.3215 (@-8ms) | fc_deep=22.76Hz | oob_x=33.90x | coh_d=0.966 | dRMS=1.119
+  PCDL_2D_StructNet_US     | L0=+0.1985 | max_r=+0.3233 (@-8ms) | fc_deep=22.78Hz | oob_x=26.09x | coh_d=0.963 | dRMS=1.132
+[E4] Saved results/e4_volve_field.json in 26.7s

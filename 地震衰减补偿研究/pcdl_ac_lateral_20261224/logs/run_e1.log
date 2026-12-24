@@ -1,0 +1,12 @@
+[E1] Running on device: cuda
+[E1 noise_free Q=400] Uncomp= 11.55 | ACS= 65.02 | ACI=104.35 (Or=137.57) | PCDL_1D_US= 49.57 dB (pred_att SNR=52.20 dB, 6.5s)
+[E1 noise_free Q=200] Uncomp=  6.50 | ACS= 53.07 | ACI= 96.89 (Or=134.52) | PCDL_1D_US= 43.82 dB (pred_att SNR=52.48 dB, 4.6s)
+[E1 noise_free Q=100] Uncomp=  2.44 | ACS= 41.06 | ACI= 84.24 (Or=126.27) | PCDL_1D_US= 35.63 dB (pred_att SNR=49.25 dB, 4.3s)
+[E1 noise_free Q= 50] Uncomp=  0.21 | ACS= 28.69 | ACI= 63.48 (Or=100.86) | PCDL_1D_US= 24.97 dB (pred_att SNR=49.27 dB, 4.3s)
+[E1 noise_free Q= 25] Uncomp= -0.11 | ACS= 13.30 | ACI= 30.88 (Or= 41.42) | PCDL_1D_US= 13.96 dB (pred_att SNR=39.48 dB, 4.3s)
+[E1 noisy_15db Q=400] Uncomp= 10.29 | ACS=  8.75 | ACI= 12.96 (Or= 12.88) | PCDL_1D_US= 16.62 dB (pred_att SNR=19.99 dB, 4.3s)
+[E1 noisy_15db Q=200] Uncomp=  6.13 | ACS=  9.58 | ACI= 13.46 (Or= 13.38) | PCDL_1D_US= 14.82 dB (pred_att SNR=19.77 dB, 4.2s)
+[E1 noisy_15db Q=100] Uncomp=  2.33 | ACS= 11.45 | ACI= 13.59 (Or= 13.62) | PCDL_1D_US=  9.16 dB (pred_att SNR=18.75 dB, 4.5s)
+[E1 noisy_15db Q= 50] Uncomp=  0.20 | ACS= 10.24 | ACI= 10.41 (Or= 11.32) | PCDL_1D_US=  5.09 dB (pred_att SNR=15.69 dB, 4.3s)
+[E1 noisy_15db Q= 25] Uncomp= -0.11 | ACS=  4.59 | ACI=  5.44 (Or=  7.03) | PCDL_1D_US=  2.89 dB (pred_att SNR= 9.85 dB, 4.3s)
+[E1] Saved results/e1_sparse_1d.json in 53.3s
