@@ -1,0 +1,15 @@
+
+=== RED-TEAM CONFOUNDER AUDIT: Marmousi-II 15db ===
+  PCDL_1D_MatchedResBiGRU_US     | blind=  9.05 | shal= 15.13 | deep=  8.18 | fault=  9.75 | gentle=  7.99
+  ACI_1D_TimeWeighted_Oracle     | blind= 11.52 | shal= 12.17 | deep= 11.35 | fault= 12.17 | gentle= 11.27
+  ACI_2D_Dip_Oracle              | blind=  9.37 | shal= 10.90 | deep=  9.01 | fault=  8.76 | gentle= 11.15
+  StructNet (3 seeds)            | blind= 9.95±0.33 | deep= 9.26±0.30 | fault= 9.45±0.31 | gentle=11.90±0.70
+  IsoSmooth (3 seeds)            | blind= 9.87±0.27 | deep= 9.05±0.28 | fault= 8.99±0.32 | gentle=13.13±0.29
+
+=== RED-TEAM CONFOUNDER AUDIT: Marmousi-II 5db ===
+  PCDL_1D_MatchedResBiGRU_US     | blind= -0.91 | shal= -2.27 | deep= -0.41 | fault=  2.27 | gentle= -4.50
+  ACI_1D_TimeWeighted_Oracle     | blind=  7.48 | shal=  7.47 | deep=  7.49 | fault=  7.94 | gentle=  6.94
+  ACI_2D_Dip_Oracle              | blind=  6.12 | shal=  4.02 | deep=  7.00 | fault=  6.47 | gentle=  5.17
+  StructNet (3 seeds)            | blind= 7.98±0.18 | deep= 7.46±0.20 | fault= 7.30±0.23 | gentle=10.54±0.17
+  IsoSmooth (3 seeds)            | blind= 7.39±0.06 | deep= 6.78±0.07 | fault= 6.51±0.10 | gentle=10.97±0.18
+[REDTEAM] Saved C:\Users\qq175\Downloads\研究\pcdl_ac_lateral_20261224\results\redteam_confounder_audit.json in 977.9s

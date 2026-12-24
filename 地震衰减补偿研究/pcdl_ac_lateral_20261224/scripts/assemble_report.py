@@ -502,8 +502,53 @@ def build_report() -> str:
         lines.append(
             f"**反超主推 / 恶化项核查（事后诊断 4）**：切换至主频参考 $f_{{\\text{{ref}}}}=22\\text{{ Hz}}$ 后，盲井最优滞后由 `-8 ms` 恢复至 `{d4['PCDL_2D_StructNet_US_fref22_HFdamp']['well_lag_ms']:+.0f} ms`、"
             f"`L0` 由冻结版 `{mf['PCDL_2D_StructNet_US']['well_L0']:+.4f}` 恢复至 `{d4['PCDL_2D_StructNet_US_fref22_HFdamp']['well_L0']:+.4f}`；"
-            f"叠加垂向二阶差分高频阻尼后，OOB 增长倍数由 `{mf['PCDL_2D_StructNet_US']['oob_growth_vs_obs']:.2f}x` 压降至 `{d4['PCDL_2D_StructNet_US_fref22_HFdamp']['oob_growth_vs_obs']:.2f}x`，"
-            "定量证实了原论文 Eq. (8) 在带限实测资料零空间内存在高频谐波泄漏缺陷。\n"
+            f"叠加垂向二阶差分高频阻尼后，OOB 增长倍数由 `{mf['PCDL_2D_StructNet_US']['oob_growth_vs_obs']:.2f}x` 压降至 `{d4['PCDL_2D_StructNet_US_fref22_HFdamp']['oob_growth_vs_obs']:.2f}x`（但 `mu_hf=0.5` 过重，把深层谱质心反压至 `17.30 Hz < Uncomp 18.68 Hz`，实质退化为低通滤波，实测上尚无正面闭环证据）。\n"
+        )
+
+    # ================================================================
+    # Section 8: Red-Team Anti-Optimism Confounder Audit
+    # ================================================================
+    rt_path = RES / "redteam_confounder_audit.json"
+    if rt_path.exists():
+        rt = json.loads(rt_path.read_text(encoding="utf-8"))
+        lines.append("## 8. 红队反审与去泡沫审计补充（Red-Team Anti-Optimism Audit）\n")
+        lines.append(
+            "> **去泡沫纠偏声明**：为排查第 2–7 节中可能存在的“基准口径不对等、架构混杂、单一种子偶然性”等乐观偏差，运行了独立红队反审脚本 `scripts/run_redteam_confounder_audit.py`（结果存 `results/redteam_confounder_audit.json`）。以下结果直接戳破此前报告中多处偏乐观结论，**后续引用须以本节严格收缩后的边界为准**。\n"
+        )
+        lines.append("| 红队反审对照（Marmousi-II 698 道盲测） | 15 dB 盲测 | 15 dB 深层 | 15 dB 断层 | 15 dB 平缓 | 5 dB 盲测 | 5 dB 深层 | 5 dB 断层 | 5 dB 平缓 |")
+        lines.append("| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |")
+        r15, r05 = rt["15db"], rt["5db"]
+        for k, lbl in [
+            ("PCDL_1D_MatchedResBiGRU_US", "严格1D同构对照 `PCDL_1D_MatchedResBiGRU_US` (零横向)"),
+            ("ACI_1D_TimeWeighted_Oracle", "同权1D经典 `ACI_1D_TimeWeighted_Oracle` [同T权 Oracle]"),
+            ("ACI_2D_Dip_Oracle", "无选参偏置2D经典 `ACI_2D_Dip_Oracle` [无T权 Oracle]"),
+        ]:
+            a, b = r15[k], r05[k]
+            lines.append(
+                f"| {lbl} | {a['snr_blind']:.2f} | {a['snr_deep']:.2f} | {a['snr_fault']:.2f} | {a['snr_gentle']:.2f} | "
+                f"{b['snr_blind']:.2f} | {b['snr_deep']:.2f} | {b['snr_fault']:.2f} | {b['snr_gentle']:.2f} |"
+            )
+        for k, lbl in [
+            ("StructNet_3seeds", "`PCDL_2D_StructNet_US` (3 种子均值±标准差)"),
+            ("IsoSmooth_3seeds", "`PCDL_2D_IsoSmooth_US` (3 种子均值±标准差)"),
+        ]:
+            a, b = r15[k], r05[k]
+            lines.append(
+                f"| {lbl} | {a['snr_blind']['mean']:.2f}±{a['snr_blind']['std']:.2f} | {a['snr_deep']['mean']:.2f}±{a['snr_deep']['std']:.2f} | "
+                f"{a['snr_fault']['mean']:.2f}±{a['snr_fault']['std']:.2f} | {a['snr_gentle']['mean']:.2f}±{a['snr_gentle']['std']:.2f} | "
+                f"{b['snr_blind']['mean']:.2f}±{b['snr_blind']['std']:.2f} | {b['snr_deep']['mean']:.2f}±{b['snr_deep']['std']:.2f} | "
+                f"{b['snr_fault']['mean']:.2f}±{b['snr_fault']['std']:.2f} | {b['snr_gentle']['mean']:.2f}±{b['snr_gentle']['std']:.2f} |"
+            )
+        lines.append("")
+        lines.append(
+            "**反超主推 / 恶化项核查（红队反审核心纠偏）**：\n"
+            f"1. **戳破“超越经典线性上限”假象（`T` 权重口径不对等）**：仅给最简单的 1D 线性 `ACI` 补上与 `PCDL` 相同的深浅平衡权重 $\\mathbf{{T}}$（`<0.1 s` 闭式解），"
+            f"15 dB 下 `ACI_1D_TimeWeighted_Oracle` 飙升至 **{r15['ACI_1D_TimeWeighted_Oracle']['snr_blind']:.2f} dB**（深层 **{r15['ACI_1D_TimeWeighted_Oracle']['snr_deep']:.2f} dB**、断层 **{r15['ACI_1D_TimeWeighted_Oracle']['snr_fault']:.2f} dB**），"
+            f"全面反超 `PCDL_2D_StructNet_US` 3 种子均值（`{r15['StructNet_3seeds']['snr_blind']['mean']:.2f}` / 深层 `{r15['StructNet_3seeds']['snr_deep']['mean']:.2f}` / 断层 `{r15['StructNet_3seeds']['snr_fault']['mean']:.2f}` dB）高达 `+1.57 ~ +2.72 dB`；"
+            f"即使在 5 dB 强噪声下，同权 1D `ACI` 深层（`{r05['ACI_1D_TimeWeighted_Oracle']['snr_deep']:.2f}` vs `{r05['StructNet_3seeds']['snr_deep']['mean']:.2f}` dB）与 `StructNet` 持平、断层核区（`{r05['ACI_1D_TimeWeighted_Oracle']['snr_fault']:.2f}` vs `{r05['StructNet_3seeds']['snr_fault']['mean']:.2f}` dB）仍反超 `+0.64 dB`；`StructNet` 在 5 dB 唯一实质领先 1D 同权 `ACI` 的子区是**平缓翼部**（`{r05['StructNet_3seeds']['snr_gentle']['mean']:.2f}` vs `{r05['ACI_1D_TimeWeighted_Oracle']['snr_gentle']:.2f}` dB）。\n"
+            f"2. **戳破 `G4 PASS` 稻草人效应**：冻结版 `ACI_2D`（4.95/3.29 dB）过低源于单道平缓验证道 trace 600 的选参偏置；去掉该偏置后无权 `ACI_2D_Dip_Oracle` 达 9.37/6.12 dB、同权 1D `ACI` 达 11.52/7.48 dB，因此 `G4 PASS` **不能**作为“神经 2D 优于经典 2D/1D 线性反演”的可靠证据。\n"
+            f"3. **剥离架构混杂与 3 种子方差**：15 dB 下严格零横向同构 1D 对照 `PCDL_1D_MatchedResBiGRU_US` 盲测达 `{r15['PCDL_1D_MatchedResBiGRU_US']['snr_blind']:.2f} dB`（断层 `{r15['PCDL_1D_MatchedResBiGRU_US']['snr_fault']:.2f} dB`，反超 2D `StructNet` 3 种子均值 `{r15['StructNet_3seeds']['snr_fault']['mean']:.2f} dB`），说明 15 dB 原报 `+1.72 dB` 约三分之一来自架构升级而非横向信息；且 15 dB 3 种子下 `StructNet`（`{r15['StructNet_3seeds']['snr_blind']['mean']:.2f}±{r15['StructNet_3seeds']['snr_blind']['std']:.2f}`）与 `IsoSmooth`（`{r15['IsoSmooth_3seeds']['snr_blind']['mean']:.2f}±{r15['IsoSmooth_3seeds']['snr_blind']['std']:.2f}`）总体仅差 `+0.08 dB`（统计不可区分）。\n"
+            f"4. **真正经受住红队检验的窄范围结论**：仅在 **5 dB 强噪声** 且限定于 **PCDL 神经方法家族内部**，2D 构造导向横向融合确有超过 3 种子噪声的真实收益（同构 1D 在 5 dB 崩塌至 `-0.91 dB`；`StructNet` 3 种子 `{r05['StructNet_3seeds']['snr_blind']['mean']:.2f}±{r05['StructNet_3seeds']['snr_blind']['std']:.2f}` 稳定高于 `IsoSmooth` `{r05['IsoSmooth_3seeds']['snr_blind']['mean']:.2f}±{r05['IsoSmooth_3seeds']['snr_blind']['std']:.2f}` 与 1D LSTM `6.18 dB`，断层区 `+0.79 dB` 超过 3 倍标准差），但在 5 dB 断层核区仍落后于同权 1D 经典 `ACI`（`7.94 dB`），且带外高频泄漏（E2 比 `ACI` 高 8–35 倍、E4 Volve 高 16–26 倍）与实测盲井无正面收益仍是未解决硬伤。\n"
         )
 
     return "\n".join(lines)
