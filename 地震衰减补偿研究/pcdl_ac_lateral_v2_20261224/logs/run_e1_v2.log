@@ -1,0 +1,12 @@
+[v2 E1] Running on cuda
+[v2 E1 noise_free Q=400] ACS= 65.02 | ACI_Tw= 97.68 (Or=117.68) | PCDL_1D_US= 50.21 dB (lam=0.0001, 6.0s)
+[v2 E1 noise_free Q=200] ACS= 53.07 | ACI_Tw= 95.00 (Or=115.00) | PCDL_1D_US= 44.42 dB (lam=0.0001, 3.7s)
+[v2 E1 noise_free Q=100] ACS= 41.06 | ACI_Tw= 86.11 (Or=108.14) | PCDL_1D_US= 33.57 dB (lam=0.0001, 3.5s)
+[v2 E1 noise_free Q= 50] ACS= 28.69 | ACI_Tw= 66.16 (Or= 86.01) | PCDL_1D_US= 27.27 dB (lam=0.0001, 3.5s)
+[v2 E1 noise_free Q= 25] ACS= 13.30 | ACI_Tw= 25.58 (Or= 35.29) | PCDL_1D_US= 13.87 dB (lam=0.0001, 3.6s)
+[v2 E1 noisy_15db Q=400] ACS=  8.75 | ACI_Tw= 12.76 (Or= 12.91) | PCDL_1D_US= 20.25 dB (lam=0.2, 20.7s)
+[v2 E1 noisy_15db Q=200] ACS=  9.58 | ACI_Tw= 13.56 (Or= 13.57) | PCDL_1D_US= 22.13 dB (lam=0.08, 20.7s)
+[v2 E1 noisy_15db Q=100] ACS= 11.45 | ACI_Tw= 14.23 (Or= 14.28) | PCDL_1D_US= 15.01 dB (lam=0.08, 20.6s)
+[v2 E1 noisy_15db Q= 50] ACS= 10.24 | ACI_Tw= 12.66 (Or= 12.91) | PCDL_1D_US= 18.54 dB (lam=0.005, 20.5s)
+[v2 E1 noisy_15db Q= 25] ACS=  4.59 | ACI_Tw=  6.83 (Or=  9.52) | PCDL_1D_US=  7.22 dB (lam=0.02, 21.9s)
+[v2 E1] Saved results/e1_v2.json in 132.3s

@@ -1,0 +1,16 @@
+============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.2.0, pluggy-1.7.0 -- D:\tmp_pcdl_ac_venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\qq175\Downloads\研究
+collecting ... collected 8 items
+
+pcdl_ac_lateral_v2_20261224/tests/test_v2_integrity.py::test_attenuation_identity_and_exact_re_AB PASSED [ 12%]
+pcdl_ac_lateral_v2_20261224/tests/test_v2_integrity.py::test_channel_layernorm_zero_tile_width_shift PASSED [ 25%]
+pcdl_ac_lateral_v2_20261224/tests/test_v2_integrity.py::test_matched_1d_strictly_zero_lateral_leakage PASSED [ 37%]
+pcdl_ac_lateral_v2_20261224/tests/test_v2_integrity.py::test_dipwarpnet_exact_fault_fallback_and_active_coherent_mixing PASSED [ 50%]
+pcdl_ac_lateral_v2_20261224/tests/test_v2_integrity.py::test_oob_nullspace_frequency_selectivity_and_gradcheck PASSED [ 62%]
+pcdl_ac_lateral_v2_20261224/tests/test_v2_integrity.py::test_tweighted_aci_2d_exact_matches_kronecker PASSED [ 75%]
+pcdl_ac_lateral_v2_20261224/tests/test_v2_integrity.py::test_interior_tile_partition_exact_coverage PASSED [ 87%]
+pcdl_ac_lateral_v2_20261224/tests/test_v2_integrity.py::test_coherence_band_estimator_recovers_bandlimit PASSED [100%]
+
+============================== 8 passed in 4.50s ==============================

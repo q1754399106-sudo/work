@@ -1,0 +1,38 @@
+[v2 E2] Running on cuda
+
+[v2 E2] === Marmousi-II SNR=15.0 dB (3-seed fair head-to-head) ===
+  f_max_coh=68.0 Hz | val_indices=[300, 599] | n_blind=697 | sigma_scaled=0.1756
+  Uncomp                       | blind=-0.83      | deep=-1.30 | fault=-0.98      | gentle=-0.62 | OOB=0.0102 | p400 L0=-0.4636 (+19ms)
+  ACS                          | blind= 7.82      | deep= 7.01 | fault= 7.30      | gentle=10.21 | OOB=0.0018 | p400 L0=0.9241 (+0ms)
+  ACI_1D_Unweighted            | blind= 8.87      | deep= 8.21 | fault= 8.48      | gentle=11.13 | OOB=0.0001 | p400 L0=0.9378 (+0ms)
+  ACI_1D_Tw_Unsup              | blind=11.31      | deep=10.80 | fault=11.52      | gentle=12.08 | OOB=0.0003 | p400 L0=0.9679 (+0ms)
+  ACI_2D_Tw_Unsup              | blind=11.32      | deep=10.77 | fault=11.18      | gentle=12.69 | OOB=0.0003 | p400 L0=0.9609 (+0ms)
+  ACI_2D_Dip_Tw_Unsup          | blind=10.93      | deep=10.33 | fault=10.46      | gentle=12.72 | OOB=0.0020 | p400 L0=0.9703 (+0ms)
+  ACI_2D_Dip_Tw_StratVal       | blind=11.52      | deep=11.29 | fault=12.10      | gentle=11.43 | OOB=0.0006 | p400 L0=0.9731 (+0ms)
+  ACI_1D_Tw_Oracle             | blind=11.50      | deep=11.42 | fault=12.26      | gentle=10.98 | OOB=0.0008 | p400 L0=0.9750 (+0ms)
+  ACI_2D_Dip_Tw_Oracle         | blind=11.59      | deep=11.59 | fault=12.28      | gentle=10.76 | OOB=0.0014 | p400 L0=0.9789 (+0ms)
+  PCDL_1D_LSTM_US              | blind= 4.90±0.03 | deep= 4.16 | fault= 3.87±0.04 | gentle= 8.42 | OOB=0.0003 | p400 L0=0.6834 (+3ms)
+  PCDL_1D_MatchedResBiGRU_US   | blind= 6.11±0.24 | deep= 5.12 | fault= 4.82±0.25 | gentle=10.75 | OOB=0.0005 | p400 L0=0.6583 (+2ms)
+  PCDL_2D_IsoSmooth_v2_US      | blind= 5.07±0.25 | deep= 4.17 | fault= 3.82±0.21 | gentle= 9.32 | OOB=0.0007 | p400 L0=0.6195 (+3ms)
+  PCDL_2D_StructNet_v2_US      | blind= 5.09±0.34 | deep= 4.21 | fault= 3.85±0.30 | gentle= 9.14 | OOB=0.0006 | p400 L0=0.6187 (+2ms)
+  PCDL_2D_DipWarpNet_US        | blind= 6.06±0.22 | deep= 5.12 | fault= 4.78±0.22 | gentle=10.77 | OOB=0.0005 | p400 L0=0.6679 (+2ms)
+  PCDL_2D_DipWarpNet_SS        | blind= 6.32±0.34 | deep= 5.39 | fault= 5.05±0.37 | gentle=11.23 | OOB=0.0005 | p400 L0=0.6875 (+1ms)
+
+[v2 E2] === Marmousi-II SNR=5.0 dB (3-seed fair head-to-head) ===
+  f_max_coh=68.0 Hz | val_indices=[300, 599] | n_blind=697 | sigma_scaled=0.4892
+  Uncomp                       | blind=-0.98      | deep=-1.39 | fault=-1.06      | gentle=-0.93 | OOB=0.0970 | p400 L0=-0.4297 (+19ms)
+  ACS                          | blind= 4.71      | deep= 4.41 | fault= 4.60      | gentle= 5.09 | OOB=0.0254 | p400 L0=0.8594 (+0ms)
+  ACI_1D_Unweighted            | blind= 4.76      | deep= 4.15 | fault= 4.31      | gentle= 6.22 | OOB=0.0001 | p400 L0=0.8577 (+0ms)
+  ACI_1D_Tw_Unsup              | blind= 7.13      | deep= 6.75 | fault= 7.15      | gentle= 7.50 | OOB=0.0003 | p400 L0=0.9183 (+0ms)
+  ACI_2D_Tw_Unsup              | blind= 7.27      | deep= 6.83 | fault= 6.92      | gentle= 8.48 | OOB=0.0003 | p400 L0=0.9116 (+0ms)
+  ACI_2D_Dip_Tw_Unsup          | blind= 7.22      | deep= 6.84 | fault= 6.68      | gentle= 8.59 | OOB=0.0017 | p400 L0=0.9102 (+0ms)
+  ACI_2D_Dip_Tw_StratVal       | blind= 7.41      | deep= 7.16 | fault= 7.05      | gentle= 8.08 | OOB=0.0021 | p400 L0=0.9155 (+0ms)
+  ACI_1D_Tw_Oracle             | blind= 7.45      | deep= 7.66 | fault= 8.14      | gentle= 6.51 | OOB=0.0008 | p400 L0=0.9306 (+0ms)
+  ACI_2D_Dip_Tw_Oracle         | blind= 7.69      | deep= 7.88 | fault= 8.16      | gentle= 6.71 | OOB=0.0012 | p400 L0=0.9322 (+0ms)
+  PCDL_1D_LSTM_US              | blind= 3.99±0.13 | deep= 3.39 | fault= 3.28±0.06 | gentle= 6.29 | OOB=0.0005 | p400 L0=0.6731 (+3ms)
+  PCDL_1D_MatchedResBiGRU_US   | blind= 5.08±0.43 | deep= 4.21 | fault= 4.42±0.47 | gentle= 6.31 | OOB=0.0006 | p400 L0=0.6325 (+2ms)
+  PCDL_2D_IsoSmooth_v2_US      | blind= 4.28±0.34 | deep= 3.54 | fault= 3.24±0.29 | gentle= 7.73 | OOB=0.0009 | p400 L0=0.5862 (+3ms)
+  PCDL_2D_StructNet_v2_US      | blind= 4.54±0.15 | deep= 3.81 | fault= 3.51±0.17 | gentle= 7.71 | OOB=0.0008 | p400 L0=0.6107 (+2ms)
+  PCDL_2D_DipWarpNet_US        | blind= 5.33±0.29 | deep= 4.58 | fault= 4.30±0.29 | gentle= 8.68 | OOB=0.0005 | p400 L0=0.6748 (+2ms)
+  PCDL_2D_DipWarpNet_SS        | blind= 5.47±0.22 | deep= 4.72 | fault= 4.39±0.20 | gentle= 9.02 | OOB=0.0004 | p400 L0=0.6922 (+2ms)
+[v2 E2] Saved results/e2_v2.json in 3605.1s

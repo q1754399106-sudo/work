@@ -1,0 +1,13 @@
+[v2 E4] Running real Volve F-11A zero-leakage field test on cuda
+  Volve: 451x99, dt=4.0ms, Q_harm=101.1, f_ref_dom=24.35Hz, f_max_coh=58.0Hz, sigma_est=0.0774
+  Uncomp                       | L0=+0.3274 | max_r=+0.3274 (@+0ms) | fc_d=18.68Hz | oob_x= 1.00x | coh_d=0.973
+  ACS                          | L0=+0.3209 | max_r=+0.3209 (@+0ms) | fc_d=21.29Hz | oob_x= 1.85x | coh_d=0.962
+  ACI_1D_Tw_Unsup              | L0=+0.3200 | max_r=+0.3200 (@+0ms) | fc_d=21.51Hz | oob_x= 1.85x | coh_d=0.961
+  ACI_2D_Tw_Unsup              | L0=+0.3195 | max_r=+0.3195 (@+0ms) | fc_d=21.29Hz | oob_x= 1.28x | coh_d=0.965
+  ACI_2D_Dip_Tw_Unsup          | L0=+0.3217 | max_r=+0.3217 (@+0ms) | fc_d=21.35Hz | oob_x= 1.09x | coh_d=0.966
+  PCDL_1D_LSTM_US              | L0=+0.3243 | max_r=+0.3243 (@+0ms) | fc_d=20.88Hz | oob_x= 0.74x | coh_d=0.962
+  PCDL_1D_MatchedResBiGRU_US   | L0=+0.2848 | max_r=+0.2871 (@-4ms) | fc_d=20.79Hz | oob_x= 0.95x | coh_d=0.961
+  PCDL_2D_IsoSmooth_v2_US      | L0=+0.2906 | max_r=+0.2952 (@-4ms) | fc_d=20.87Hz | oob_x= 1.04x | coh_d=0.969
+  PCDL_2D_StructNet_v2_US      | L0=+0.2765 | max_r=+0.2884 (@-4ms) | fc_d=20.59Hz | oob_x= 2.27x | coh_d=0.969
+  PCDL_2D_DipWarpNet_US        | L0=+0.2872 | max_r=+0.2895 (@-4ms) | fc_d=21.04Hz | oob_x= 0.80x | coh_d=0.964
+[v2 E4] Saved results/e4_v2.json in 35.1s
