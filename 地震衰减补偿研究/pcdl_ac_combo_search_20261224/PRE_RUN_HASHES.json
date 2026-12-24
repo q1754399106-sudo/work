@@ -1,0 +1,12 @@
+{
+  "PLAN_ZH.md": "68641bcf55bb8ad5d2433e1094d597bd0120f89b5580cda09b4177e0ea2c3fcd",
+  "scripts/physics_ops.py": "ae75f53824a2b355503b137e991015049ffe0cb602052754620cbae9c4cfae88",
+  "scripts/baselines.py": "9db7e83101a684a7b983bba9b5a9b2b8295e6eb79dc37d9f0fb6840595f8701b",
+  "scripts/datasets.py": "e043f7471742d6aba3b72a790cf2fa07f4908e78a703c3668e98a48c20bc664e",
+  "scripts/metrics.py": "20a03a440f04b20c616ed16164ed3b486ae6f10cbc654cda4dab3f94401a9bea",
+  "scripts/models.py": "33c5d805ff9b3d2c20b2708f25c891237a3a7e42851fadae3e968552d32f01cc",
+  "scripts/trainers.py": "b29d3e662547765d1f2aa8f39dfc512c6673a2e518a577d81f579870e11ba04f",
+  "scripts/run_stage1_screen.py": "62dc961202f46d467ee89f6d0482acee9b5001d10beddda8678947b812b5601f",
+  "scripts/run_stage2_confirm.py": "566ca223be6f6a765e603a4848b45e17a291d65b8e26b83c5e90ede8c3a0c6dd",
+  "tests/test_combo_integrity.py": "cc7861ff15d66a4af9aa9f22bf30acf8d40c508dddd4c62e6093c1c7e8ba5434"
+}

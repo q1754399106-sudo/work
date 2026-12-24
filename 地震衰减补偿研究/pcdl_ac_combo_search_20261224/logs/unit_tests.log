@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.2.0, pluggy-1.7.0 -- D:\tmp_pcdl_ac_venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\qq175\Downloads\研究\pcdl_ac_combo_search_20261224
+collecting ... collected 6 items
+
+tests/test_combo_integrity.py::test_all_16_combos_forward_and_gradients PASSED [ 16%]
+tests/test_combo_integrity.py::test_tile_width_invariance_all_16_combos PASSED [ 33%]
+tests/test_combo_integrity.py::test_x0_strict_zero_lateral_leakage PASSED [ 50%]
+tests/test_combo_integrity.py::test_fault_fallback_and_x2_convexity_one_sided PASSED [ 66%]
+tests/test_combo_integrity.py::test_t4_unrolled_blocks_varq_and_classical_floor PASSED [ 83%]
+tests/test_combo_integrity.py::test_oob_loss_selectivity_and_tweighted_2d_exact PASSED [100%]
+
+============================== 6 passed in 7.22s ==============================
