@@ -1,0 +1,71 @@
+{
+  "frozen_at_utc": "2026-12-25T08:32:41.511837+00:00",
+  "root": "C:\\Users\\qq175\\Downloads\\研究\\pcdl_ac_adaptive_lat_20261225",
+  "environment": {
+    "python": "3.10.11",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU"
+  },
+  "n_files": 14,
+  "files": {
+    "PLAN_ZH.md": {
+      "sha256": "978413097a789787ae849c7ab56dd4125b378dd4a1b2a2fbc417655b185a1a97",
+      "bytes": 13295
+    },
+    "SUPPLEMENT_PLAN_ZH.md": {
+      "sha256": "4bde7755894c24deb6808c94b381d6b88279a7cc1cd9875a4b985cf421ecb135",
+      "bytes": 5113
+    },
+    "config.json": {
+      "sha256": "493bc59b4915e06a23ed736ca8670c34112b84c0977f73009bb5fb9bd37128f2",
+      "bytes": 2550
+    },
+    "runs.csv": {
+      "sha256": "8522ef4cf4e029b4131332c2bf104a8e4a093e2de28cf1e269bf744c5d6be7b3",
+      "bytes": 32954
+    },
+    "supplement_runs.csv": {
+      "sha256": "2aa05e135a5ea7c5149b5315d4a75150026a2faf27f736fb41e299a0d5bcbd30",
+      "bytes": 137999
+    },
+    "scripts/physics_ops.py": {
+      "sha256": "99163335fa21548aff859775ed8260d6a0071b4b489a47cb2fecc65897f49239",
+      "bytes": 21665
+    },
+    "scripts/baselines.py": {
+      "sha256": "3534e4afca30107573326fee9ae11930196b56ae0122b3d5822da4f483a5f705",
+      "bytes": 10513
+    },
+    "scripts/metrics.py": {
+      "sha256": "04c9014d6ba16f3bb00bc7bc327bbdb5ba00c4662ca021d4091e1d93a3f728de",
+      "bytes": 20064
+    },
+    "scripts/datasets.py": {
+      "sha256": "0c08855662eff35d16f3eed7205d9ebdad00aebc3e5cc88e6a5f051677153d25",
+      "bytes": 19697
+    },
+    "scripts/models.py": {
+      "sha256": "6d3ea13363aaae38bf2645e38b53fb8014e6380b572ba9c7fa255fda71d330cf",
+      "bytes": 33991
+    },
+    "scripts/trainers.py": {
+      "sha256": "80a79e715259e349359ce2f3fa72c8bb7a0b94ebaa3797fc67521a7da8300c48",
+      "bytes": 33393
+    },
+    "scripts/run_suite_f_lateral.py": {
+      "sha256": "e56da856e2e0ac3670d8d9c0b6b56648dabf6179a9e592b2ae7885820c35d5e5",
+      "bytes": 32009
+    },
+    "scripts/run_suite_g_factorial.py": {
+      "sha256": "5725055f502f07e92bdd91645fa5c9c54f04fb921ddc690f4330f47c3e1eb488",
+      "bytes": 15910
+    },
+    "tests/test_adaptive_lat_integrity.py": {
+      "sha256": "89c075adc65a59461ca8856265d1d5ee72f61f865aad5aff68c7e4d03fed3437",
+      "bytes": 15081
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "experiment_id": "pcdl_ac_adaptive_lat_20261225",
+  "round": 5,
+  "data_paths": {
+    "marmousi2_mat": "D:\\tmp_uqrtm_p2_geophysics_20261207\\marmousi2\\marmousi2_vp_12p5m_full.mat",
+    "volve_segy": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\field_vsp_volve_f11_20261026\\cache\\seismic\\MIG_RAW.segy",
+    "volve_curtain_mat": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\specslope_q_volve_20261028\\cache\\inputs\\field_vsp_volve_f11_20261026\\inputs\\posthoc_curtain.mat",
+    "volve_meta_json": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\field_vsp_volve_f11_20261026\\inputs\\posthoc_curtain_meta.json",
+    "volve_refs_mat": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\multiwell_tie_volve_20261028\\cache\\inputs\\field_vsp_volve_f11_20261026\\analysis\\posthoc_references.mat",
+    "volve_multiwell_cache": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\multiwell_tie_volve_20261028\\cache"
+  },
+  "edge_factors": {
+    "bandpass_order": 4,
+    "bandpass_lo_hz": 8.0,
+    "bandpass_hi_cap_hz": 45.0,
+    "bandpass_nyq_frac": 0.8,
+    "win_half_ms": 20.0,
+    "rms_fallback_frac": 0.05,
+    "std_fallback_frac": 1e-8,
+    "s_scale": 0.5,
+    "p_scale": 0.25,
+    "g_floor": 0.10,
+    "window_alignment_mode": "pre_warped_right_trace"
+  },
+  "multiband": {
+    "low_frac": 0.35,
+    "mid_frac": 0.70,
+    "high_frac": 1.00,
+    "trans_half_frac": 0.025,
+    "pad_ms": 64.0,
+    "band_weights": [0.5, 1.0, 1.5],
+    "kappa_floor": 1e-8
+  },
+  "stage_update": {
+    "eta_max": 0.01,
+    "rms_ratio_cap": 0.02,
+    "eps_rms": 1e-8,
+    "placement": "interleaved"
+  },
+  "training": {
+    "t_key": "T4_UnrolledProx",
+    "n_stages": 4,
+    "mode": "US",
+    "mu_oob": 4.0,
+    "lam_l1": 0.005,
+    "mu_l2": 0.01,
+    "lr": 0.002,
+    "chunk_nx": 128,
+    "margin": 16,
+    "sigma_floor": 0.10,
+    "post_barrier_patience": 35,
+    "save_fixed_epoch": 50,
+    "lat_grad_epochs": [1, 30],
+    "deterministic_warn_only": true,
+    "cublas_workspace_config": ":4096:8"
+  },
+  "synthetic_band": {
+    "min_fmax_hz": 65.0,
+    "fmax_cap_hz": 85.0
+  },
+  "volve_band": {
+    "fmax_cap_hz": 58.0,
+    "sigma_grad": [2.0, 1.5],
+    "sigma_smooth": [6.0, 3.0]
+  },
+  "step_fault": {
+    "nx": 256,
+    "nt": 1200,
+    "dt": 0.001,
+    "f0_hz": 30.0,
+    "fault_left_idx": 110,
+    "dip_ms_per_trace": 0.3,
+    "events_ms_amp": [[300.0, 1.0], [600.0, -0.8], [900.0, 0.6]],
+    "eval_half_traces": 4,
+    "e_win_half_ms": 6.0,
+    "pick_win_half_ms": 12.0
+  },
+  "stats": {
+    "bootstrap_iters": 10000,
+    "bootstrap_seed": 53001
+  }
+}
