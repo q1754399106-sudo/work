@@ -1,0 +1,42 @@
+[E2] Running on device: cuda
+
+[E2] === Marmousi-II SNR=15.0 dB (seed=20261224) ===
+  Uncomp                   | blind= -0.83 dB (full= -0.83) | deep= -1.30 | fault= -0.98 | gentle= -0.62 | p400 L0=-0.4636 (max=0.7142@+19ms) | coh=0.755
+  ACS                      | blind=  7.82 dB (full=  7.83) | deep=  7.01 | fault=  7.30 | gentle= 10.21 | p400 L0=0.9241 (max=0.9241@+0ms) | coh=0.744
+  ACI                      | blind=  9.07 dB (full=  9.08) | deep=  8.48 | fault=  8.74 | gentle= 11.13 | p400 L0=0.9409 (max=0.9409@+0ms) | coh=0.735
+  ACI_Unsup                | blind=  9.21 dB (full=  9.21) | deep=  8.67 | fault=  8.93 | gentle= 11.11 | p400 L0=0.9430 (max=0.9430@+0ms) | coh=0.732
+  ACI_Oracle               | blind=  9.92 dB (full=  9.92) | deep= 10.17 | fault= 10.27 | gentle= 10.04 | p400 L0=0.9582 (max=0.9582@+0ms) | coh=0.707
+  ACI_2D                   | blind=  4.95 dB (full=  4.96) | deep=  4.10 | fault=  3.60 | gentle= 13.21 | p400 L0=0.8141 (max=0.8141@+0ms) | coh=0.880
+  ACI_2D_Dip               | blind=  5.40 dB (full=  5.40) | deep=  4.63 | fault=  3.80 | gentle= 12.71 | p400 L0=0.8621 (max=0.8688@+1ms) | coh=0.837
+  DL_AC                    | blind=  0.79 dB (full=  0.80) | deep=  0.50 | fault=  0.31 | gentle=  1.95 | p400 L0=0.1210 (max=0.4384@+11ms) | coh=0.765
+  PCDL_1D_US               | blind=  8.51 dB (full=  8.51) | deep=  7.90 | fault=  7.99 | gentle= 10.69 | p400 L0=0.8525 (max=0.8688@+1ms) | coh=0.690
+  PCDL_1D_DipReg_US        | blind=  6.05 dB (full=  6.05) | deep=  5.34 | fault=  5.27 | gentle=  8.23 | p400 L0=0.7354 (max=0.7714@+3ms) | coh=0.724
+  PCDL_2D_PatchLSTM_US     | blind=  6.24 dB (full=  6.25) | deep=  5.54 | fault=  5.16 | gentle=  9.66 | p400 L0=0.8124 (max=0.8204@+1ms) | coh=0.755
+  PCDL_2D_IsoSmooth_US     | blind=  9.89 dB (full=  9.90) | deep=  9.05 | fault=  8.96 | gentle= 13.34 | p400 L0=0.9486 (max=0.9486@+0ms) | coh=0.764
+  PCDL_2D_StructNet_US     | blind= 10.22 dB (full= 10.23) | deep=  9.49 | fault=  9.65 | gentle= 12.71 | p400 L0=0.9572 (max=0.9572@+0ms) | coh=0.743
+  [Val-only alpha selection on trace 600]: {'1.0': 0.00046703347932281186, '10.0': 0.0004936297724232806, '50.0': 0.0005206588574219877} -> alpha=1.0
+  PCDL_1D_SS               | blind=  3.43 dB (full=  3.43) | deep=  2.79 | fault=  2.58 | gentle=  6.10 | p400 L0=0.6017 (max=0.6899@+4ms) | coh=0.671
+  PCDL_1D_DipReg_SS        | blind=  3.59 dB (full=  3.60) | deep=  2.95 | fault=  2.77 | gentle=  5.98 | p400 L0=0.6099 (max=0.6480@+3ms) | coh=0.723
+  PCDL_2D_PatchLSTM_SS     | blind=  2.88 dB (full=  2.89) | deep=  2.40 | fault=  2.06 | gentle=  5.56 | p400 L0=0.6481 (max=0.7129@+4ms) | coh=0.810
+  PCDL_2D_StructNet_SS     | blind=  5.13 dB (full=  5.13) | deep=  4.35 | fault=  3.96 | gentle=  9.12 | p400 L0=0.7821 (max=0.7894@+1ms) | coh=0.798
+
+[E2] === Marmousi-II SNR=5.0 dB (seed=20261225) ===
+  Uncomp                   | blind= -0.98 dB (full= -0.98) | deep= -1.39 | fault= -1.06 | gentle= -0.93 | p400 L0=-0.4297 (max=0.6680@+19ms) | coh=0.492
+  ACS                      | blind=  4.71 dB (full=  4.71) | deep=  4.41 | fault=  4.60 | gentle=  5.09 | p400 L0=0.8594 (max=0.8594@+0ms) | coh=0.624
+  ACI                      | blind=  5.80 dB (full=  5.80) | deep=  5.89 | fault=  5.79 | gentle=  6.11 | p400 L0=0.8866 (max=0.8866@+0ms) | coh=0.694
+  ACI_Unsup                | blind=  4.83 dB (full=  4.84) | deep=  4.24 | fault=  4.40 | gentle=  6.26 | p400 L0=0.8597 (max=0.8597@+0ms) | coh=0.740
+  ACI_Oracle               | blind=  5.86 dB (full=  5.86) | deep=  6.12 | fault=  5.96 | gentle=  5.92 | p400 L0=0.8893 (max=0.8893@+0ms) | coh=0.686
+  ACI_2D                   | blind=  3.29 dB (full=  3.30) | deep=  2.70 | fault=  2.15 | gentle=  9.17 | p400 L0=0.7399 (max=0.7399@+0ms) | coh=0.919
+  ACI_2D_Dip               | blind=  3.80 dB (full=  3.81) | deep=  3.27 | fault=  2.35 | gentle=  9.26 | p400 L0=0.7494 (max=0.7722@+2ms) | coh=0.873
+  DL_AC                    | blind=  0.90 dB (full=  0.90) | deep=  0.74 | fault=  0.54 | gentle=  1.76 | p400 L0=0.2754 (max=0.4572@+7ms) | coh=0.695
+  PCDL_1D_US               | blind=  6.18 dB (full=  6.18) | deep=  5.70 | fault=  6.60 | gentle=  5.61 | p400 L0=0.8252 (max=0.8307@+1ms) | coh=0.540
+  PCDL_1D_DipReg_US        | blind=  4.43 dB (full=  4.43) | deep=  3.80 | fault=  3.95 | gentle=  5.71 | p400 L0=0.7331 (max=0.7661@+2ms) | coh=0.704
+  PCDL_2D_PatchLSTM_US     | blind=  5.59 dB (full=  5.59) | deep=  5.02 | fault=  4.68 | gentle=  8.36 | p400 L0=0.7718 (max=0.7984@+2ms) | coh=0.779
+  PCDL_2D_IsoSmooth_US     | blind=  7.30 dB (full=  7.30) | deep=  6.69 | fault=  6.42 | gentle= 10.82 | p400 L0=0.9146 (max=0.9223@-1ms) | coh=0.804
+  PCDL_2D_StructNet_US     | blind=  7.75 dB (full=  7.76) | deep=  7.23 | fault=  6.98 | gentle= 10.56 | p400 L0=0.9135 (max=0.9135@+0ms) | coh=0.789
+  [Val-only alpha selection on trace 600]: {'1.0': 0.0005739198184685374, '10.0': 0.0005976711291599965, '50.0': 0.0005884949031831958} -> alpha=1.0
+  PCDL_1D_SS               | blind=  3.12 dB (full=  3.12) | deep=  2.63 | fault=  2.46 | gentle=  4.90 | p400 L0=0.6451 (max=0.7052@+3ms) | coh=0.642
+  PCDL_1D_DipReg_SS        | blind=  2.84 dB (full=  2.85) | deep=  2.25 | fault=  2.15 | gentle=  4.71 | p400 L0=0.6147 (max=0.6920@+4ms) | coh=0.701
+  PCDL_2D_PatchLSTM_SS     | blind=  2.77 dB (full=  2.77) | deep=  2.36 | fault=  2.11 | gentle=  4.95 | p400 L0=0.6584 (max=0.7116@+3ms) | coh=0.818
+  PCDL_2D_StructNet_SS     | blind=  4.64 dB (full=  4.64) | deep=  4.01 | fault=  3.67 | gentle=  7.86 | p400 L0=0.7884 (max=0.7884@+0ms) | coh=0.809
+[E2] Saved results/e2_marmousi_lateral.json in 609.9s

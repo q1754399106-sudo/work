@@ -1,0 +1,20 @@
+[v2 E3] Running Q-error (+UQ) & VarQ fair comparison on cuda
+
+[v2 E3b] Q-model error + 3-point UQ ablation (true Q=50)
+  Q=40 (-20%) | ACI1D_Tw= 2.03 | ACIDip_Tw= 1.50 | 1D_M= 2.13 | Struct= 3.52 | DipWarp= 3.14 | DipWarp+UQ= 3.17
+  Q=45 (-10%) | ACI1D_Tw= 8.37 | ACIDip_Tw= 7.83 | 1D_M= 4.95 | Struct= 4.61 | DipWarp= 5.36 | DipWarp+UQ= 5.19
+  Q=50 ( +0%) | ACI1D_Tw=11.31 | ACIDip_Tw=10.93 | 1D_M= 6.01 | Struct= 5.38 | DipWarp= 5.70 | DipWarp+UQ= 5.74
+  Q=55 (+10%) | ACI1D_Tw= 8.41 | ACIDip_Tw= 8.63 | 1D_M= 5.54 | Struct= 4.71 | DipWarp= 5.41 | DipWarp+UQ= 5.39
+  Q=60 (+20%) | ACI1D_Tw= 6.01 | ACIDip_Tw= 6.13 | 1D_M= 4.68 | Struct= 4.19 | DipWarp= 4.77 | DipWarp+UQ= 4.28
+
+[v2 E3c] Spatially/Vertically Varying Q(t,x) with T-weighted classical parity
+  [VarQ] Uncomp                                   | blind= -0.73 | deep= -1.27 | fault= -0.96
+  [VarQ] ACI_1D_Tw_ConstQ_Mismatch                | blind= 10.90 | deep= 10.91 | fault= 11.62
+  [VarQ] ACI_2D_Dip_Tw_ConstQ_Mismatch            | blind= 10.90 | deep= 11.08 | fault= 11.34
+  [VarQ] PCDL_2D_DipWarpNet_US_ConstQ_Mismatch    | blind=  8.26 | deep=  7.51 | fault=  7.23
+  [VarQ] ACI_1D_Tw_ExactVarQ                      | blind= 13.18 | deep= 13.02 | fault= 14.03
+  [VarQ] ACI_2D_Dip_Tw_ExactVarQ                  | blind= 13.17 | deep= 13.01 | fault= 13.26
+  [VarQ] PCDL_1D_MatchedResBiGRU_US_ExactVarQ     | blind=  6.64 | deep=  5.64 | fault=  5.33
+  [VarQ] PCDL_2D_StructNet_v2_US_ExactVarQ        | blind=  6.86 | deep=  5.96 | fault=  5.62
+  [VarQ] PCDL_2D_DipWarpNet_US_ExactVarQ          | blind=  6.38 | deep=  5.42 | fault=  5.14
+[v2 E3] Saved results/e3_v2.json in 3016.7s

@@ -1,0 +1,87 @@
+[STAGE 1] Running 4x4=16 combo screen on cuda
+
+[STAGE 1] === Marmousi-II 15 dB (16 combos + T-weighted classical parity) ===
+  f_max=68.0 Hz | sigma_scaled=0.1756 | T4 rho_init=0.0209 (3.07s)
+  Uncomp                               | blind=-0.83 | deep=-1.30 | fault=-0.98 | gentle=-0.62 | OOB=0.0102 | lag=+19ms | t=  0.0s
+  ACS                                  | blind= 7.82 | deep= 7.01 | fault= 7.30 | gentle=10.21 | OOB=0.0018 | lag=+0ms | t=  0.6s
+  ACI_1D_Unweighted                    | blind= 8.87 | deep= 8.21 | fault= 8.48 | gentle=11.13 | OOB=0.0001 | lag=+0ms | t=  2.4s
+  ACI_1D_Tw_Unsup                      | blind=11.31 | deep=10.80 | fault=11.52 | gentle=12.08 | OOB=0.0003 | lag=+0ms | t=  2.5s
+  ACI_2D_Tw_Unsup                      | blind=11.32 | deep=10.77 | fault=11.18 | gentle=12.69 | OOB=0.0003 | lag=+0ms | t=  2.3s
+  ACI_2D_Dip_Tw_Unsup                  | blind=10.93 | deep=10.33 | fault=10.46 | gentle=12.72 | OOB=0.0020 | lag=+0ms | t= 25.8s
+  ACI_1D_Tw_Oracle                     | blind=11.50 | deep=11.42 | fault=12.26 | gentle=10.98 | OOB=0.0008 | lag=+0ms | t=  0.0s
+  ACI_2D_Dip_Tw_Oracle                 | blind=11.59 | deep=11.59 | fault=12.28 | gentle=10.76 | OOB=0.0014 | lag=+0ms | t=  0.0s
+  T1_OrigLSTM__X0_None_1D              | blind= 6.86 | deep= 6.14 | fault= 5.94 | gentle= 9.93 | OOB=0.0003 | lag=+2ms | t= 22.7s
+  T1_OrigLSTM__X1_CNN_NoLN             | blind= 6.67 | deep= 5.94 | fault= 5.53 | gentle=10.17 | OOB=0.0003 | lag=+2ms | t= 28.4s
+  T1_OrigLSTM__X2_Bilateral            | blind= 6.67 | deep= 5.95 | fault= 5.61 | gentle=10.34 | OOB=0.0003 | lag=+3ms | t= 44.2s
+  T1_OrigLSTM__X3_LocalAttn            | blind= 7.29 | deep= 6.58 | fault= 6.30 | gentle=10.85 | OOB=0.0003 | lag=+2ms | t= 66.6s
+  T2_ResBiGRU_NoLN__X0_None_1D         | blind=11.64 | deep=10.65 | fault=11.02 | gentle=14.50 | OOB=0.0001 | lag=+0ms | t= 43.2s
+  T2_ResBiGRU_NoLN__X1_CNN_NoLN        | blind=11.71 | deep=10.74 | fault=11.03 | gentle=14.42 | OOB=0.0001 | lag=+0ms | t= 52.6s
+  T2_ResBiGRU_NoLN__X2_Bilateral       | blind=11.04 | deep=10.05 | fault=10.73 | gentle=12.52 | OOB=0.0001 | lag=+0ms | t= 65.4s
+  T2_ResBiGRU_NoLN__X3_LocalAttn       | blind=11.55 | deep=10.57 | fault=11.02 | gentle=13.86 | OOB=0.0001 | lag=+0ms | t= 91.8s
+  T3_TCN_FiLM_NoLN__X0_None_1D         | blind=12.02 | deep=11.07 | fault=12.07 | gentle=13.82 | OOB=0.0000 | lag=+0ms | t= 40.1s
+  T3_TCN_FiLM_NoLN__X1_CNN_NoLN        | blind=12.21 | deep=11.24 | fault=12.28 | gentle=14.05 | OOB=0.0000 | lag=+0ms | t= 50.1s
+  T3_TCN_FiLM_NoLN__X2_Bilateral       | blind=11.94 | deep=10.97 | fault=11.93 | gentle=13.61 | OOB=0.0000 | lag=+0ms | t= 65.7s
+  T3_TCN_FiLM_NoLN__X3_LocalAttn       | blind=11.97 | deep=11.01 | fault=12.02 | gentle=13.81 | OOB=0.0000 | lag=+0ms | t= 89.3s
+  T4_UnrolledProx__X0_None_1D          | blind=12.52 | deep=11.63 | fault=12.71 | gentle=13.98 | OOB=0.0000 | lag=+0ms | t= 32.2s
+  T4_UnrolledProx__X1_CNN_NoLN         | blind=12.81 | deep=11.95 | fault=12.92 | gentle=14.09 | OOB=0.0000 | lag=+0ms | t= 73.5s
+  T4_UnrolledProx__X2_Bilateral        | blind=12.70 | deep=11.82 | fault=12.87 | gentle=14.11 | OOB=0.0000 | lag=+0ms | t=144.2s
+  T4_UnrolledProx__X3_LocalAttn        | blind=12.77 | deep=11.92 | fault=12.97 | gentle=14.19 | OOB=0.0000 | lag=+0ms | t=225.9s
+
+[STAGE 1] === Marmousi-II 5 dB (16 combos + T-weighted classical parity) ===
+  f_max=68.0 Hz | sigma_scaled=0.4892 | T4 rho_init=0.0852 (4.17s)
+  Uncomp                               | blind=-0.98 | deep=-1.39 | fault=-1.06 | gentle=-0.93 | OOB=0.0970 | lag=+19ms | t=  0.0s
+  ACS                                  | blind= 4.71 | deep= 4.41 | fault= 4.60 | gentle= 5.09 | OOB=0.0254 | lag=+0ms | t=  0.9s
+  ACI_1D_Unweighted                    | blind= 4.76 | deep= 4.15 | fault= 4.31 | gentle= 6.22 | OOB=0.0001 | lag=+0ms | t=  3.6s
+  ACI_1D_Tw_Unsup                      | blind= 7.13 | deep= 6.75 | fault= 7.15 | gentle= 7.50 | OOB=0.0003 | lag=+0ms | t=  3.5s
+  ACI_2D_Tw_Unsup                      | blind= 7.27 | deep= 6.83 | fault= 6.92 | gentle= 8.48 | OOB=0.0003 | lag=+0ms | t=  2.9s
+  ACI_2D_Dip_Tw_Unsup                  | blind= 7.22 | deep= 6.84 | fault= 6.68 | gentle= 8.59 | OOB=0.0017 | lag=+0ms | t= 27.5s
+  ACI_1D_Tw_Oracle                     | blind= 7.45 | deep= 7.66 | fault= 8.14 | gentle= 6.51 | OOB=0.0008 | lag=+0ms | t=  0.0s
+  ACI_2D_Dip_Tw_Oracle                 | blind= 7.69 | deep= 7.88 | fault= 8.16 | gentle= 6.71 | OOB=0.0012 | lag=+0ms | t=  0.0s
+  T1_OrigLSTM__X0_None_1D              | blind= 5.44 | deep= 4.85 | fault= 4.87 | gentle= 7.13 | OOB=0.0005 | lag=+1ms | t= 20.5s
+  T1_OrigLSTM__X1_CNN_NoLN             | blind= 5.66 | deep= 4.97 | fault= 4.87 | gentle= 7.54 | OOB=0.0004 | lag=+2ms | t= 30.4s
+  T1_OrigLSTM__X2_Bilateral            | blind= 5.56 | deep= 5.01 | fault= 5.03 | gentle= 7.02 | OOB=0.0004 | lag=+2ms | t= 47.3s
+  T1_OrigLSTM__X3_LocalAttn            | blind= 5.75 | deep= 5.22 | fault= 5.08 | gentle= 7.68 | OOB=0.0003 | lag=+2ms | t= 71.6s
+  T2_ResBiGRU_NoLN__X0_None_1D         | blind= 8.09 | deep= 7.39 | fault= 8.02 | gentle= 8.23 | OOB=0.0001 | lag=+0ms | t= 45.4s
+  T2_ResBiGRU_NoLN__X1_CNN_NoLN        | blind= 8.39 | deep= 7.62 | fault= 8.26 | gentle= 8.63 | OOB=0.0001 | lag=+0ms | t= 55.3s
+  T2_ResBiGRU_NoLN__X2_Bilateral       | blind= 8.00 | deep= 7.27 | fault= 7.92 | gentle= 8.19 | OOB=0.0001 | lag=+0ms | t= 67.4s
+  T2_ResBiGRU_NoLN__X3_LocalAttn       | blind= 7.77 | deep= 6.99 | fault= 7.65 | gentle= 7.95 | OOB=0.0001 | lag=+1ms | t= 94.5s
+  T3_TCN_FiLM_NoLN__X0_None_1D         | blind= 7.92 | deep= 7.28 | fault= 8.29 | gentle= 7.50 | OOB=0.0002 | lag=+0ms | t= 40.4s
+  T3_TCN_FiLM_NoLN__X1_CNN_NoLN        | blind= 8.26 | deep= 7.56 | fault= 8.34 | gentle= 8.40 | OOB=0.0001 | lag=+1ms | t= 50.5s
+  T3_TCN_FiLM_NoLN__X2_Bilateral       | blind= 8.46 | deep= 7.72 | fault= 8.88 | gentle= 7.83 | OOB=0.0001 | lag=+0ms | t= 65.0s
+  T3_TCN_FiLM_NoLN__X3_LocalAttn       | blind= 8.74 | deep= 8.02 | fault= 9.09 | gentle= 8.39 | OOB=0.0001 | lag=+0ms | t= 88.9s
+  T4_UnrolledProx__X0_None_1D          | blind= 8.98 | deep= 8.38 | fault= 9.33 | gentle= 8.96 | OOB=0.0000 | lag=+0ms | t= 33.0s
+  T4_UnrolledProx__X1_CNN_NoLN         | blind= 8.90 | deep= 8.31 | fault= 9.26 | gentle= 8.74 | OOB=0.0000 | lag=+0ms | t= 74.4s
+  T4_UnrolledProx__X2_Bilateral        | blind= 9.04 | deep= 8.46 | fault= 9.39 | gentle= 8.87 | OOB=0.0000 | lag=+0ms | t=144.3s
+  T4_UnrolledProx__X3_LocalAttn        | blind= 9.13 | deep= 8.56 | fault= 9.46 | gentle= 9.00 | OOB=0.0000 | lag=+0ms | t=225.6s
+
+[STAGE 1] === Volve F-11A Real Field Data (Zero Labels, 16 combos + classical) ===
+  f_ref=24.35 Hz | f_max=112.5 Hz | sigma=0.0774 | rho_init=0.0674
+  Uncomp                               | L0=+0.3274 max=+0.3274(+0ms) | fc_d=18.68Hz | OOB= 1.00x | coh=0.973 | t= 0.0s
+  ACS                                  | L0=+0.3213 max=+0.3213(+0ms) | fc_d=20.69Hz | OOB= 1.20x | coh=0.964 | t= 0.1s
+  ACI_1D_Tw_Unsup                      | L0=+0.3200 max=+0.3200(+0ms) | fc_d=21.51Hz | OOB= 1.85x | coh=0.961 | t= 0.2s
+  ACI_2D_Tw_Unsup                      | L0=+0.3195 max=+0.3195(+0ms) | fc_d=21.29Hz | OOB= 1.28x | coh=0.965 | t= 0.2s
+  ACI_2D_Dip_Tw_Unsup                  | L0=+0.3219 max=+0.3219(+0ms) | fc_d=21.34Hz | OOB= 1.08x | coh=0.966 | t= 1.2s
+  T1_OrigLSTM__X0_None_1D              | L0=+0.3283 max=+0.3283(+0ms) | fc_d=21.32Hz | OOB=14.49x | coh=0.962 | t= 2.2s
+  T1_OrigLSTM__X1_CNN_NoLN             | L0=+0.3307 max=+0.3307(+0ms) | fc_d=20.88Hz | OOB= 8.06x | coh=0.968 | t= 3.1s
+  T1_OrigLSTM__X2_Bilateral            | L0=+0.3169 max=+0.3169(+0ms) | fc_d=21.11Hz | OOB= 8.69x | coh=0.963 | t= 6.3s
+  T1_OrigLSTM__X3_LocalAttn            | L0=+0.3298 max=+0.3298(+0ms) | fc_d=20.96Hz | OOB= 9.76x | coh=0.964 | t= 6.6s
+  T2_ResBiGRU_NoLN__X0_None_1D         | L0=+0.3190 max=+0.3190(+0ms) | fc_d=20.97Hz | OOB=10.03x | coh=0.961 | t= 3.2s
+  T2_ResBiGRU_NoLN__X1_CNN_NoLN        | L0=+0.3200 max=+0.3200(+0ms) | fc_d=21.07Hz | OOB= 6.20x | coh=0.964 | t= 4.3s
+  T2_ResBiGRU_NoLN__X2_Bilateral       | L0=+0.3274 max=+0.3274(+0ms) | fc_d=21.06Hz | OOB= 6.47x | coh=0.961 | t= 7.7s
+  T2_ResBiGRU_NoLN__X3_LocalAttn       | L0=+0.3163 max=+0.3163(+0ms) | fc_d=20.95Hz | OOB=10.45x | coh=0.961 | t= 7.6s
+  T3_TCN_FiLM_NoLN__X0_None_1D         | L0=+0.3119 max=+0.3119(+0ms) | fc_d=20.50Hz | OOB= 6.44x | coh=0.962 | t= 4.2s
+  T3_TCN_FiLM_NoLN__X1_CNN_NoLN        | L0=+0.3208 max=+0.3208(+0ms) | fc_d=20.83Hz | OOB=12.37x | coh=0.963 | t= 5.3s
+  T3_TCN_FiLM_NoLN__X2_Bilateral       | L0=+0.3243 max=+0.3243(+0ms) | fc_d=20.77Hz | OOB=20.51x | coh=0.963 | t= 8.7s
+  T3_TCN_FiLM_NoLN__X3_LocalAttn       | L0=+0.3159 max=+0.3159(+0ms) | fc_d=20.39Hz | OOB= 4.33x | coh=0.963 | t= 8.9s
+  T4_UnrolledProx__X0_None_1D          | L0=+0.3231 max=+0.3240(-4ms) | fc_d=22.81Hz | OOB= 5.57x | coh=0.956 | t= 4.1s
+  T4_UnrolledProx__X1_CNN_NoLN         | L0=+0.3207 max=+0.3229(-4ms) | fc_d=23.01Hz | OOB=13.42x | coh=0.957 | t= 8.1s
+  T4_UnrolledProx__X2_Bilateral        | L0=+0.3236 max=+0.3242(-4ms) | fc_d=22.77Hz | OOB= 4.11x | coh=0.957 | t=20.8s
+  T4_UnrolledProx__X3_LocalAttn        | L0=+0.3233 max=+0.3243(-4ms) | fc_d=22.76Hz | OOB= 3.92x | coh=0.957 | t=22.1s
+
+[STAGE 1 SUMMARY] Top-3 & Stage 2 Promoted Finalists:
+  Qualified combos (syn OOB<=3x & Volve pass): 0/16
+  -> T4_UnrolledProx__X3_LocalAttn        | score=10.95 (15dB=12.77, 5dB= 9.13) | Volve L0=+0.3233 OOB=3.92x | qual=False | Top-3 Backfill (UNQUALIFIED_PROMOTED)
+  -> T4_UnrolledProx__X2_Bilateral        | score=10.87 (15dB=12.70, 5dB= 9.04) | Volve L0=+0.3236 OOB=4.11x | qual=False | Top-3 Backfill (UNQUALIFIED_PROMOTED)
+  -> T4_UnrolledProx__X1_CNN_NoLN         | score=10.86 (15dB=12.81, 5dB= 8.90) | Volve L0=+0.3207 OOB=13.42x | qual=False | Top-3 Backfill (UNQUALIFIED_PROMOTED)
+  -> T4_UnrolledProx__X0_None_1D          | score=10.75 (15dB=12.52, 5dB= 8.98) | Volve L0=+0.3231 OOB=5.57x | qual=False | Best-1D Control (X0)
+[STAGE 1] Saved results/stage1_screen.json in 2639.7s

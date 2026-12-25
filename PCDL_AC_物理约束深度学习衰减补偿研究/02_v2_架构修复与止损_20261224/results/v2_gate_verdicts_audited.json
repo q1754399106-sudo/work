@@ -1,0 +1,35 @@
+{
+  "primary_2d_us": "PCDL_2D_DipWarpNet_US",
+  "gates": {
+    "V0": {
+      "pass": true,
+      "detail": "8/8 v2 integrity & wiring unit tests"
+    },
+    "V1": {
+      "pass": true,
+      "detail": "wins_vs_ACS=5/5, wins_vs_ACI_Tw=5/5, Q25: PCDL(7.22)>ACI_Tw(6.83)=True"
+    },
+    "V2": {
+      "pass": false,
+      "primary": "PCDL_2D_DipWarpNet_US",
+      "detail": "primary=PCDL_2D_DipWarpNet_US, vs Matched1D: d15_blind=-0.06, d05_blind=+0.25, d15_fault=-0.04, d05_fault=-0.13"
+    },
+    "V3": {
+      "pass": false,
+      "stop_loss_triggered": true,
+      "detail": "15dB blind:6.06>11.32(False), deep:5.12>10.80(False), 5dB blind:5.33>7.27(False), deep:4.58>6.84(False), OOB_x vs ACI1D_Tw: 15dB=1.69x(True), 5dB=2.04x(True)"
+    },
+    "V4": {
+      "pass": true,
+      "detail": "DipWarp-Iso fault: 15dB=+0.96dB (pool_sd=0.30), 5dB=+1.06dB (pool_sd=0.41)"
+    },
+    "V5": {
+      "pass": false,
+      "detail": "Q=40 UQ_gain=+0.03dB (Q=50 cost=+0.04dB); VarQ PCDL_2D_DipWarpNet_US_ExactVarQ(6.38)>max_Tw_cl(13.18)=False"
+    },
+    "V6": {
+      "pass": false,
+      "detail": "fc_d:21.04>18.68(True), oob_x:0.80<2.0(True), lag=-4ms & L0=+0.2872>=+0.3074(False)"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "note": "Post-hoc non-preregistered root-cause diagnostic (single seed); does NOT override frozen v2 preregistered gates V0-V6.",
+  "device": "cuda",
+  "marmousi_15db": {
+    "A1_LSTM_200ep_oob0_MinL": {
+      "tag": "A1_LSTM_200ep_oob0_MinL",
+      "snr_blind": 6.93,
+      "snr_deep": 6.26,
+      "snr_fault": 6.14,
+      "snr_gentle": 9.49,
+      "deep_oob_ratio": 0.0058,
+      "probe_lag_ms": 3.0,
+      "best_epoch": 193,
+      "grad_norms": [
+        132.6,
+        2494.0,
+        451.1
+      ]
+    },
+    "A2_DipWarp_CLN_200ep_oob0_MinL": {
+      "tag": "A2_DipWarp_CLN_200ep_oob0_MinL",
+      "snr_blind": 7.33,
+      "snr_deep": 6.36,
+      "snr_fault": 6.02,
+      "snr_gentle": 12.91,
+      "deep_oob_ratio": 0.0181,
+      "probe_lag_ms": 2.0,
+      "best_epoch": 199,
+      "grad_norms": [
+        11408.1,
+        1117.9,
+        538.0
+      ]
+    },
+    "B1_Matched1D_NoLN_180ep_oob4_Moro": {
+      "tag": "B1_Matched1D_NoLN_180ep_oob4_Moro",
+      "snr_blind": 12.2,
+      "snr_deep": 11.24,
+      "snr_fault": 11.83,
+      "snr_gentle": 14.17,
+      "deep_oob_ratio": 0.0001,
+      "probe_lag_ms": 1.0,
+      "best_epoch": 180,
+      "grad_norms": [
+        34.59,
+        1309.97,
+        349.2
+      ]
+    },
+    "B2_DipWarp_NoLN_180ep_oob4_Moro": {
+      "tag": "B2_DipWarp_NoLN_180ep_oob4_Moro",
+      "snr_blind": 10.93,
+      "snr_deep": 10.18,
+      "snr_fault": 10.57,
+      "snr_gentle": 13.5,
+      "deep_oob_ratio": 0.0001,
+      "probe_lag_ms": 0.0,
+      "best_epoch": 179,
+      "grad_norms": [
+        106.58,
+        2528.8,
+        196.99
+      ]
+    },
+    "B3_DipWarp_NoLN_180ep_oob0.5_MinL": {
+      "tag": "B3_DipWarp_NoLN_180ep_oob0.5_MinL",
+      "snr_blind": 11.53,
+      "snr_deep": 10.77,
+      "snr_fault": 11.24,
+      "snr_gentle": 14.22,
+      "deep_oob_ratio": 0.0004,
+      "probe_lag_ms": 0.0,
+      "best_epoch": 178,
+      "grad_norms": [
+        104.56,
+        410.95,
+        183.39
+      ]
+    }
+  },
+  "marmousi_5db": {
+    "B1_Matched1D_NoLN_180ep_oob4_Moro": {
+      "tag": "B1_Matched1D_NoLN_180ep_oob4_Moro",
+      "snr_blind": 8.08,
+      "snr_deep": 7.36,
+      "snr_fault": 8.24,
+      "snr_gentle": 7.82,
+      "deep_oob_ratio": 0.0001,
+      "probe_lag_ms": 0.0,
+      "best_epoch": 111,
+      "grad_norms": [
+        547.72,
+        530.66,
+        558.06
+      ]
+    },
+    "B2_DipWarp_NoLN_180ep_oob4_Moro": {
+      "tag": "B2_DipWarp_NoLN_180ep_oob4_Moro",
+      "snr_blind": 8.09,
+      "snr_deep": 7.56,
+      "snr_fault": 7.54,
+      "snr_gentle": 10.3,
+      "deep_oob_ratio": 0.0001,
+      "probe_lag_ms": 0.0,
+      "best_epoch": 167,
+      "grad_norms": [
+        153.46,
+        532.36,
+        635.57
+      ]
+    },
+    "B3_DipWarp_NoLN_180ep_oob0.5_MinL": {
+      "tag": "B3_DipWarp_NoLN_180ep_oob0.5_MinL",
+      "snr_blind": 8.42,
+      "snr_deep": 7.97,
+      "snr_fault": 7.92,
+      "snr_gentle": 10.74,
+      "deep_oob_ratio": 0.0007,
+      "probe_lag_ms": 0.0,
+      "best_epoch": 172,
+      "grad_norms": [
+        105.64,
+        3034.96,
+        208.66
+      ]
+    }
+  },
+  "volve_e4": {
+    "V1_Matched1D_NoLN_oob25": {
+      "well_L0": 0.3173444900739268,
+      "well_max_r": 0.3173444900739268,
+      "well_lag_ms": 0.0,
+      "deep_spec_centroid_hz": 21.32908983801519,
+      "obs_deep_spec_centroid_hz": 18.679606021583663,
+      "deep_spec_slope_db_hz": -1.0867985462841436,
+      "deep_oob_ratio": 2.4126615261695506e-05,
+      "oob_growth_vs_obs": 2.098819263908986,
+      "lat_coh_deep": 0.9607172023470094,
+      "lat_coh_full": 0.9495575518531673,
+      "rms_delta_vs_obs": 0.7659385258773754,
+      "tag": "V1_Matched1D_NoLN_oob25",
+      "time_s": 5.885425999997096,
+      "best_epoch": 220,
+      "grad_norms": [
+        57.65,
+        71.2,
+        36.83
+      ]
+    },
+    "V2_DipWarp_NoLN_oob25": {
+      "well_L0": 0.32595374422566425,
+      "well_max_r": 0.32595374422566425,
+      "well_lag_ms": 0.0,
+      "deep_spec_centroid_hz": 21.556611102928596,
+      "obs_deep_spec_centroid_hz": 18.679606021583663,
+      "deep_spec_slope_db_hz": -0.9962011427286565,
+      "deep_oob_ratio": 5.2193658286869466e-05,
+      "oob_growth_vs_obs": 4.54042368886626,
+      "lat_coh_deep": 0.9645690470333751,
+      "lat_coh_full": 0.9532924745687821,
+      "rms_delta_vs_obs": 0.7609397193398764,
+      "tag": "V2_DipWarp_NoLN_oob25",
+      "time_s": 12.513742799997999,
+      "best_epoch": 218,
+      "grad_norms": [
+        58.18,
+        24.16,
+        42.08
+      ]
+    },
+    "V3_DipWarp_NoLN_oob5": {
+      "well_L0": 0.32622286436803366,
+      "well_max_r": 0.32622286436803366,
+      "well_lag_ms": 0.0,
+      "deep_spec_centroid_hz": 21.637981450962087,
+      "obs_deep_spec_centroid_hz": 18.679606021583663,
+      "deep_spec_slope_db_hz": -0.9961030227765326,
+      "deep_oob_ratio": 7.899701035607554e-05,
+      "oob_growth_vs_obs": 6.872097280457785,
+      "lat_coh_deep": 0.9643912395498841,
+      "lat_coh_full": 0.9531312220829767,
+      "rms_delta_vs_obs": 0.7604134654088139,
+      "tag": "V3_DipWarp_NoLN_oob5",
+      "time_s": 12.4324572000005,
+      "best_epoch": 220,
+      "grad_norms": [
+        58.18,
+        45.26,
+        15.65
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+[STAGE 2] Running on cuda | promoted=['T4_UnrolledProx__X3_LocalAttn', 'T4_UnrolledProx__X2_Bilateral', 'T4_UnrolledProx__X1_CNN_NoLN', 'T4_UnrolledProx__X0_None_1D'] | stress=['T4_UnrolledProx__X3_LocalAttn', 'T4_UnrolledProx__X2_Bilateral', 'T4_UnrolledProx__X1_CNN_NoLN', 'T4_UnrolledProx__X0_None_1D']
+
+[STAGE 2A] === Marmousi-II 15 dB (3 seeds on 4 finalists + ablations) ===
+  [3-seed] T4_UnrolledProx__X3_LocalAttn      | blind=12.68±0.05 | deep=11.81±0.07 | fault=12.96±0.13 | gentle=13.87 | OOB=0.0000 | ep=[22, 22, 22]
+  [3-seed] T4_UnrolledProx__X2_Bilateral      | blind=12.83±0.10 | deep=11.95±0.12 | fault=13.07±0.12 | gentle=14.08 | OOB=0.0000 | ep=[25, 25, 22]
+  [3-seed] T4_UnrolledProx__X1_CNN_NoLN       | blind=12.64±0.08 | deep=11.78±0.10 | fault=12.77±0.16 | gentle=13.84 | OOB=0.0000 | ep=[24, 22, 29]
+  [3-seed] T4_UnrolledProx__X0_None_1D        | blind=12.77±0.16 | deep=11.88±0.16 | fault=13.00±0.23 | gentle=14.08 | OOB=0.0000 | ep=[26, 24, 22]
+  [+lam_lat] T4_UnrolledProx__X3_LocalAttn    | blind=13.17 (vs 0-lat 12.68) | fault=13.53 | gentle=14.45
+  [+SS 1tr]  T4_UnrolledProx__X3_LocalAttn    | blind=13.68 (vs US 12.68) | fault=14.04 | deep=12.76
+  [+lam_lat] T4_UnrolledProx__X2_Bilateral    | blind=12.93 (vs 0-lat 12.83) | fault=13.27 | gentle=14.32
+  [+SS 1tr]  T4_UnrolledProx__X2_Bilateral    | blind=13.58 (vs US 12.83) | fault=13.87 | deep=12.66
+  [+lam_lat] T4_UnrolledProx__X1_CNN_NoLN     | blind=13.73 (vs 0-lat 12.64) | fault=14.01 | gentle=15.17
+  [+SS 1tr]  T4_UnrolledProx__X1_CNN_NoLN     | blind=14.14 (vs US 12.64) | fault=14.33 | deep=13.21
+
+[STAGE 2A] === Marmousi-II 5 dB (3 seeds on 4 finalists + ablations) ===
+  [3-seed] T4_UnrolledProx__X3_LocalAttn      | blind= 9.14±0.02 | deep= 8.54±0.03 | fault= 9.54±0.12 | gentle= 8.93 | OOB=0.0000 | ep=[22, 22, 22]
+  [3-seed] T4_UnrolledProx__X2_Bilateral      | blind= 9.07±0.04 | deep= 8.49±0.05 | fault= 9.58±0.04 | gentle= 8.69 | OOB=0.0000 | ep=[24, 23, 22]
+  [3-seed] T4_UnrolledProx__X1_CNN_NoLN       | blind= 8.90±0.05 | deep= 8.31±0.05 | fault= 9.38±0.11 | gentle= 8.46 | OOB=0.0000 | ep=[22, 22, 22]
+  [3-seed] T4_UnrolledProx__X0_None_1D        | blind= 9.14±0.14 | deep= 8.57±0.15 | fault= 9.63±0.23 | gentle= 8.79 | OOB=0.0000 | ep=[24, 23, 22]
+  [+lam_lat] T4_UnrolledProx__X3_LocalAttn    | blind= 9.93 (vs 0-lat  9.14) | fault=10.04 | gentle=10.87
+  [+SS 1tr]  T4_UnrolledProx__X3_LocalAttn    | blind= 9.46 (vs US  9.14) | fault= 9.89 | deep= 8.85
+  [+lam_lat] T4_UnrolledProx__X2_Bilateral    | blind= 9.60 (vs 0-lat  9.07) | fault= 9.63 | gentle=10.75
+  [+SS 1tr]  T4_UnrolledProx__X2_Bilateral    | blind= 9.55 (vs US  9.07) | fault=10.17 | deep= 9.00
+  [+lam_lat] T4_UnrolledProx__X1_CNN_NoLN     | blind=10.20 (vs 0-lat  8.90) | fault=10.33 | gentle=11.15
+  [+SS 1tr]  T4_UnrolledProx__X1_CNN_NoLN     | blind= 9.60 (vs US  8.90) | fault=10.10 | deep= 9.00
+
+[STAGE 2B] === Volve F-11A 3-Seed Real-Field Confirmation (4 finalists) ===
+  [Volve 3s] T4_UnrolledProx__X3_LocalAttn      | L0=+0.3221±0.0004 (-4.0ms) | fc_d=22.76Hz | OOB=4.62±1.30x
+  [Volve 3s] T4_UnrolledProx__X2_Bilateral      | L0=+0.3222±0.0002 (-4.0ms) | fc_d=22.81Hz | OOB=5.25±1.14x
+  [Volve 3s] T4_UnrolledProx__X1_CNN_NoLN       | L0=+0.3205±0.0011 (-4.0ms) | fc_d=23.03Hz | OOB=21.11±3.04x
+  [Volve 3s] T4_UnrolledProx__X0_None_1D        | L0=+0.3221±0.0010 (-4.0ms) | fc_d=22.85Hz | OOB=5.47±0.34x
+
+[STAGE 2C-1] === E3b Q-Model Error Stress Test (['T4_UnrolledProx__X3_LocalAttn', 'T4_UnrolledProx__X2_Bilateral', 'T4_UnrolledProx__X1_CNN_NoLN', 'T4_UnrolledProx__X0_None_1D']) ===
+  Q=40 (-20%) | ACI1D_Tw= 2.03 | ACIDip_Tw= 1.50 | T4+X3= 1.41 | T4+X2= 1.36 | T4+X1= 1.15 | T4+X0= 1.32
+  Q=45 (-10%) | ACI1D_Tw= 8.37 | ACIDip_Tw= 7.83 | T4+X3= 7.89 | T4+X2= 7.93 | T4+X1= 7.88 | T4+X0= 7.95
+  Q=50 ( +0%) | ACI1D_Tw=11.31 | ACIDip_Tw=10.93 | T4+X3=13.16 | T4+X2=12.50 | T4+X1=12.78 | T4+X0=12.58
+  Q=55 (+10%) | ACI1D_Tw= 8.41 | ACIDip_Tw= 8.63 | T4+X3= 9.49 | T4+X2= 9.25 | T4+X1= 9.67 | T4+X0= 9.44
+  Q=60 (+20%) | ACI1D_Tw= 6.01 | ACIDip_Tw= 6.13 | T4+X3= 6.40 | T4+X2= 6.48 | T4+X1= 6.42 | T4+X0= 6.41
+
+[STAGE 2C-2] === E3c Spatially/Vertically Varying Q(t,x) (['T4_UnrolledProx__X3_LocalAttn', 'T4_UnrolledProx__X2_Bilateral', 'T4_UnrolledProx__X1_CNN_NoLN', 'T4_UnrolledProx__X0_None_1D']) ===
+  [VarQ] ACI_1D_Tw_ExactVarQ               | blind=13.18 | deep=13.02 | fault=14.03
+  [VarQ] ACI_2D_Dip_Tw_ExactVarQ           | blind=13.17 | deep=13.01 | fault=13.26
+  [VarQ] T4_UnrolledProx__X3_LocalAttn     | blind=15.40 | deep=14.72 | fault=15.99 | OOB=0.0000
+  [VarQ] T4_UnrolledProx__X2_Bilateral     | blind=15.15 | deep=14.43 | fault=15.81 | OOB=0.0000
+  [VarQ] T4_UnrolledProx__X1_CNN_NoLN      | blind=15.30 | deep=14.67 | fault=15.93 | OOB=0.0000
+  [VarQ] T4_UnrolledProx__X0_None_1D       | blind=15.59 | deep=14.88 | fault=16.30 | OOB=0.0000
+[STAGE 2] Saved results/stage2_confirm.json in 7988.2s

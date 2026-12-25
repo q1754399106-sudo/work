@@ -1,0 +1,27 @@
+[E3] Running stress & ablation suite on cuda
+
+[E3a] Window size sensitivity (22..62 ms)
+  W=22ms | PCDL_1D_SS blind=  2.33 dB (8.3s) | PCDL_2D_PatchLSTM_US blind=  4.06 dB (20.9s)
+  W=32ms | PCDL_1D_SS blind=  3.31 dB (6.3s) | PCDL_2D_PatchLSTM_US blind=  4.89 dB (23.3s)
+  W=42ms | PCDL_1D_SS blind=  3.37 dB (7.0s) | PCDL_2D_PatchLSTM_US blind=  5.31 dB (30.3s)
+  W=52ms | PCDL_1D_SS blind=  3.59 dB (6.9s) | PCDL_2D_PatchLSTM_US blind=  6.02 dB (35.6s)
+  W=62ms | PCDL_1D_SS blind=  3.86 dB (7.8s) | PCDL_2D_PatchLSTM_US blind=  5.47 dB (39.7s)
+
+[E3b] Q-model error sensitivity (true Q=50, Q_used in {40,45,50,55,60})
+  Q=40 (-20%) | ACI=  3.85 | ACI_2D=  3.61 | 1D_US=  2.96 | Patch_US=  3.53 | Struct_US=  2.82
+  Q=45 (-10%) | ACI=  7.46 | ACI_2D=  5.47 | 1D_US=  6.92 | Patch_US=  5.10 | Struct_US=  7.53
+  Q=50 ( +0%) | ACI=  9.07 | ACI_2D=  4.95 | 1D_US=  7.92 | Patch_US=  6.18 | Struct_US=  9.93
+  Q=55 (+10%) | ACI=  7.66 | ACI_2D=  4.68 | 1D_US=  6.47 | Patch_US=  5.29 | Struct_US=  8.24
+  Q=60 (+20%) | ACI=  5.79 | ACI_2D=  3.12 | 1D_US=  4.80 | Patch_US=  3.57 | Struct_US=  5.91
+
+[E3c] Spatially & vertically varying Q(t, x) stress test
+  [VarQ] Uncomp                                 | blind= -0.73 dB | deep= -1.27 | fault= -0.96
+  [VarQ] ACI_ConstQ_Mismatch                    | blind=  9.74 dB | deep=  9.67 | fault= 10.07
+  [VarQ] ACI_2D_ConstQ_Mismatch                 | blind=  4.19 dB | deep=  3.55 | fault=  2.95
+  [VarQ] PCDL_1D_US_ConstQ_Mismatch             | blind=  9.90 dB | deep=  9.55 | fault= 10.11
+  [VarQ] PCDL_2D_StructNet_US_ConstQ_Mismatch   | blind= 11.16 dB | deep= 10.79 | fault= 11.23
+  [VarQ] ACI_ExactVarQ                          | blind= 11.01 dB | deep= 10.68 | fault= 11.05
+  [VarQ] PCDL_1D_US_ExactVarQ                   | blind=  8.87 dB | deep=  8.36 | fault=  8.28
+  [VarQ] PCDL_2D_PatchLSTM_US_ExactVarQ         | blind=  7.69 dB | deep=  7.16 | fault=  7.00
+  [VarQ] PCDL_2D_StructNet_US_ExactVarQ         | blind= 12.20 dB | deep= 11.64 | fault= 12.00
+[E3] Saved results/e3_stress_ablations.json in 967.6s

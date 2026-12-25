@@ -1,0 +1,28 @@
+
+[POSTHOC Diag-1] E1 noisy 15 dB with paper-aligned lam_l1=0.01 & mu_un=0.01
+  Q=400 | ACS=  8.75 | ACI= 12.96 | PCDL_Posthoc(lam=0.01)=  7.04 dB (pred_att=16.10 dB)
+  Q=200 | ACS=  9.58 | ACI= 13.46 | PCDL_Posthoc(lam=0.01)=  7.92 dB (pred_att=17.67 dB)
+  Q=100 | ACS= 11.45 | ACI= 13.59 | PCDL_Posthoc(lam=0.01)= 11.11 dB (pred_att=19.94 dB)
+  Q= 50 | ACS= 10.24 | ACI= 10.41 | PCDL_Posthoc(lam=0.01)= 11.44 dB (pred_att=22.95 dB)
+  Q= 25 | ACS=  4.59 | ACI=  5.44 | PCDL_Posthoc(lam=0.01)=  7.70 dB (pred_att=25.68 dB)
+
+[POSTHOC Diag-2 & 3] Marmousi-II 15db
+  StructNet_ArchOnly_US                | blind=  9.16 dB | deep=  8.31 | fault=  9.35 | gentle=  8.59
+  StructNet_ArchPlusStructCh_US        | blind=  8.89 dB | deep=  8.06 | fault=  9.20 | gentle=  8.33
+  PCDL_1D_SS_BalancedJoint             | blind=  6.01 dB | deep=  5.35 | fault=  5.10 | gentle=  9.21
+  PCDL_2D_StructNet_SS_BalancedJoint   | blind= 10.16 dB | deep=  9.41 | fault=  9.46 | gentle= 13.06
+  ACI_2D_Oracle                        | blind=  9.98 dB | deep= 10.52 | fault= 10.46 | gentle=  9.70
+
+[POSTHOC Diag-2 & 3] Marmousi-II 5db
+  StructNet_ArchOnly_US                | blind=  2.17 dB | deep=  2.26 | fault=  4.26 | gentle= -0.73
+  StructNet_ArchPlusStructCh_US        | blind=  0.85 dB | deep=  0.61 | fault=  3.07 | gentle= -2.08
+  PCDL_1D_SS_BalancedJoint             | blind=  3.97 dB | deep=  3.33 | fault=  3.47 | gentle=  5.71
+  PCDL_2D_StructNet_SS_BalancedJoint   | blind=  8.14 dB | deep=  7.63 | fault=  7.45 | gentle= 10.84
+  ACI_2D_Oracle                        | blind=  6.03 dB | deep=  6.37 | fault=  5.90 | gentle=  6.46
+
+[POSTHOC Diag-4] Volve F-11A datum (f_ref=22Hz) & high-freq null-space damping
+  PCDL_1D_US_fref22_HFdamp             | L0=+0.3181 | max_r=+0.3181 (@+0ms) | fc_d=17.38Hz | oob_x= 0.76x | coh=0.971
+  PCDL_2D_StructNet_US_fref22_noHF     | L0=+0.3247 | max_r=+0.3247 (@+0ms) | fc_d=22.67Hz | oob_x=16.34x | coh=0.964
+  PCDL_2D_StructNet_US_fref22_HFdamp   | L0=+0.3130 | max_r=+0.3130 (@+0ms) | fc_d=17.30Hz | oob_x= 0.17x | coh=0.973
+  ACI_fref22                           | L0=+0.3238 | max_r=+0.3238 (@+0ms) | fc_d=21.09Hz | oob_x= 1.15x
+[POSTHOC] Saved C:\Users\qq175\Downloads\研究\pcdl_ac_lateral_20261224\results\posthoc_diagnostics.json in 505.1s

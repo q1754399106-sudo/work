@@ -1,0 +1,59 @@
+{
+  "frozen_at_utc": "2026-12-24T18:07:02.665371+00:00",
+  "root": "C:\\Users\\qq175\\Downloads\\研究\\pcdl_ac_large_scale_20261225",
+  "n_files": 13,
+  "files": {
+    "PLAN_ZH.md": {
+      "sha256": "3b1ab39ee54910893dae95450e499191dabe069f68440c8f8a0fb8395109e2ce",
+      "bytes": 11552
+    },
+    "scripts/physics_ops.py": {
+      "sha256": "989296a5c5f3fe965066f11cf77796bfdc5806e16ce4af8e07cf40e413bd12d8",
+      "bytes": 14709
+    },
+    "scripts/baselines.py": {
+      "sha256": "3534e4afca30107573326fee9ae11930196b56ae0122b3d5822da4f483a5f705",
+      "bytes": 10513
+    },
+    "scripts/metrics.py": {
+      "sha256": "55dc59ba4439d5263200ae05e3ef4a89334243361c4e377c6ef6281394f1e34c",
+      "bytes": 10277
+    },
+    "scripts/datasets.py": {
+      "sha256": "555ecacecc6c918f914f63e7d9b0b21991d3817857397de0f96b0ccecaa53d46",
+      "bytes": 34870
+    },
+    "scripts/models.py": {
+      "sha256": "7db9e8bde7620714fb6c7d872e6a2956137704a3e6b94f8ac4f198b01157dc69",
+      "bytes": 21117
+    },
+    "scripts/trainers.py": {
+      "sha256": "2737139258e43af6573f47168da956a59a6a938c4a56455bb39f222a39d6118e",
+      "bytes": 25164
+    },
+    "scripts/run_suite_b_volve10.py": {
+      "sha256": "26ae1535e03a1c14c60e7be1160e95ba468e54dd5d23b24cef483dd98785108e",
+      "bytes": 16495
+    },
+    "scripts/run_suite_d_generalization.py": {
+      "sha256": "11a00361a641b1adff63710fbf5ecce3110ed8cb09d22ad7b1436987bf0cdb29",
+      "bytes": 11543
+    },
+    "scripts/run_suite_e_ablations.py": {
+      "sha256": "d46af3e64bb85ad154185813994016fb60cd1c110ff7781192d078a6cc45f801",
+      "bytes": 10950
+    },
+    "scripts/run_suite_c_stress_zic.py": {
+      "sha256": "2e72432118f504b027bc43d0711bd08ade96fe9c261e91ec425244c30ef81853",
+      "bytes": 19363
+    },
+    "scripts/run_suite_a_phase_3seed.py": {
+      "sha256": "d3840c05d315bca8ce61f784aae9396d66393c5b5324b7d053e3241bdd12cc77",
+      "bytes": 8554
+    },
+    "tests/test_large_scale_integrity.py": {
+      "sha256": "ce00bdd2084c6b11e87f4e42ac7614c7c6a33e2393cb44b4d96b681cf5f3bffa",
+      "bytes": 6337
+    }
+  }
+}

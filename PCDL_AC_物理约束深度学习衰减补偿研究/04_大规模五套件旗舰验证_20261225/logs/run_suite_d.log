@@ -1,0 +1,12 @@
+[Suite D1] snr_15dB seed=20261224 | ACI2D=11.62 | T4_X3_0lat_ZS=12.51 (Direct=12.95) | T4_X1_lat_ZS=13.23 (Direct=14.90)
+[Suite D1] snr_15dB seed=20261225 | ACI2D=11.63 | T4_X3_0lat_ZS=12.27 (Direct=12.77) | T4_X1_lat_ZS=13.56 (Direct=14.77)
+[Suite D1] snr_15dB seed=20261226 | ACI2D=11.63 | T4_X3_0lat_ZS=12.87 (Direct=13.26) | T4_X1_lat_ZS=13.29 (Direct=14.55)
+[Suite D1] snr_5dB seed=20261224 | ACI2D=7.40 | T4_X3_0lat_ZS=8.53 (Direct=9.03) | T4_X1_lat_ZS=8.88 (Direct=10.70)
+[Suite D1] snr_5dB seed=20261225 | ACI2D=7.41 | T4_X3_0lat_ZS=8.38 (Direct=8.62) | T4_X1_lat_ZS=8.78 (Direct=10.43)
+[Suite D1] snr_5dB seed=20261226 | ACI2D=7.41 | T4_X3_0lat_ZS=8.40 (Direct=8.97) | T4_X1_lat_ZS=8.60 (Direct=10.48)
+[Suite D2] Running GPU latency & peak VRAM scaling benchmark...
+[Suite D2] T1_OrigLSTM  @ nx=1360: 47.1 ms, peak VRAM=9343.2 MB
+[Suite D2] T4_X0_1D     @ nx=1360: 31.9 ms, peak VRAM=377.5 MB
+[Suite D2] T4_X3_0lat   @ nx=1360: 338.1 ms, peak VRAM=1756.1 MB
+[Suite D2] T4_X1_lat    @ nx=1360: 90.6 ms, peak VRAM=418.0 MB
+[Suite D] COMPLETE in 3759.64 s -> C:\Users\qq175\Downloads\研究\pcdl_ac_large_scale_20261225\results\suite_d_generalization.json

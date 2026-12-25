@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    .tab-btn {
+      transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .tab-btn[aria-selected="false"] {
+      background: var(--card);
+      color: var(--muted-foreground);
+      border-color: var(--card-border);
+    }
+    .tab-btn[aria-selected="false"]:hover {
+      color: var(--foreground);
+      border-color: var(--foreground);
+    }
+    svg text {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+  </style>
+</head>
+<body class="bg-transparent text-[var(--foreground)] antialiased p-0 m-0">
+  <div class="py-1.5 space-y-2 min-w-0">
+    <!-- Single compact tab control row -->
+    <div class="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap pb-1.5 border-b border-[var(--card-border)]" role="tablist">
+      <button class="tab-btn text-xs px-2.5 py-1 rounded-md border font-medium cursor-pointer" data-tab="overview" aria-selected="true">总览对比 (5套网)</button>
+      <button class="tab-btn text-xs px-2.5 py-1 rounded-md border font-medium cursor-pointer" data-tab="orig" aria-selected="false">① 原文 1D LSTM</button>
+      <button class="tab-btn text-xs px-2.5 py-1 rounded-md border font-medium cursor-pointer" data-tab="matched1d" aria-selected="false">② 1D 同构对照</button>
+      <button class="tab-btn text-xs px-2.5 py-1 rounded-md border font-medium cursor-pointer" data-tab="structnet" aria-selected="false">③ 2D StructNet</button>
+      <button class="tab-btn text-xs px-2.5 py-1 rounded-md border font-medium cursor-pointer" data-tab="dipwarp" aria-selected="false">④ 2D DipWarpNet</button>
+    </div>
+
+    <!-- Diagram stage -->
+    <div id="stage" class="w-full overflow-x-auto"></div>
+
+    <!-- Compact factual note strip -->
+    <div id="caption" class="text-xs leading-relaxed text-[var(--muted-foreground)] pt-1 border-t border-[var(--card-border)]"></div>
+  </div>
+
+  <script>
+    const ARROW_DEF = `
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--muted-foreground)" />
+        </marker>
+        <marker id="arr-p" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--chart-1)" />
+        </marker>
+        <marker id="arr-w" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--warning)" />
+        </marker>
+        <marker id="arr-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--chart-2)" />
+        </marker>
+      </defs>`;
+
+    function box(x, y, w, h, title, sub, stroke = "var(--card-border)", fill = "var(--card)", titleColor = "var(--foreground)") {
+      const subLines = sub ? String(sub).split("\n") : [];
+      const cx = x + w / 2;
+      let titleY = y + h * 0.56;
+      let subSvg = "";
+      if (subLines.length === 1) {
+        titleY = y + h * 0.42;
+        subSvg = `<text x="${cx}" y="${y + h * 0.74}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)" class="mono">${subLines[0]}</text>`;
+      } else if (subLines.length >= 2) {
+        titleY = y + 20;
+        subSvg = subLines.map((ln, idx) =>
+          `<text x="${cx}" y="${y + 39 + idx * 17}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)" class="mono">${ln}</text>`
+        ).join("");
+      }
+      return `
+        <g>
+          <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="7" fill="${fill}" stroke="${stroke}" stroke-width="1.4" />
+          <text x="${cx}" y="${titleY}" text-anchor="middle" font-size="12" font-weight="600" fill="${titleColor}">${title}</text>
+          ${subSvg}
+        </g>`;
+    }
+
+    const VIEWS = {
+      overview: {
+        svg: `
+          <svg viewBox="0 0 860 305" class="w-full min-w-[680px] h-auto block">
+            ${ARROW_DEF}
+            <!-- Column 1: Input & Shared Physics Loop -->
+            <text x="12" y="18" font-size="12" font-weight="700" fill="var(--foreground)">网络演进谱系（点击上方标签查看逐层结构）</text>
+            <text x="848" y="18" text-anchor="end" font-size="12" fill="var(--muted-foreground)">全部共享外环物理约束 L_Q @ d_pred</text>
+
+            <!-- Row 1: Original Paper 1D LSTM -->
+            <rect x="10" y="28" width="668" height="46" rx="7" fill="var(--card)" stroke="var(--chart-1)" stroke-width="1.5" />
+            <text x="22" y="48" font-size="12" font-weight="700" fill="var(--chart-1)">原文基线 PCDL1DLSTM</text>
+            <text x="22" y="65" font-size="12" fill="var(--muted-foreground)">29,761 参数 | 纯 1D 逐道</text>
+            <text x="200" y="55" font-size="12" fill="var(--foreground)">单道 d_obs → 滑窗(W=42) → 单向 LSTM(64) → FC(64→32→1) → 直接输出</text>
+
+            <!-- Row 2: v1 PatchLSTM -->
+            <rect x="10" y="82" width="668" height="46" rx="7" fill="var(--card)" stroke="var(--card-border)" stroke-width="1.2" />
+            <text x="22" y="102" font-size="12" font-weight="700" fill="var(--foreground)">v1 过渡 PCDL2DPatchLSTM</text>
+            <text x="22" y="119" font-size="12" fill="var(--muted-foreground)">71,729 参数 | 7道局部窗</text>
+            <text x="200" y="109" font-size="12" fill="var(--foreground)">[D,p,c] → 浅层2D Conv(5×3) → 7道拼块Conv1d(42) → 单向LSTM(64) → FC</text>
+
+            <!-- Row 3: v2 Matched 1D -->
+            <rect x="10" y="136" width="668" height="46" rx="7" fill="var(--card)" stroke="var(--chart-2)" stroke-width="1.5" />
+            <text x="22" y="156" font-size="12" font-weight="700" fill="var(--chart-2)">v2 严格1D同构 MatchedResBiGRU</text>
+            <text x="22" y="173" font-size="12" fill="var(--muted-foreground)">27,193 参数 | 零横向(剥离混杂)</text>
+            <text x="232" y="163" font-size="12" fill="var(--foreground)">[D,t] → 4层垂向膨胀Res1D → 垂向BiGRU(24×2) → D_obs + Δ</text>
+
+            <!-- Row 4: v1/v2 StructNet -->
+            <rect x="10" y="190" width="668" height="46" rx="7" fill="var(--card)" stroke="var(--chart-3)" stroke-width="1.5" />
+            <text x="22" y="210" font-size="12" font-weight="700" fill="var(--chart-3)">v1/v2 2D StructNet (Iso无p,c)</text>
+            <text x="22" y="227" font-size="12" fill="var(--muted-foreground)">66,409 参数 | 2D卷积(±10道)</text>
+            <text x="232" y="217" font-size="12" fill="var(--foreground)">[D,p/3,c,t] → 4层2D膨胀ResNet → 垂向BiGRU → D_obs + Δ</text>
+
+            <!-- Row 5: v2 DipWarpNet -->
+            <rect x="10" y="244" width="668" height="52" rx="7" fill="var(--card)" stroke="var(--chart-4)" stroke-width="1.8" />
+            <text x="22" y="265" font-size="12" font-weight="700" fill="var(--chart-4)">v2 主推 2D DipWarpNet</text>
+            <text x="22" y="284" font-size="12" fill="var(--muted-foreground)">39,289 参数 | 显式倾角+相干门控</text>
+            <text x="232" y="265" font-size="12" fill="var(--foreground)">[D,t] → 4×DipWarpedGatedBlock(沿p采样x±1,x±2, c²门控) → BiGRU → D+Δ</text>
+            <text x="232" y="284" font-size="12" fill="var(--warning)">断层处 c=0 ⇒ gate≡0 精确退回 1D；v2 冻结版因 CLN 欠收敛，去 CLN 后恢复</text>
+
+            <!-- Right shared Physics Constraint Loop -->
+            <line x1="678" y1="51" x2="704" y2="51" stroke="var(--muted-foreground)" stroke-width="1.3" />
+            <line x1="678" y1="105" x2="704" y2="105" stroke="var(--muted-foreground)" stroke-width="1.3" />
+            <line x1="678" y1="159" x2="704" y2="159" stroke="var(--muted-foreground)" stroke-width="1.3" />
+            <line x1="678" y1="213" x2="704" y2="213" stroke="var(--muted-foreground)" stroke-width="1.3" />
+            <line x1="678" y1="270" x2="704" y2="270" stroke="var(--muted-foreground)" stroke-width="1.3" />
+            <line x1="704" y1="51" x2="704" y2="270" stroke="var(--muted-foreground)" stroke-width="1.3" />
+            <line x1="704" y1="160" x2="722" y2="160" stroke="var(--chart-1)" stroke-width="1.6" marker-end="url(#arr-p)" />
+
+            <rect x="726" y="44" width="124" height="232" rx="8" fill="var(--card)" stroke="var(--chart-1)" stroke-width="1.5" stroke-dasharray="4 3" />
+            <text x="788" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="var(--chart-1)">物理约束闭环</text>
+            <text x="788" y="90" text-anchor="middle" font-size="12" fill="var(--foreground)">1. 正演衰减算子</text>
+            <text x="788" y="108" text-anchor="middle" font-size="12" fill="var(--muted-foreground)" class="mono">d̃ = L_Q @ d̂</text>
+            <text x="788" y="132" text-anchor="middle" font-size="12" fill="var(--foreground)">2. 原文物理损失</text>
+            <text x="788" y="149" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">T权拟合 + L1 + L2</text>
+            <text x="788" y="176" text-anchor="middle" font-size="12" font-weight="600" fill="var(--chart-4)">+ 我们新增项:</text>
+            <text x="788" y="196" text-anchor="middle" font-size="12" fill="var(--foreground)">3. 沿倾角横向损失</text>
+            <text x="788" y="213" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">c²·Charbonnier</text>
+            <text x="788" y="236" text-anchor="middle" font-size="12" fill="var(--foreground)">4. 带外零空间惩罚</text>
+            <text x="788" y="254" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">Hann FFT (f&gt;f_max)</text>
+          </svg>`,
+        caption: "<strong>核心区分</strong>：原文（Gao 2025）只有第①套 <strong>纯 1D 逐道滑窗 LSTM</strong>；我们为了把横向信息纳入网络并排除架构混杂，依次构建了 7 道过渡 <code>PatchLSTM</code>、2D 膨胀卷积 <code>StructNet</code>、严格零横向 1D 同构对照 <code>MatchedResBiGRU</code>，以及显式倾角采样门控 <code>DipWarpNet</code>。"
+      },
+
+      orig: {
+        svg: `
+          <svg viewBox="0 0 860 285" class="w-full min-w-[680px] h-auto block">
+            ${ARROW_DEF}
+            <text x="12" y="20" font-size="13" font-weight="700" fill="var(--chart-1)">① 原文网络：PCDL1DLSTM（Gao et al. 2025 Fig. 1 & Eq. 6，29,761 参数）</text>
+            <text x="848" y="20" text-anchor="end" font-size="12" fill="var(--muted-foreground)">严格逐道独立处理，0 横向交互</text>
+
+            ${box(14, 58, 128, 66, "单道非平稳地震", "(B, T)", "var(--chart-1)")}
+            <line x1="142" y1="91" x2="174" y2="91" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+
+            ${box(178, 58, 152, 66, "反射填充 + 滑窗提取", "W=42 → (B,T,42)", "var(--card-border)")}
+            <line x1="330" y1="91" x2="362" y2="91" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+
+            ${box(366, 52, 168, 78, "单层单向 LSTM", "in=42, hidden=64\n沿时间 t=1→T 递推", "var(--chart-1)")}
+            <line x1="534" y1="91" x2="566" y2="91" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+
+            ${box(570, 58, 146, 66, "两层全连接 (逐点)", "64→32→ReLU→1", "var(--card-border)")}
+            <line x1="716" y1="91" x2="746" y2="91" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+
+            ${box(750, 58, 98, 66, "补偿后单道", "d̂ (B, T)", "var(--chart-2)")}
+
+            <!-- Feedback Physics Loop -->
+            <path d="M 799 124 L 799 182 L 560 182" fill="none" stroke="var(--chart-1)" stroke-width="1.5" marker-end="url(#arr-p)" />
+            ${box(322, 154, 234, 56, "正演衰减算子 L_Q (物理定律)", "d̃_obs = L_Q @ d̂  (固定不可训)", "var(--chart-1)")}
+            <path d="M 322 182 L 78 182 L 78 128" fill="none" stroke="var(--chart-1)" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr-p)" />
+            <text x="195" y="174" text-anchor="middle" font-size="12" fill="var(--chart-1)">Eq.(8): ‖(d_obs − d̃_obs)∘T‖² + λ‖d̂‖₁ + μ‖d̂‖₂</text>
+
+            <!-- Characteristics bar -->
+            <rect x="14" y="226" width="834" height="48" rx="7" fill="var(--card)" stroke="var(--card-border)" stroke-width="1" />
+            <text x="28" y="247" font-size="12" font-weight="600" fill="var(--foreground)">与我们 2D 架构的 4 个根本差异：</text>
+            <text x="28" y="265" font-size="12" fill="var(--muted-foreground)">① 无任何相邻道信息；② 仅单向 LSTM（无双向、无多尺度卷积）；③ 无残差直连（直接预测全幅波形）；④ 无归一化层、无时间坐标输入、无带外频谱惩罚。</text>
+          </svg>`,
+        caption: "<strong>实测表现事实</strong>：原文架构在 E1 1D 稀疏含噪（v2 自动定标）<code>5/5</code> 胜出，在 Volve 实测加上主频基准与 Hann OOB 后也最稳（<code>L0=+0.3243, 0ms, OOB=0.74x</code>）；但在复杂 2D Marmousi-II 上表达力弱于 ResBiGRU。"
+      },
+
+      matched1d: {
+        svg: `
+          <svg viewBox="0 0 860 295" class="w-full min-w-[680px] h-auto block">
+            ${ARROW_DEF}
+            <text x="12" y="20" font-size="13" font-weight="700" fill="var(--chart-2)">② 严格 1D 同构对照：PCDL1DMatchedResBiGRU（27,193 参数，零横向泄漏）</text>
+            <text x="848" y="20" text-anchor="end" font-size="12" fill="var(--muted-foreground)">单测验证跨道梯度 = 0 (&lt;1e-6)</text>
+
+            <!-- Residual skip arc on top -->
+            <path d="M 74 74 L 74 40 L 792 40 L 792 74" fill="none" stroke="var(--chart-2)" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arr-s)" />
+            <text x="433" y="34" text-anchor="middle" font-size="12" font-weight="600" fill="var(--chart-2)">残差直连：输出 d̂ = D_obs + Δ（浅层天然保真，加速深层补偿）</text>
+
+            ${box(14, 78, 120, 64, "输入 [D_obs, t]", "(X,2,T) 逐道独立", "var(--chart-2)")}
+            <line x1="134" y1="110" x2="158" y2="110" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+
+            ${box(162, 78, 128, 64, "1D Stem", "Conv1d(2→24,k=5)", "var(--card-border)")}
+            <line x1="290" y1="110" x2="314" y2="110" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+
+            ${box(318, 72, 178, 76, "4× 垂向膨胀 ResBlock1D", "k=3, d_t={1,2,4,2}\n24ch, GELU (零横向)", "var(--chart-2)")}
+            <line x1="496" y1="110" x2="520" y2="110" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+
+            ${box(524, 78, 126, 64, "垂向 BiGRU", "24→48 (双向时序)", "var(--chart-1)")}
+            <line x1="650" y1="110" x2="674" y2="110" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+
+            ${box(678, 78, 92, 64, "1D Fuse", "72→24→1", "var(--card-border)")}
+            <line x1="770" y1="110" x2="778" y2="110" stroke="var(--muted-foreground)" stroke-width="1.5" />
+
+            <!-- Plus node -->
+            <circle cx="792" cy="110" r="14" fill="var(--card)" stroke="var(--chart-2)" stroke-width="1.8" />
+            <text x="792" y="115" text-anchor="middle" font-size="16" font-weight="700" fill="var(--chart-2)">+</text>
+            <line x1="806" y1="110" x2="824" y2="110" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+            <text x="842" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="var(--foreground)">d̂</text>
+
+            <!-- Skip concat from ResBlock4 to Fuse -->
+            <path d="M 407 148 L 407 174 L 724 174 L 724 146" fill="none" stroke="var(--muted-foreground)" stroke-width="1.3" marker-end="url(#arr)" />
+            <text x="565" y="169" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">局部多尺度特征 h (24ch) 与 BiGRU (48ch) 拼接 → 72ch</text>
+
+            <!-- Diagnostic comparison box -->
+            <rect x="14" y="196" width="834" height="86" rx="7" fill="var(--card)" stroke="var(--warning)" stroke-width="1.4" />
+            <text x="28" y="217" font-size="12" font-weight="700" fill="var(--warning)">为什么建它？+ 事后排查出的惊人真相：</text>
+            <text x="28" y="237" font-size="12" fill="var(--foreground)">• 专门用来拆解“2D 比原文 1D LSTM 好，究竟是横向信息的功劳，还是残差+BiGRU+时间坐标架构更强的功劳？”</text>
+            <text x="28" y="256" font-size="12" fill="var(--foreground)">• 冻结 v2 加了逐像素 ChannelLayerNorm1D 后卡在 6.11 dB；事后仅把 LN 换回 Identity（保留 100% 块宽不变性）：</text>
+            <text x="28" y="274" font-size="12" font-weight="600" fill="var(--chart-2)">  15 dB 飙至 12.20 dB（断层 11.83）、5 dB 达 8.08 dB（断层 8.24）——纯 1D 就击败全部同 T 权经典含 Oracle！</text>
+          </svg>`,
+        caption: "<strong>对比原文的改变</strong>：同样是严格 1D 逐道无横向，但把原文单向滑窗 LSTM 换成了 <strong>时间坐标 t_coord + 多尺度垂向膨胀 ResNet + 双向 BiGRU + 残差直连 (D+Δ)</strong>，且参数量（27.2k）比原文 LSTM（29.8k）还略少。"
+      },
+
+      structnet: {
+        svg: `
+          <svg viewBox="0 0 860 295" class="w-full min-w-[680px] h-auto block">
+            ${ARROW_DEF}
+            <text x="12" y="20" font-size="13" font-weight="700" fill="var(--chart-3)">③ 2D 膨胀卷积结构网：PCDL2DStructNet v1/v2（66,409 参数；IsoSmooth 无 p,c 为 65,689）</text>
+
+            <!-- Residual skip arc -->
+            <path d="M 80 74 L 80 40 L 792 40 L 792 74" fill="none" stroke="var(--chart-3)" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arr)" />
+            <text x="436" y="34" text-anchor="middle" font-size="12" font-weight="600" fill="var(--chart-3)">残差直连：输出 d̂ = D_obs + Δ（完整 2D 剖面 (T, X) 联合前向）</text>
+
+            ${box(14, 76, 134, 68, "4通道 2D 剖面", "[D_obs, p/3, c, t]\n(1, 4, T, X)", "var(--chart-3)")}
+            <line x1="148" y1="110" x2="170" y2="110" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+
+            ${box(174, 76, 122, 68, "2D Stem", "Conv2d 5×3\n4→24 + Norm", "var(--card-border)")}
+            <line x1="296" y1="110" x2="318" y2="110" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+
+            ${box(322, 70, 192, 80, "4× 2D 膨胀 ResBlock", "d=(1,1)(2,2)(4,2)(2,4)\n横向感受野约 ±10 道", "var(--chart-3)")}
+            <line x1="514" y1="110" x2="536" y2="110" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+
+            ${box(540, 76, 114, 68, "垂向 BiGRU", "逐列沿 T 递推\n24→48ch", "var(--chart-1)")}
+            <line x1="654" y1="110" x2="674" y2="110" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+
+            ${box(678, 76, 92, 68, "2D Fuse", "Conv2d 3×3\n72→24→1", "var(--card-border)")}
+            <circle cx="792" cy="110" r="14" fill="var(--card)" stroke="var(--chart-3)" stroke-width="1.8" />
+            <text x="792" y="115" text-anchor="middle" font-size="16" font-weight="700" fill="var(--chart-3)">+</text>
+            <line x1="806" y1="110" x2="824" y2="110" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+            <text x="842" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="var(--foreground)">d̂</text>
+
+            <!-- Skip concat -->
+            <path d="M 418 150 L 418 174 L 724 174 L 724 148" fill="none" stroke="var(--muted-foreground)" stroke-width="1.3" marker-end="url(#arr)" />
+            <text x="571" y="169" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">2D 空间特征 h (24ch) + 垂向 BiGRU (48ch) 拼接</text>
+
+            <!-- v1 vs v2 flaw box -->
+            <rect x="14" y="196" width="834" height="86" rx="7" fill="var(--card)" stroke="var(--warning)" stroke-width="1.4" />
+            <text x="28" y="217" font-size="12" font-weight="700" fill="var(--warning)">结构本质局限（为何不如预期 & v1 vs v2 归一化踩坑）：</text>
+            <text x="28" y="236" font-size="12" fill="var(--foreground)">• 横向混合依赖普通矩形 3×3 膨胀卷积，只是把倾角 p、相干度 c 当“输入通道”拼进去——在陡倾/断层处仍会横向串扰。</text>
+            <text x="28" y="255" font-size="12" fill="var(--foreground)">• v1 用 GroupNorm(4,24)：训练用 128 道分块、推理用 700 道全剖面，存在归一化统计域偏移；</text>
+            <text x="28" y="274" font-size="12" fill="var(--foreground)">• v2 改逐像素 ChannelLayerNorm2D：彻底消除了块宽偏移，却把深浅振幅包络抹平，导致 15 dB 从 v1 的 10.22 暴跌到 5.09 dB。</text>
+          </svg>`,
+        caption: "<strong>怎么用横向信息</strong>：输入侧把观测剖面结构张量估出的局部倾角 <code>p</code> 和相干度 <code>c</code> 作为额外通道输入 2D 膨胀卷积（感受野约 ±10 道），输出侧配合 <code>c²</code> 加权的沿倾角 Charbonnier 横向连续性损失。"
+      },
+
+      dipwarp: {
+        svg: `
+          <svg viewBox="0 0 860 310" class="w-full min-w-[680px] h-auto block">
+            ${ARROW_DEF}
+            <text x="12" y="19" font-size="13" font-weight="700" fill="var(--chart-4)">④ v2 核心创新网：PCDL2DDipWarpNet（39,289 参数）与内部 DipWarpedGatedBlock</text>
+
+            <!-- Top macro pipeline -->
+            ${box(14, 32, 108, 44, "[D_obs, t]", "(1, 2, T, X)", "var(--chart-2)")}
+            <line x1="122" y1="54" x2="144" y2="54" stroke="var(--muted-foreground)" stroke-width="1.4" marker-end="url(#arr)" />
+            ${box(148, 32, 118, 44, "纯垂向 Stem", "Conv2d 5×1", "var(--card-border)")}
+            <line x1="266" y1="54" x2="288" y2="54" stroke="var(--muted-foreground)" stroke-width="1.4" marker-end="url(#arr)" />
+            ${box(292, 28, 224, 52, "4× DipWarpedGatedBlock", "d_t ∈ {1,2,4,2} | 接收外部 p, c", "var(--chart-4)")}
+            <line x1="516" y1="54" x2="538" y2="54" stroke="var(--muted-foreground)" stroke-width="1.4" marker-end="url(#arr)" />
+            ${box(542, 32, 108, 44, "垂向 BiGRU", "24→48ch", "var(--chart-1)")}
+            <line x1="650" y1="54" x2="672" y2="54" stroke="var(--muted-foreground)" stroke-width="1.4" marker-end="url(#arr)" />
+            ${box(676, 32, 170, 44, "纯垂向 Fuse (3×1) + D_obs", "输出 d̂ = D_obs + Δ", "var(--chart-2)")}
+
+            <!-- Zoom callout lines -->
+            <line x1="330" y1="80" x2="36" y2="104" stroke="var(--chart-4)" stroke-width="1.1" stroke-dasharray="3 3" />
+            <line x1="480" y1="80" x2="824" y2="104" stroke="var(--chart-4)" stroke-width="1.1" stroke-dasharray="3 3" />
+
+            <!-- Detailed DipWarpedGatedBlock Container -->
+            <rect x="14" y="104" width="832" height="196" rx="8" fill="var(--card)" stroke="var(--chart-4)" stroke-width="1.6" />
+            <text x="28" y="124" font-size="12" font-weight="700" fill="var(--chart-4)">内部展开：单个 DipWarpedGatedBlock（只有这里发生横向混合，Stem/Fuse 均为 k_x=1 零串扰）</text>
+
+            <!-- Main vertical path (top of block) -->
+            ${box(28, 140, 126, 50, "纯垂向膨胀卷积", "Conv2d (3×1) → h", "var(--chart-2)")}
+            <line x1="154" y1="165" x2="562" y2="165" stroke="var(--chart-2)" stroke-width="1.6" marker-end="url(#arr-s)" />
+            <text x="360" y="157" text-anchor="middle" font-size="12" fill="var(--chart-2)">纯 1D 垂向主干 h（始终畅通）</text>
+
+            <!-- Branch down to explicit dip warping -->
+            <line x1="176" y1="165" x2="176" y2="238" stroke="var(--chart-4)" stroke-width="1.4" />
+            <line x1="176" y1="238" x2="196" y2="238" stroke="var(--chart-4)" stroke-width="1.4" marker-end="url(#arr)" />
+
+            ${box(200, 206, 204, 66, "显式 5 道倾角插值对齐", "按 t+dx·p 采 x±1, x±2 邻道\n算差分 d_near, d_far", "var(--chart-4)")}
+            <line x1="404" y1="226" x2="430" y2="226" stroke="var(--muted-foreground)" stroke-width="1.4" marker-end="url(#arr)" />
+            <line x1="404" y1="256" x2="430" y2="256" stroke="var(--warning)" stroke-width="1.4" marker-end="url(#arr-w)" />
+
+            ${box(434, 198, 114, 38, "1×1 MLP 投影", "lat_delta (C)", "var(--card-border)")}
+            ${box(434, 244, 180, 46, "硬相干平方门控 gate", "c²·σ(Conv[h,|d|,c])", "var(--warning)")}
+
+            <!-- Multiply gate * lat_delta -->
+            <circle cx="578" cy="217" r="13" fill="var(--card)" stroke="var(--warning)" stroke-width="1.6" />
+            <text x="578" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="var(--warning)">×</text>
+            <line x1="548" y1="217" x2="564" y2="217" stroke="var(--muted-foreground)" stroke-width="1.4" />
+            <line x1="578" y1="244" x2="578" y2="231" stroke="var(--warning)" stroke-width="1.4" />
+
+            <!-- Add to h -->
+            <circle cx="578" cy="165" r="13" fill="var(--card)" stroke="var(--chart-4)" stroke-width="1.6" />
+            <text x="578" y="170" text-anchor="middle" font-size="15" font-weight="700" fill="var(--chart-4)">+</text>
+            <line x1="578" y1="204" x2="578" y2="179" stroke="var(--chart-4)" stroke-width="1.4" />
+
+            <line x1="591" y1="165" x2="622" y2="165" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+            ${box(626, 140, 132, 50, "垂向 Conv2d (3×1)", "+ 残差 x + h_out", "var(--chart-2)")}
+            <line x1="758" y1="165" x2="796" y2="165" stroke="var(--muted-foreground)" stroke-width="1.5" marker-end="url(#arr)" />
+            <text x="816" y="169" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">输出</text>
+
+            <!-- Fault safety callout -->
+            <text x="626" y="224" font-size="12" font-weight="700" fill="var(--warning)">断层安全数学保证：</text>
+            <text x="626" y="244" font-size="12" fill="var(--foreground)">当断层处 c = 0 时，gate ≡ 0，</text>
+            <text x="626" y="262" font-size="12" fill="var(--foreground)">邻道贡献严格为 0（单测 &lt;1e-6）。</text>
+            <text x="626" y="280" font-size="12" fill="var(--muted-foreground)">瓶颈：强噪下观测估出的 c 仍难全清零。</text>
+          </svg>`,
+        caption: "<strong>实事求是评价</strong>：相比普通 2D 卷积 <code>StructNet</code>，显式倾角对齐+相干门控确实稳定压制了跨断层糊化（V4 PASS，断层核区 3 种子稳赢各向同性平滑 <code>+0.96/+1.06 dB</code>）；但去掉 CLN 后它在 15 dB 仍落后严格 1D（<code>-0.67~-1.27 dB</code>），仅在 5 dB 平缓连续层位有 <code>+2.5~+2.9 dB</code> 净收益。"
+      }
+    };
+
+    const stage = document.getElementById("stage");
+    const caption = document.getElementById("caption");
+    const btns = Array.from(document.querySelectorAll(".tab-btn"));
+
+    function render(key) {
+      const v = VIEWS[key];
+      stage.innerHTML = v.svg;
+      caption.innerHTML = v.caption;
+      btns.forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === key)));
+    }
+
+    btns.forEach(b => b.addEventListener("click", () => render(b.dataset.tab)));
+    render("overview");
+  </script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.2.0, pluggy-1.7.0 -- D:\tmp_pcdl_ac_venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\qq175\Downloads\研究
+collecting ... collected 9 items
+
+pcdl_ac_lateral_20261224/tests/test_physics_and_wiring.py::test_attenuation_operator_identity_at_inf_q PASSED [ 11%]
+pcdl_ac_lateral_20261224/tests/test_physics_and_wiring.py::test_attenuation_operator_matches_explicit_complex_re_AB PASSED [ 22%]
+pcdl_ac_lateral_20261224/tests/test_physics_and_wiring.py::test_causal_dispersion_and_amplitude_decay PASSED [ 33%]
+pcdl_ac_lateral_20261224/tests/test_physics_and_wiring.py::test_layered_q_matches_constant_q PASSED [ 44%]
+pcdl_ac_lateral_20261224/tests/test_physics_and_wiring.py::test_acs_recovers_noiseless_signal_partially PASSED [ 55%]
+pcdl_ac_lateral_20261224/tests/test_physics_and_wiring.py::test_aci_2d_exact_matches_direct_dense_system PASSED [ 66%]
+pcdl_ac_lateral_20261224/tests/test_physics_and_wiring.py::test_structure_tensor_recovers_synthetic_dip PASSED [ 77%]
+pcdl_ac_lateral_20261224/tests/test_physics_and_wiring.py::test_autograd_finite_difference_physics_and_dip_loss PASSED [ 88%]
+pcdl_ac_lateral_20261224/tests/test_physics_and_wiring.py::test_lateral_models_wiring_and_spatial_sensitivity PASSED [100%]
+
+============================== 9 passed in 4.48s ==============================

@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.2.0, pluggy-1.7.0 -- D:\tmp_pcdl_ac_venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\qq175\Downloads\研究
+collecting ... collected 5 items
+
+pcdl_ac_large_scale_20261225/tests/test_large_scale_integrity.py::test_vectorized_x3_exact_equivalence PASSED [ 20%]
+pcdl_ac_large_scale_20261225/tests/test_large_scale_integrity.py::test_t4_saferho_lower_bound_and_depth_k PASSED [ 40%]
+pcdl_ac_large_scale_20261225/tests/test_large_scale_integrity.py::test_zero_inverse_crime_gsls_operator_distinct_from_wang PASSED [ 60%]
+pcdl_ac_large_scale_20261225/tests/test_large_scale_integrity.py::test_marmousi2_split_zero_overlap_and_zero_shot PASSED [ 80%]
+pcdl_ac_large_scale_20261225/tests/test_large_scale_integrity.py::test_volve_10well_authentic_curtains_and_fmax_cap_and_folds PASSED [100%]
+
+============================== 5 passed in 8.59s ==============================

@@ -1,0 +1,14 @@
+{
+  "PLAN_ZH.md": "11313333b4986411e48643f85b4cda0648a15a442d29432f4c0ad53eadbdfa0e",
+  "scripts/physics_ops.py": "6a1b00cf1bd13b3fd74683a408850c9a7649e53de9b5ea2e8caa93556e612b6e",
+  "scripts/baselines.py": "395621f3d1e4b25d3fea42e2dbca30cb984667da0182940da11fb357edb3c160",
+  "scripts/datasets.py": "d74db814ce87769ba88dd325145769377f5d9628f3d21d61b92e0fba834ac7c8",
+  "scripts/models.py": "cbe7e32b32759b33b3354b708d7ab19665bd4538d1353d298d958e3cbe4d0bc2",
+  "scripts/metrics.py": "a2e7058b98515984617799073f12ac0701d1cefb65d47c63196240915518909e",
+  "scripts/trainers.py": "b016a143188564c09493a58555d8026bfbbc3a4fa4c528d53535f1935e4bd355",
+  "scripts/run_e1_sparse_1d.py": "9d610c1956e91f1745b83dfb1991345dad7afe84f3189561e7bbc8b68f9c8f22",
+  "scripts/run_e2_marmousi_lateral.py": "717971bcf89b6c8fdc5525fb45be18732335e6af50b1e6c884398bc956b075bc",
+  "scripts/run_e3_stress_and_ablations.py": "0dfa026624cbfe6f853dd2c82a751d1c05a914928899597cd3dfab396785ad40",
+  "scripts/run_e4_volve_field.py": "13b0aeb2ca0b0bc700415eeb21794b98b34a8d5d80cac1d14d895fdbf8c565ce",
+  "tests/test_physics_and_wiring.py": "b4e1ce974afd2167fed75a7b36c94a77f8342cf6cae92a76a529c985f872c007"
+}

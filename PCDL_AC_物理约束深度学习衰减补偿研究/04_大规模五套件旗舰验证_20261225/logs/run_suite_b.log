@@ -1,0 +1,32 @@
+[Suite B] Loading all 10 real Volve well curtains on cuda...
+[Suite B1] 1/10 F-1     (f_dom=25.9, f_max=58.0Hz) | Uncomp=0.096(L0=+0.091) | ACI2D=0.452(oob=0.27x) | T4_X3_0lat=0.462(L0=+0.461,oob=0.35x) | T4_X1_lat=0.448(oob=0.60x)
+[Suite B1] 2/10 F-1_A   (f_dom=25.8, f_max=58.0Hz) | Uncomp=0.219(L0=+0.182) | ACI2D=0.509(oob=0.23x) | T4_X3_0lat=0.506(L0=+0.481,oob=0.33x) | T4_X1_lat=0.504(oob=0.53x)
+[Suite B1] 3/10 F-4     (f_dom=25.0, f_max=58.0Hz) | Uncomp=0.339(L0=+0.078) | ACI2D=0.668(oob=0.29x) | T4_X3_0lat=0.663(L0=-0.017,oob=0.29x) | T4_X1_lat=0.639(oob=0.59x)
+[Suite B1] 4/10 F-5     (f_dom=25.1, f_max=58.0Hz) | Uncomp=0.273(L0=+0.098) | ACI2D=0.489(oob=0.24x) | T4_X3_0lat=0.453(L0=+0.004,oob=0.30x) | T4_X1_lat=0.443(oob=0.34x)
+[Suite B1] 5/10 F-11_A  (f_dom=24.9, f_max=58.0Hz) | Uncomp=0.261(L0=+0.240) | ACI2D=0.537(oob=0.26x) | T4_X3_0lat=0.540(L0=+0.430,oob=0.31x) | T4_X1_lat=0.508(oob=0.49x)
+[Suite B1] 6/10 F-11_T2 (f_dom=24.5, f_max=58.0Hz) | Uncomp=0.178(L0=+0.165) | ACI2D=0.317(oob=0.24x) | T4_X3_0lat=0.329(L0=+0.258,oob=0.50x) | T4_X1_lat=0.333(oob=0.20x)
+[Suite B1] 7/10 F-12    (f_dom=24.9, f_max=58.0Hz) | Uncomp=0.235(L0=+0.101) | ACI2D=0.428(oob=0.21x) | T4_X3_0lat=0.432(L0=-0.070,oob=0.39x) | T4_X1_lat=0.384(oob=0.57x)
+[Suite B1] 8/10 F-14    (f_dom=24.4, f_max=58.0Hz) | Uncomp=0.206(L0=+0.028) | ACI2D=0.172(oob=0.25x) | T4_X3_0lat=0.138(L0=-0.131,oob=0.62x) | T4_X1_lat=0.150(oob=0.25x)
+[Suite B1] 9/10 F-15    (f_dom=25.8, f_max=58.0Hz) | Uncomp=0.129(L0=-0.177) | ACI2D=0.121(oob=0.27x) | T4_X3_0lat=0.140(L0=-0.060,oob=0.34x) | T4_X1_lat=0.117(oob=0.15x)
+[Suite B1] 10/10 F-15_A  (f_dom=25.5, f_max=58.0Hz) | Uncomp=0.240(L0=+0.183) | ACI2D=0.334(oob=0.20x) | T4_X3_0lat=0.356(L0=+0.281,oob=0.65x) | T4_X1_lat=0.336(oob=0.20x)
+[Suite B2] T1_OrigLSTM_SS   | 10-well blind mean max_r=0.3533 L0=+0.1613 oob=1.12x
+[Suite B2] T4_X0_1D_SS      | 10-well blind mean max_r=0.4069 L0=+0.1629 oob=0.09x
+[Suite B2] T4_X3_0lat_SS    | 10-well blind mean max_r=0.4081 L0=+0.1628 oob=0.09x
+[Suite B2] T4_X1_lat_SS     | 10-well blind mean max_r=0.4076 L0=+0.1661 oob=0.21x
+[Suite B2] T4_X3_lat_SS     | 10-well blind mean max_r=0.4002 L0=+0.1627 oob=0.09x
+python.exe : c:\Users\qq175\Downloads\研究\pcdl_ac_large_scale_20261225\scripts\run_suite_b_volve10.py:110: RuntimeWarnin
+g: Mean of empty slice
+At line:1 char:299
++ ... EXITCODE }; & "D:\tmp_pcdl_ac_venv\Scripts\python.exe" -u "c:\Users\q ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (c:\Users\qq175\... of empty slice:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  "mean_deep_centroid_hz": float(np.nanmean(cents)),
+c:\Users\qq175\Downloads\研究\pcdl_ac_large_scale_20261225\scripts\run_suite_b_volve10.py:111: RuntimeWarning: Mean of em
+pty slice
+  "mean_deep_slope_db_hz": float(np.nanmean(slopes)),
+c:\Users\qq175\Downloads\研究\pcdl_ac_large_scale_20261225\scripts\run_suite_b_volve10.py:112: RuntimeWarning: Mean of em
+pty slice
+  "mean_lat_coh_deep": float(np.nanmean(cohs)),
+[Suite B] COMPLETE in 894.82 s -> C:\Users\qq175\Downloads\研究\pcdl_ac_large_scale_20261225\results\suite_b_volve10.json

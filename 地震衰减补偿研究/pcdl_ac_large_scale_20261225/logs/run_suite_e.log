@@ -1,0 +1,55 @@
+[Suite E1] snr_15dB T4_X3_0lat K=1 | snr_blind=10.40 fault=10.17 params=3203 infer=55.3ms
+[Suite E1] snr_15dB T4_X1_lat  K=1 | snr_blind=10.65 fault=10.24 params=6867 infer=19.5ms
+[Suite E1] snr_15dB T4_X3_0lat K=2 | snr_blind=12.24 fault=12.32 params=6406 infer=100.2ms
+[Suite E1] snr_15dB T4_X1_lat  K=2 | snr_blind=12.25 fault=12.28 params=13734 infer=30.1ms
+[Suite E1] snr_15dB T4_X3_0lat K=4 | snr_blind=12.52 fault=12.72 params=12812 infer=186.0ms
+[Suite E1] snr_15dB T4_X1_lat  K=4 | snr_blind=13.70 fault=13.98 params=27468 infer=51.4ms
+[Suite E1] snr_15dB T4_X3_0lat K=6 | snr_blind=13.29 fault=13.70 params=19218 infer=287.5ms
+[Suite E1] snr_15dB T4_X1_lat  K=6 | snr_blind=13.76 fault=13.93 params=41202 infer=74.9ms
+[Suite E1] snr_15dB T4_X3_0lat K=8 | snr_blind=12.82 fault=13.41 params=25624 infer=373.7ms
+[Suite E1] snr_15dB T4_X1_lat  K=8 | snr_blind=14.05 fault=14.24 params=54936 infer=93.7ms
+[Suite E2] snr_15dB T4_X1 lam/sig=0.00 | snr_blind=12.52 fault=12.61 gentle=13.77 coh=0.706
+[Suite E2] snr_15dB T4_X3 lam/sig=0.00 | snr_blind=12.56 fault=12.76 gentle=13.90 coh=0.715
+[Suite E2] snr_15dB T4_X1 lam/sig=0.05 | snr_blind=13.07 fault=13.27 gentle=14.12 coh=0.712
+[Suite E2] snr_15dB T4_X3 lam/sig=0.05 | snr_blind=12.72 fault=12.93 gentle=14.15 coh=0.716
+[Suite E2] snr_15dB T4_X1 lam/sig=0.10 | snr_blind=13.52 fault=13.70 gentle=14.77 coh=0.721
+[Suite E2] snr_15dB T4_X3 lam/sig=0.10 | snr_blind=12.76 fault=13.02 gentle=14.03 coh=0.719
+[Suite E2] snr_15dB T4_X1 lam/sig=0.20 | snr_blind=13.69 fault=13.94 gentle=15.03 coh=0.730
+[Suite E2] snr_15dB T4_X3 lam/sig=0.20 | snr_blind=13.02 fault=13.36 gentle=14.34 coh=0.726
+[Suite E2] snr_15dB T4_X1 lam/sig=0.40 | snr_blind=12.63 fault=12.78 gentle=14.34 coh=0.743
+[Suite E2] snr_15dB T4_X3 lam/sig=0.40 | snr_blind=12.12 fault=12.29 gentle=13.82 coh=0.743
+[Suite E2] snr_15dB T4_X1 lam/sig=0.80 | snr_blind=10.96 fault=10.80 gentle=13.33 coh=0.764
+[Suite E2] snr_15dB T4_X3 lam/sig=0.80 | snr_blind=10.67 fault=10.53 gentle=13.15 coh=0.764
+[Suite E1] snr_5dB T4_X3_0lat K=1 | snr_blind=7.63 fault=7.53 params=3203 infer=53.6ms
+[Suite E1] snr_5dB T4_X1_lat  K=1 | snr_blind=7.92 fault=7.51 params=6867 infer=20.0ms
+[Suite E1] snr_5dB T4_X3_0lat K=2 | snr_blind=8.22 fault=8.18 params=6406 infer=96.7ms
+[Suite E1] snr_5dB T4_X1_lat  K=2 | snr_blind=9.24 fault=9.09 params=13734 infer=32.2ms
+[Suite E1] snr_5dB T4_X3_0lat K=4 | snr_blind=9.13 fault=9.60 params=12812 infer=194.9ms
+[Suite E1] snr_5dB T4_X1_lat  K=4 | snr_blind=10.03 fault=10.20 params=27468 infer=55.2ms
+[Suite E1] snr_5dB T4_X3_0lat K=6 | snr_blind=9.30 fault=10.14 params=19218 infer=268.9ms
+[Suite E1] snr_5dB T4_X1_lat  K=6 | snr_blind=10.23 fault=10.50 params=41202 infer=79.4ms
+[Suite E1] snr_5dB T4_X3_0lat K=8 | snr_blind=9.23 fault=10.40 params=25624 infer=389.1ms
+[Suite E1] snr_5dB T4_X1_lat  K=8 | snr_blind=10.68 fault=11.15 params=54936 infer=99.3ms
+[Suite E2] snr_5dB T4_X1 lam/sig=0.00 | snr_blind=9.05 fault=9.57 gentle=8.57 coh=0.631
+[Suite E2] snr_5dB T4_X3 lam/sig=0.00 | snr_blind=9.08 fault=9.51 gentle=8.84 coh=0.668
+[Suite E2] snr_5dB T4_X1 lam/sig=0.05 | snr_blind=9.77 fault=10.16 gentle=9.51 coh=0.685
+[Suite E2] snr_5dB T4_X3 lam/sig=0.05 | snr_blind=9.23 fault=9.54 gentle=9.28 coh=0.686
+[Suite E2] snr_5dB T4_X1 lam/sig=0.10 | snr_blind=9.80 fault=9.94 gentle=10.14 coh=0.720
+[Suite E2] snr_5dB T4_X3 lam/sig=0.10 | snr_blind=9.23 fault=9.35 gentle=9.63 coh=0.701
+[Suite E2] snr_5dB T4_X1 lam/sig=0.20 | snr_blind=10.07 fault=10.23 gentle=10.76 coh=0.738
+[Suite E2] snr_5dB T4_X3 lam/sig=0.20 | snr_blind=9.67 fault=9.67 gentle=10.58 coh=0.737
+[Suite E2] snr_5dB T4_X1 lam/sig=0.40 | snr_blind=9.34 fault=9.12 gentle=11.00 coh=0.769
+[Suite E2] snr_5dB T4_X3 lam/sig=0.40 | snr_blind=8.86 fault=8.55 gentle=10.87 coh=0.769
+[Suite E2] snr_5dB T4_X1 lam/sig=0.80 | snr_blind=7.67 fault=6.97 gentle=10.55 coh=0.805
+[Suite E2] snr_5dB T4_X3 lam/sig=0.80 | snr_blind=7.30 fault=6.56 gentle=10.44 coh=0.804
+[Suite E3] noisefree Q=400 | Uncomp=11.55 ACS=46.65 ACI1D=97.68 T1_LSTM=34.39 T4_X0=58.07
+[Suite E3] noisefree Q=200 | Uncomp= 6.50 ACS=37.19 ACI1D=95.00 T1_LSTM=42.99 T4_X0=55.35
+[Suite E3] noisefree Q=100 | Uncomp= 2.44 ACS=25.11 ACI1D=86.11 T1_LSTM=37.79 T4_X0=52.23
+[Suite E3] noisefree Q= 50 | Uncomp= 0.21 ACS=12.33 ACI1D=66.16 T1_LSTM=30.34 T4_X0=43.33
+[Suite E3] noisefree Q= 25 | Uncomp=-0.11 ACS= 4.98 ACI1D=24.45 T1_LSTM=10.00 T4_X0=16.45
+[Suite E3] snr_15dB  Q=400 | Uncomp=10.29 ACS= 8.23 ACI1D=12.76 T1_LSTM=22.51 T4_X0=21.00
+[Suite E3] snr_15dB  Q=200 | Uncomp= 6.13 ACS= 8.96 ACI1D=13.56 T1_LSTM=23.55 T4_X0=18.57
+[Suite E3] snr_15dB  Q=100 | Uncomp= 2.33 ACS=10.86 ACI1D=14.23 T1_LSTM=22.76 T4_X0=17.19
+[Suite E3] snr_15dB  Q= 50 | Uncomp= 0.20 ACS=10.53 ACI1D=12.66 T1_LSTM=21.56 T4_X0=15.73
+[Suite E3] snr_15dB  Q= 25 | Uncomp=-0.11 ACS= 4.81 ACI1D= 6.90 T1_LSTM= 6.93 T4_X0= 8.20
+[Suite E] COMPLETE in 4412.12 s -> C:\Users\qq175\Downloads\研究\pcdl_ac_large_scale_20261225\results\suite_e_ablations.json

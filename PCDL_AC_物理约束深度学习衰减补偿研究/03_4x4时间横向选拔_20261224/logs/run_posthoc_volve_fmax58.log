@@ -1,0 +1,22 @@
+[POSTHOC VOLVE] f_ref=24.35Hz, f_max_fixed=58.0Hz (was 112.5Hz in frozen run)
+  [16-screen] T1_OrigLSTM__X0_None_1D            | L0=+0.3205 (+0ms) | fc_d=20.94Hz | OOB=0.77x
+  [16-screen] T1_OrigLSTM__X1_CNN_NoLN           | L0=+0.3327 (+0ms) | fc_d=20.87Hz | OOB=0.51x
+  [16-screen] T1_OrigLSTM__X2_Bilateral          | L0=+0.3147 (+0ms) | fc_d=20.59Hz | OOB=0.80x
+  [16-screen] T1_OrigLSTM__X3_LocalAttn          | L0=+0.3232 (+0ms) | fc_d=20.55Hz | OOB=0.74x
+  [16-screen] T2_ResBiGRU_NoLN__X0_None_1D       | L0=+0.3204 (+0ms) | fc_d=20.56Hz | OOB=0.65x
+  [16-screen] T2_ResBiGRU_NoLN__X1_CNN_NoLN      | L0=+0.3219 (+0ms) | fc_d=20.71Hz | OOB=0.41x
+  [16-screen] T2_ResBiGRU_NoLN__X2_Bilateral     | L0=+0.3232 (+0ms) | fc_d=20.66Hz | OOB=0.55x
+  [16-screen] T2_ResBiGRU_NoLN__X3_LocalAttn     | L0=+0.3149 (+0ms) | fc_d=20.60Hz | OOB=0.49x
+  [16-screen] T3_TCN_FiLM_NoLN__X0_None_1D       | L0=+0.3108 (+0ms) | fc_d=20.42Hz | OOB=0.60x
+  [16-screen] T3_TCN_FiLM_NoLN__X1_CNN_NoLN      | L0=+0.3199 (+0ms) | fc_d=20.57Hz | OOB=0.50x
+  [16-screen] T3_TCN_FiLM_NoLN__X2_Bilateral     | L0=+0.3216 (+0ms) | fc_d=20.33Hz | OOB=0.51x
+  [16-screen] T3_TCN_FiLM_NoLN__X3_LocalAttn     | L0=+0.3144 (+0ms) | fc_d=20.33Hz | OOB=0.52x
+  [16-screen] T4_UnrolledProx__X0_None_1D        | L0=+0.3189 (+0ms) | fc_d=21.19Hz | OOB=1.12x
+  [16-screen] T4_UnrolledProx__X1_CNN_NoLN       | L0=+0.3234 (+0ms) | fc_d=20.71Hz | OOB=0.82x
+  [16-screen] T4_UnrolledProx__X2_Bilateral      | L0=+0.3201 (+0ms) | fc_d=21.13Hz | OOB=1.31x
+  [16-screen] T4_UnrolledProx__X3_LocalAttn      | L0=+0.3181 (+0ms) | fc_d=20.95Hz | OOB=1.08x
+  [T4 3-seed] T4_UnrolledProx__X0_None_1D        | L0=+0.3238±0.0014 (+0.0ms) | fc_d=21.07Hz | OOB=1.44±0.59x
+  [T4 3-seed] T4_UnrolledProx__X1_CNN_NoLN       | L0=+0.3258±0.0022 (+0.0ms) | fc_d=20.68Hz | OOB=1.02±0.26x
+  [T4 3-seed] T4_UnrolledProx__X2_Bilateral      | L0=+0.3237±0.0031 (+0.0ms) | fc_d=20.95Hz | OOB=1.32±0.17x
+  [T4 3-seed] T4_UnrolledProx__X3_LocalAttn      | L0=+0.3249±0.0023 (+0.0ms) | fc_d=21.02Hz | OOB=1.15±0.37x
+[POSTHOC VOLVE] Saved results/posthoc_volve_fmax58.json in 280.0s
