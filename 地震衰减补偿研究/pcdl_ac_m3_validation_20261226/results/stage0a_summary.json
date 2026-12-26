@@ -1,0 +1,401 @@
+{
+  "seed": 49001,
+  "pair_scores": [
+    {
+      "x_key": "X0_None_1D",
+      "lam_lat_mode": "floor",
+      "blind_M0_3c": [
+        9.6133,
+        13.0796,
+        6.5293
+      ],
+      "blind_C_3c": [
+        9.777,
+        13.3367,
+        6.5953
+      ],
+      "fault_M0_3c": [
+        9.1654,
+        12.1559,
+        5.4913
+      ],
+      "fault_C_3c": [
+        9.2607,
+        12.3416,
+        5.5083
+      ],
+      "mean_blind_C": 9.903,
+      "mean_delta_blind": 0.1623,
+      "delta_5dB_blind": 0.1637,
+      "delta_5dB_fault": 0.0953,
+      "delta_Q25_blind": 0.066,
+      "Q25_blind_C": 6.5953,
+      "ep50_delta_5dB_blind": 0.1162
+    },
+    {
+      "x_key": "X0_None_1D",
+      "lam_lat_mode": "nofloor",
+      "blind_M0_3c": [
+        9.6133,
+        13.096,
+        6.5068
+      ],
+      "blind_C_3c": [
+        9.5014,
+        13.4331,
+        6.6332
+      ],
+      "fault_M0_3c": [
+        9.1654,
+        12.2084,
+        5.4745
+      ],
+      "fault_C_3c": [
+        8.9234,
+        12.4391,
+        5.5441
+      ],
+      "mean_blind_C": 9.8559,
+      "mean_delta_blind": 0.1172,
+      "delta_5dB_blind": -0.1119,
+      "delta_5dB_fault": -0.242,
+      "delta_Q25_blind": 0.1264,
+      "Q25_blind_C": 6.6332,
+      "ep50_delta_5dB_blind": 0.0514
+    },
+    {
+      "x_key": "X0_None_1D",
+      "lam_lat_mode": "zero",
+      "blind_M0_3c": [
+        9.4404,
+        13.6236,
+        7.6214
+      ],
+      "blind_C_3c": [
+        9.6176,
+        13.5104,
+        7.7462
+      ],
+      "fault_M0_3c": [
+        9.1624,
+        12.6654,
+        6.3833
+      ],
+      "fault_C_3c": [
+        9.2728,
+        12.4562,
+        6.4788
+      ],
+      "mean_blind_C": 10.2914,
+      "mean_delta_blind": 0.0629,
+      "delta_5dB_blind": 0.1772,
+      "delta_5dB_fault": 0.1104,
+      "delta_Q25_blind": 0.1248,
+      "Q25_blind_C": 7.7462,
+      "ep50_delta_5dB_blind": 0.2457
+    },
+    {
+      "x_key": "X1_CNN_NoLN",
+      "lam_lat_mode": "floor",
+      "blind_M0_3c": [
+        10.601,
+        14.5265,
+        7.4577
+      ],
+      "blind_C_3c": [
+        9.8848,
+        14.4006,
+        7.496
+      ],
+      "fault_M0_3c": [
+        9.8465,
+        13.4132,
+        6.0279
+      ],
+      "fault_C_3c": [
+        8.8878,
+        13.2599,
+        6.0478
+      ],
+      "mean_blind_C": 10.5938,
+      "mean_delta_blind": -0.2679,
+      "delta_5dB_blind": -0.7162,
+      "delta_5dB_fault": -0.9587,
+      "delta_Q25_blind": 0.0383,
+      "Q25_blind_C": 7.496,
+      "ep50_delta_5dB_blind": 0.056
+    },
+    {
+      "x_key": "X1_CNN_NoLN",
+      "lam_lat_mode": "nofloor",
+      "blind_M0_3c": [
+        10.4058,
+        14.5686,
+        7.4597
+      ],
+      "blind_C_3c": [
+        10.1273,
+        14.5048,
+        7.5055
+      ],
+      "fault_M0_3c": [
+        9.6858,
+        13.4192,
+        6.0421
+      ],
+      "fault_C_3c": [
+        9.2045,
+        13.335,
+        6.0822
+      ],
+      "mean_blind_C": 10.7125,
+      "mean_delta_blind": -0.0989,
+      "delta_5dB_blind": -0.2785,
+      "delta_5dB_fault": -0.4813,
+      "delta_Q25_blind": 0.0458,
+      "Q25_blind_C": 7.5055,
+      "ep50_delta_5dB_blind": 0.0394
+    },
+    {
+      "x_key": "X1_CNN_NoLN",
+      "lam_lat_mode": "zero",
+      "blind_M0_3c": [
+        9.2689,
+        13.7812,
+        7.6434
+      ],
+      "blind_C_3c": [
+        9.3591,
+        12.967,
+        7.7302
+      ],
+      "fault_M0_3c": [
+        9.0111,
+        12.9658,
+        6.5614
+      ],
+      "fault_C_3c": [
+        9.0933,
+        12.2138,
+        6.6088
+      ],
+      "mean_blind_C": 10.0188,
+      "mean_delta_blind": -0.2124,
+      "delta_5dB_blind": 0.0903,
+      "delta_5dB_fault": 0.0822,
+      "delta_Q25_blind": 0.0868,
+      "Q25_blind_C": 7.7302,
+      "ep50_delta_5dB_blind": -0.1247
+    },
+    {
+      "x_key": "X3_LocalAttn",
+      "lam_lat_mode": "floor",
+      "blind_M0_3c": [
+        10.2263,
+        13.5755,
+        6.8338
+      ],
+      "blind_C_3c": [
+        10.1543,
+        13.7983,
+        6.8884
+      ],
+      "fault_M0_3c": [
+        9.3257,
+        12.5025,
+        5.5495
+      ],
+      "fault_C_3c": [
+        9.2976,
+        12.7693,
+        5.5889
+      ],
+      "mean_blind_C": 10.2804,
+      "mean_delta_blind": 0.0685,
+      "delta_5dB_blind": -0.072,
+      "delta_5dB_fault": -0.028,
+      "delta_Q25_blind": 0.0546,
+      "Q25_blind_C": 6.8884,
+      "ep50_delta_5dB_blind": 0.1341
+    },
+    {
+      "x_key": "X3_LocalAttn",
+      "lam_lat_mode": "nofloor",
+      "blind_M0_3c": [
+        10.1261,
+        13.5657,
+        6.8578
+      ],
+      "blind_C_3c": [
+        10.3955,
+        13.7497,
+        6.8871
+      ],
+      "fault_M0_3c": [
+        9.3004,
+        12.4864,
+        5.5748
+      ],
+      "fault_C_3c": [
+        9.5675,
+        12.6995,
+        5.5857
+      ],
+      "mean_blind_C": 10.3441,
+      "mean_delta_blind": 0.1609,
+      "delta_5dB_blind": 0.2694,
+      "delta_5dB_fault": 0.2671,
+      "delta_Q25_blind": 0.0293,
+      "Q25_blind_C": 6.8871,
+      "ep50_delta_5dB_blind": 0.1277
+    },
+    {
+      "x_key": "X3_LocalAttn",
+      "lam_lat_mode": "zero",
+      "blind_M0_3c": [
+        9.5125,
+        13.4135,
+        7.6763
+      ],
+      "blind_C_3c": [
+        9.74,
+        13.6668,
+        7.7913
+      ],
+      "fault_M0_3c": [
+        9.2253,
+        12.3877,
+        6.4075
+      ],
+      "fault_C_3c": [
+        9.2819,
+        12.5844,
+        6.4947
+      ],
+      "mean_blind_C": 10.3994,
+      "mean_delta_blind": 0.1986,
+      "delta_5dB_blind": 0.2275,
+      "delta_5dB_fault": 0.0566,
+      "delta_Q25_blind": 0.115,
+      "Q25_blind_C": 7.7913,
+      "ep50_delta_5dB_blind": 0.2741
+    }
+  ],
+  "best_per_backbone": {
+    "X0_None_1D": {
+      "x_key": "X0_None_1D",
+      "lam_lat_mode": "zero",
+      "blind_M0_3c": [
+        9.4404,
+        13.6236,
+        7.6214
+      ],
+      "blind_C_3c": [
+        9.6176,
+        13.5104,
+        7.7462
+      ],
+      "fault_M0_3c": [
+        9.1624,
+        12.6654,
+        6.3833
+      ],
+      "fault_C_3c": [
+        9.2728,
+        12.4562,
+        6.4788
+      ],
+      "mean_blind_C": 10.2914,
+      "mean_delta_blind": 0.0629,
+      "delta_5dB_blind": 0.1772,
+      "delta_5dB_fault": 0.1104,
+      "delta_Q25_blind": 0.1248,
+      "Q25_blind_C": 7.7462,
+      "ep50_delta_5dB_blind": 0.2457
+    },
+    "X1_CNN_NoLN": {
+      "x_key": "X1_CNN_NoLN",
+      "lam_lat_mode": "nofloor",
+      "blind_M0_3c": [
+        10.4058,
+        14.5686,
+        7.4597
+      ],
+      "blind_C_3c": [
+        10.1273,
+        14.5048,
+        7.5055
+      ],
+      "fault_M0_3c": [
+        9.6858,
+        13.4192,
+        6.0421
+      ],
+      "fault_C_3c": [
+        9.2045,
+        13.335,
+        6.0822
+      ],
+      "mean_blind_C": 10.7125,
+      "mean_delta_blind": -0.0989,
+      "delta_5dB_blind": -0.2785,
+      "delta_5dB_fault": -0.4813,
+      "delta_Q25_blind": 0.0458,
+      "Q25_blind_C": 7.5055,
+      "ep50_delta_5dB_blind": 0.0394
+    },
+    "X3_LocalAttn": {
+      "x_key": "X3_LocalAttn",
+      "lam_lat_mode": "zero",
+      "blind_M0_3c": [
+        9.5125,
+        13.4135,
+        7.6763
+      ],
+      "blind_C_3c": [
+        9.74,
+        13.6668,
+        7.7913
+      ],
+      "fault_M0_3c": [
+        9.2253,
+        12.3877,
+        6.4075
+      ],
+      "fault_C_3c": [
+        9.2819,
+        12.5844,
+        6.4947
+      ],
+      "mean_blind_C": 10.3994,
+      "mean_delta_blind": 0.1986,
+      "delta_5dB_blind": 0.2275,
+      "delta_5dB_fault": 0.0566,
+      "delta_Q25_blind": 0.115,
+      "Q25_blind_C": 7.7913,
+      "ep50_delta_5dB_blind": 0.2741
+    }
+  },
+  "selected_for_0b": [
+    {
+      "x_key": "X1_CNN_NoLN",
+      "lam_lat_mode": "nofloor",
+      "reason": "Rank-1 mean_blind_C"
+    },
+    {
+      "x_key": "X3_LocalAttn",
+      "lam_lat_mode": "zero",
+      "reason": "Rank-2 mean_blind_C"
+    },
+    {
+      "x_key": "X0_None_1D",
+      "lam_lat_mode": "zero",
+      "reason": "Best X0 mean_blind_C (CNN-free pure-C)"
+    },
+    {
+      "x_key": "X0_None_1D",
+      "lam_lat_mode": "floor",
+      "reason": "CNN-free pure-C causal probe"
+    }
+  ]
+}

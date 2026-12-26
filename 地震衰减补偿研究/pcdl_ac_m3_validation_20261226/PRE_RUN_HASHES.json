@@ -1,0 +1,38 @@
+{
+  "experiment_id": "pcdl_ac_m3_validation_20261226",
+  "frozen_at_utc": "2026-12-26T05:38:36.044226+00:00",
+  "frozen_m3_star": {
+    "name": "M3_star",
+    "label": "T4_X0_C10_afterHQS",
+    "x_key": "X0_None_1D",
+    "lam_lat_mode": "zero",
+    "alpha_lat": 0.0,
+    "c_mode": "fixed",
+    "stage_eta_max": 0.1,
+    "stage_rms_ratio_cap": 0.1,
+    "stage_placement": "after_hqs",
+    "c_flat_slope": false
+  },
+  "env": {
+    "python": "3.10.11",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU"
+  },
+  "files": {
+    "config.json": "3897d5cf994a79ffe9dd81b72bc8f8152cda86e73a4c2229a11236e010e25c4e",
+    "PLAN_ZH.md": "de17b345745d2a8a00dd16b9fe0f8c30c6d1d8a3ff13918c3117aedac7126665",
+    "FROZEN_PROTOCOL_ZH.md": "aed0858c89c8029724aae54cd9d4273a9af694e09a77370f4c26395cc7fa606b",
+    "scripts/physics_ops.py": "99163335fa21548aff859775ed8260d6a0071b4b489a47cb2fecc65897f49239",
+    "scripts/baselines.py": "3534e4afca30107573326fee9ae11930196b56ae0122b3d5822da4f483a5f705",
+    "scripts/datasets.py": "5563ef52e0a97677b06787d06cd07bb9f014346f9b6e636bc275702166ec15d9",
+    "scripts/metrics.py": "04c9014d6ba16f3bb00bc7bc327bbdb5ba00c4662ca021d4091e1d93a3f728de",
+    "scripts/models.py": "3cb6a15d4a51cc9eade0382944a4542688316f4eb70fd032eded297269519cc9",
+    "scripts/trainers.py": "48fa9fb4312f5558279e790000ba749ab22bf019e499d60e2f331a6bf479cf75",
+    "scripts/run_stage1_mechanism_gate.py": "aafb91fa4e3718f14601ca9583ba307b63d422ddd457c9a9e218d1ea1b17508a",
+    "scripts/audit_m3_integrity.py": "f211c1ac75e40221b5c5e0bb262d67e627792a6ddc88366c8f09791d44911ba5",
+    "tests/test_m3_integrity.py": "308ed8916692bdbaae1e9416f57f6c44f4a5ac642feee74ec1f80b1baa7ec86a"
+  }
+}

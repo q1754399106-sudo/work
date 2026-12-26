@@ -1,0 +1,62 @@
+{
+  "experiment_id": "pcdl_ac_m3_validation_20261226",
+  "round": 6,
+  "data_paths": {
+    "marmousi2_mat": "D:\\tmp_uqrtm_p2_geophysics_20261207\\marmousi2\\marmousi2_vp_12p5m_full.mat",
+    "volve_segy": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\field_vsp_volve_f11_20261026\\cache\\seismic\\MIG_RAW.segy",
+    "volve_curtain_mat": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\specslope_q_volve_20261028\\cache\\inputs\\field_vsp_volve_f11_20261026\\inputs\\posthoc_curtain.mat",
+    "volve_meta_json": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\field_vsp_volve_f11_20261026\\inputs\\posthoc_curtain_meta.json",
+    "volve_refs_mat": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\multiwell_tie_volve_20261028\\cache\\inputs\\field_vsp_volve_f11_20261026\\analysis\\posthoc_references.mat",
+    "volve_multiwell_cache": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\multiwell_tie_volve_20261028\\cache"
+  },
+  "zero_leakage_firewall": {
+    "dev_section": {"name": "m_left", "x_start": 0, "nx": 680},
+    "test_section": {"name": "m680", "x_start": 680, "nx": 680},
+    "dev_seeds": [49001, 49002, 49003],
+    "test_seeds": [51001, 51002, 51003, 51004, 51005, 51006, 51007, 51008]
+  },
+  "training": {
+    "t_key": "T4_UnrolledProx",
+    "n_stages": 4,
+    "mode": "US",
+    "alpha": 0.20,
+    "sigma_floor": 0.10,
+    "mu_oob": 4.0,
+    "lam_l1": 0.005,
+    "mu_l2": 0.01,
+    "lr": 0.002,
+    "epochs": 180,
+    "volve_epochs": 160,
+    "chunk_nx": 128,
+    "margin": 16,
+    "post_barrier_patience": 35,
+    "save_fixed_epochs": [50, 85],
+    "lat_grad_epochs": [1, 30],
+    "fast_cuda": true
+  },
+  "synthetic_band": {
+    "min_fmax_hz": 65.0,
+    "fmax_cap_hz": 85.0
+  },
+  "volve_band": {
+    "fmax_cap_hz": 58.0,
+    "sigma_grad": [2.0, 1.5],
+    "sigma_smooth": [6.0, 3.0]
+  },
+  "step_fault": {
+    "nx": 256,
+    "nt": 1200,
+    "dt": 0.001,
+    "f0_hz": 30.0,
+    "fault_left_idx": 110,
+    "dip_ms_per_trace": 0.3,
+    "events_ms_amp": [[300.0, 1.0], [600.0, -0.8], [900.0, 0.6]],
+    "eval_half_traces": 4,
+    "e_win_half_ms": 6.0,
+    "pick_win_half_ms": 12.0
+  },
+  "stats": {
+    "bootstrap_iters": 10000,
+    "bootstrap_seed": 53001
+  }
+}
