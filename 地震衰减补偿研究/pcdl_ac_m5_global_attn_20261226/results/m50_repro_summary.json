@@ -1,0 +1,226 @@
+{
+  "stage": "m50_repro",
+  "all_within_tolerance": true,
+  "tolerance": {
+    "max_abs_delta_beta_rmse": 0.01,
+    "max_abs_delta_snr_db": 0.1
+  },
+  "checks": {
+    "M2_MultiScaleUNet": {
+      "seed_means": [
+        {
+          "seed": 61001,
+          "beta_rmse": 0.5047589224798945,
+          "snr_full": 8.212579663688805
+        },
+        {
+          "seed": 61002,
+          "beta_rmse": 0.5025473676966404,
+          "snr_full": 8.283467169452377
+        },
+        {
+          "seed": 61003,
+          "beta_rmse": 0.4913330607091082,
+          "snr_full": 8.239824745317682
+        }
+      ],
+      "repro_beta_rmse_mean": 0.49954645029521444,
+      "hist_beta_rmse": 0.497,
+      "delta_beta_rmse": 0.002546450295214442,
+      "repro_snr_full_mean": 8.245290526152955,
+      "hist_snr_full_db": 8.3,
+      "delta_snr_db": -0.05470947384704594,
+      "within_tolerance": true
+    },
+    "M4_HybridConvTrans": {
+      "seed_means": [
+        {
+          "seed": 61001,
+          "beta_rmse": 0.5272934620176168,
+          "snr_full": 8.054223633797731
+        },
+        {
+          "seed": 61002,
+          "beta_rmse": 0.5081316428316214,
+          "snr_full": 7.839141568847125
+        },
+        {
+          "seed": 61003,
+          "beta_rmse": 0.5017191970626367,
+          "snr_full": 8.180129694747178
+        }
+      ],
+      "repro_beta_rmse_mean": 0.512381433970625,
+      "hist_beta_rmse": 0.5064,
+      "delta_beta_rmse": 0.005981433970625005,
+      "repro_snr_full_mean": 8.024498299130677,
+      "hist_snr_full_db": 8.09,
+      "delta_snr_db": -0.06550170086932283,
+      "within_tolerance": true
+    }
+  },
+  "train_summaries": [
+    {
+      "run_id": "m50__M2_MultiScaleUNet__S61001",
+      "arch_name": "M2_MultiScaleUNet",
+      "n_params": 262726,
+      "in_ch": 8,
+      "include_spectral": true,
+      "task_mode": "joint",
+      "n_train": 1200,
+      "seed": 61001,
+      "epochs": 22,
+      "best_epoch": 21,
+      "best_val": {
+        "val_loss": 0.8399218767881393,
+        "val_snr_db": 9.11441112815013,
+        "val_beta_rmse": 0.4968343043369992
+      },
+      "wall_time_s": 326.6896179000032,
+      "mean_epoch_time_s": 14.54293679091312,
+      "peak_vram_mb": 2243.30419921875,
+      "infer_ms_per_section": 18.05909999529831,
+      "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+      "init_state_sha256": "ef750f672535c6eedba99582947b9c23be5e3a4dd535caa368506d9956066ace",
+      "ckpt_path": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\checkpoints\\m50_repro\\m50__M2_MultiScaleUNet__S61001.pt",
+      "ckpt_sha256": "4be08b729ef3a72d22326a723b3f27e05d5c51ec7debcc8394a8cc9493d65c15",
+      "status": "completed",
+      "exception": null
+    },
+    {
+      "run_id": "m50__M2_MultiScaleUNet__S61002",
+      "arch_name": "M2_MultiScaleUNet",
+      "n_params": 262726,
+      "in_ch": 8,
+      "include_spectral": true,
+      "task_mode": "joint",
+      "n_train": 1200,
+      "seed": 61002,
+      "epochs": 22,
+      "best_epoch": 22,
+      "best_val": {
+        "val_loss": 0.8409405872225761,
+        "val_snr_db": 9.192054523902046,
+        "val_beta_rmse": 0.5008060351176876
+      },
+      "wall_time_s": 324.2996807000018,
+      "mean_epoch_time_s": 14.622525022724982,
+      "peak_vram_mb": 1223.16552734375,
+      "infer_ms_per_section": 21.231300008366816,
+      "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+      "init_state_sha256": "3f92f127e029da7e048efd8cdbb900c2509ad6ae0095bbf95959ae6a2a298eaa",
+      "ckpt_path": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\checkpoints\\m50_repro\\m50__M2_MultiScaleUNet__S61002.pt",
+      "ckpt_sha256": "e7d9cdb4759a44d0645177fc583c0afcaa40a28be821b8463a630825c5c752dc",
+      "status": "completed",
+      "exception": null
+    },
+    {
+      "run_id": "m50__M2_MultiScaleUNet__S61003",
+      "arch_name": "M2_MultiScaleUNet",
+      "n_params": 262726,
+      "in_ch": 8,
+      "include_spectral": true,
+      "task_mode": "joint",
+      "n_train": 1200,
+      "seed": 61003,
+      "epochs": 22,
+      "best_epoch": 20,
+      "best_val": {
+        "val_loss": 0.8472919017076492,
+        "val_snr_db": 9.156218287465894,
+        "val_beta_rmse": 0.5088724922910317
+      },
+      "wall_time_s": 426.81958640000084,
+      "mean_epoch_time_s": 19.300087090908413,
+      "peak_vram_mb": 1225.85302734375,
+      "infer_ms_per_section": 27.361200016457587,
+      "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+      "init_state_sha256": "6f78e983ea2bb8d7d91503ee4092414646b3317f0c1b9afb9b5b9375622fdc1f",
+      "ckpt_path": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\checkpoints\\m50_repro\\m50__M2_MultiScaleUNet__S61003.pt",
+      "ckpt_sha256": "f824c261fb0273b5bdbbb36a996738c1db2838f7d37e8ef8f9f39d1ce5175de4",
+      "status": "completed",
+      "exception": null
+    },
+    {
+      "run_id": "m50__M4_HybridConvTrans__S61001",
+      "arch_name": "M4_HybridConvTrans",
+      "n_params": 261944,
+      "in_ch": 8,
+      "include_spectral": true,
+      "task_mode": "joint",
+      "n_train": 1200,
+      "seed": 61001,
+      "epochs": 22,
+      "best_epoch": 22,
+      "best_val": {
+        "val_loss": 0.9346594884991646,
+        "val_snr_db": 8.836419012176751,
+        "val_beta_rmse": 0.5652892778577188
+      },
+      "wall_time_s": 725.1051206999982,
+      "mean_epoch_time_s": 32.80753724090887,
+      "peak_vram_mb": 1651.36669921875,
+      "infer_ms_per_section": 44.13424999802373,
+      "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+      "init_state_sha256": "6a2d93087acc3052fd84a49ab01cb7afca526b0530c01036bf618f41b4b43005",
+      "ckpt_path": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\checkpoints\\m50_repro\\m50__M4_HybridConvTrans__S61001.pt",
+      "ckpt_sha256": "b2633fcb94aeba42d4a991a2ae361f0d33050ff233c0aeba462c24b1f5ea4f6e",
+      "status": "completed",
+      "exception": null
+    },
+    {
+      "run_id": "m50__M4_HybridConvTrans__S61002",
+      "arch_name": "M4_HybridConvTrans",
+      "n_params": 261944,
+      "in_ch": 8,
+      "include_spectral": true,
+      "task_mode": "joint",
+      "n_train": 1200,
+      "seed": 61002,
+      "epochs": 22,
+      "best_epoch": 18,
+      "best_val": {
+        "val_loss": 0.8935546875,
+        "val_snr_db": 8.783507990932405,
+        "val_beta_rmse": 0.5259616472557893
+      },
+      "wall_time_s": 654.7836575999972,
+      "mean_epoch_time_s": 29.62468394091279,
+      "peak_vram_mb": 1417.54150390625,
+      "infer_ms_per_section": 53.50900000485126,
+      "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+      "init_state_sha256": "7e90d204d88281f3b568b4fe93ce730584c0bc768917ecb040af297dbcf9b833",
+      "ckpt_path": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\checkpoints\\m50_repro\\m50__M4_HybridConvTrans__S61002.pt",
+      "ckpt_sha256": "8e0f3fd13eec708dcfcfdd3b51088394737fe469b163d066a5734171ece7b3b3",
+      "status": "completed",
+      "exception": null
+    },
+    {
+      "run_id": "m50__M4_HybridConvTrans__S61003",
+      "arch_name": "M4_HybridConvTrans",
+      "n_params": 261944,
+      "in_ch": 8,
+      "include_spectral": true,
+      "task_mode": "joint",
+      "n_train": 1200,
+      "seed": 61003,
+      "epochs": 22,
+      "best_epoch": 22,
+      "best_val": {
+        "val_loss": 0.8688453361392021,
+        "val_snr_db": 9.164730713914377,
+        "val_beta_rmse": 0.508316496521772
+      },
+      "wall_time_s": 901.8967202000204,
+      "mean_epoch_time_s": 40.80314279091015,
+      "peak_vram_mb": 1417.54150390625,
+      "infer_ms_per_section": 22.119149987702258,
+      "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+      "init_state_sha256": "78a0cdc6002a6532372427a6c9895b8ab95812d1981197c6e4dbd082d3ac2753",
+      "ckpt_path": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\checkpoints\\m50_repro\\m50__M4_HybridConvTrans__S61003.pt",
+      "ckpt_sha256": "4b03e7bc7c4be6462c800886472f6db34b2f3173e83b853d154e228f45de8fd7",
+      "status": "completed",
+      "exception": null
+    }
+  ]
+}

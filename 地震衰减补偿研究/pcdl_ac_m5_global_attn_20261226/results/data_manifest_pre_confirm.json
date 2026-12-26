@@ -1,0 +1,64 @@
+{
+  "splits": {
+    "train": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\train_1200.npz",
+    "val": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\val_120.npz",
+    "orig_t1": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\orig_t1_120.npz",
+    "dev": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\dev_240.npz"
+  },
+  "meta_paths": {
+    "train": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\train_1200_meta.json",
+    "val": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\val_120_meta.json",
+    "orig_t1": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\orig_t1_120_meta.json",
+    "dev": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\dev_240_meta.json"
+  },
+  "baseline_parity_check": {
+    "train": {
+      "baseline_file": "D:\\tmp_pcdl_ac_tf_jointq_20261226\\data\\train_1200.npz",
+      "exact_equal": true,
+      "max_abs_diff": {
+        "D_obs": 0.0,
+        "D_sta": 0.0,
+        "beta_true": 0.0,
+        "tstar_true": 0.0
+      }
+    },
+    "val": {
+      "baseline_file": "D:\\tmp_pcdl_ac_tf_jointq_20261226\\data\\val_120.npz",
+      "exact_equal": true,
+      "max_abs_diff": {
+        "D_obs": 0.0,
+        "D_sta": 0.0,
+        "beta_true": 0.0,
+        "tstar_true": 0.0
+      }
+    },
+    "orig_t1": {
+      "baseline_file": "D:\\tmp_pcdl_ac_tf_jointq_20261226\\data\\test_id_120.npz",
+      "exact_equal": true,
+      "max_abs_diff": {
+        "D_obs": 0.0,
+        "D_sta": 0.0,
+        "beta_true": 0.0,
+        "tstar_true": 0.0
+      }
+    }
+  },
+  "leakage_check": {
+    "n_splits_checked": 4,
+    "split_counts": {
+      "train": 1200,
+      "val": 120,
+      "orig_t1": 120,
+      "dev": 240
+    },
+    "n_unique_mother_models": 1680,
+    "n_unique_refl_hashes": 1680,
+    "n_collisions": 0,
+    "collisions": [],
+    "n_q_violations": 0,
+    "q_violations": [],
+    "n_balance_errors": 0,
+    "balance_errors": [],
+    "passed": true
+  }
+}
