@@ -4,19 +4,22 @@
     "train": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\train_1200.npz",
     "val": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\val_120.npz",
     "orig_t1": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\orig_t1_120.npz",
-    "dev": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\dev_240.npz"
+    "dev": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\dev_240.npz",
+    "confirm_480": "D:\\tmp_pcdl_ac_m52_decoupled_attn_20261226\\data\\confirm_480.npz"
   },
   "meta_paths": {
     "train": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\train_1200_meta.json",
     "val": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\val_120_meta.json",
     "orig_t1": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\orig_t1_120_meta.json",
-    "dev": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\dev_240_meta.json"
+    "dev": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\dev_240_meta.json",
+    "confirm_480": "D:\\tmp_pcdl_ac_m52_decoupled_attn_20261226\\data\\confirm_480_meta.json"
   },
   "split_npz_sha256": {
     "train": "f0860b7db4615af3944b39425aa9d0a245bf3fbab1ecc97cbc06b41d99ab20b3",
     "val": "745c09bef49b96639571bab070d14cea13a341faf6058f3c04c961bafe49030f",
     "orig_t1": "535f878df743d0e05fcf0ba317b2d5b1ee9347171dc237ebae514cc11180293f",
-    "dev": "ebcc61b036cd3950eec66f1d577fd76d9f87bfc9de04fc47b37d1858efb2d90e"
+    "dev": "ebcc61b036cd3950eec66f1d577fd76d9f87bfc9de04fc47b37d1858efb2d90e",
+    "confirm_480": "c4dd5d652059b266e7ed35020552cadd628b26ad837b1c1f07a2d13dd3ca54ff"
   },
   "leakage_check": {
     "n_splits_checked": 4,
@@ -141,5 +144,24 @@
         "ckpt_sha256": "f4186af0a980a73cfa424ccaa52c04c37ffebe4dcdce1afd3094192ab3198ca0"
       }
     ]
+  },
+  "leakage_check_with_confirm": {
+    "n_splits_checked": 5,
+    "split_counts": {
+      "train": 1200,
+      "val": 120,
+      "orig_t1": 120,
+      "dev": 240,
+      "confirm_480": 480
+    },
+    "n_unique_mother_models": 2160,
+    "n_unique_refl_hashes": 2160,
+    "n_collisions": 0,
+    "collisions": [],
+    "n_q_violations": 0,
+    "q_violations": [],
+    "n_balance_errors": 0,
+    "balance_errors": [],
+    "passed": true
   }
 }
