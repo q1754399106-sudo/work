@@ -1,0 +1,18 @@
+{
+  "n_errors": 0,
+  "n_warnings": 0,
+  "checks_passed": [
+    "SHA-256 hash check across 10 frozen files",
+    "Parameter parity <= 3.0% across all 4 neural architectures",
+    "Zero-omission check for all 7 methods and all 10 Volve wells incl. F-14",
+    "Raw JSON <-> Markdown numerical spot checks passed",
+    "Gate verdict parity & FAIL-first ordering verified",
+    "Found 9 explicit `反超主推 / 恶化项核查` audit lines",
+    "Zero banned marketing/exaggeration phrases detected",
+    "Transformer long-range global self-attention verified active (non-collapsed)",
+    "All 5 publication figures verified non-empty"
+  ],
+  "errors": [],
+  "warnings": [],
+  "exit_code": 0
+}

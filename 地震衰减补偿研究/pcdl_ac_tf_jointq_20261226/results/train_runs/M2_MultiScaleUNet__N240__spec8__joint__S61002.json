@@ -1,0 +1,57 @@
+{
+  "run_id": "M2_MultiScaleUNet__N240__spec8__joint__S61002",
+  "arch_name": "M2_MultiScaleUNet",
+  "n_params": 262726,
+  "in_ch": 8,
+  "include_spectral": true,
+  "task_mode": "joint",
+  "n_train": 240,
+  "seed": 61002,
+  "epochs": 35,
+  "best_epoch": 33,
+  "best_val": {
+    "val_loss": 1.0988039448857307,
+    "val_snr_db": 7.910595480199853,
+    "val_beta_rmse": 0.6006895498125645
+  },
+  "wall_time_s": 227.92504200001713,
+  "peak_vram_mb": 1236.22802734375,
+  "ckpt_path": "D:\\tmp_pcdl_ac_tf_jointq_20261226\\checkpoints\\M2_MultiScaleUNet__N240__spec8__joint__S61002.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.3162367979685468,
+      "val_loss": 2.4345479607582092,
+      "val_snr_db": 3.106649806713017,
+      "val_beta_rmse": 0.7694946537313236
+    },
+    {
+      "epoch": 10,
+      "train_loss": 1.217420800526937,
+      "val_loss": 1.3668262585997581,
+      "val_snr_db": 7.030193575154385,
+      "val_beta_rmse": 0.6802455203676784
+    },
+    {
+      "epoch": 20,
+      "train_loss": 1.045026465257009,
+      "val_loss": 1.2344121038913727,
+      "val_snr_db": 7.524671038959227,
+      "val_beta_rmse": 0.6385770322375433
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.9051028370857239,
+      "val_loss": 1.1051237806677818,
+      "val_snr_db": 7.755733530768415,
+      "val_beta_rmse": 0.603592361629976
+    },
+    {
+      "epoch": 35,
+      "train_loss": 0.8801943977673848,
+      "val_loss": 1.107049748301506,
+      "val_snr_db": 7.969179068531353,
+      "val_beta_rmse": 0.6032116929679103
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "M1_LocalCNN": {
+    "n_params": 260727,
+    "erf_t50_ms": 96.0,
+    "erf_t90_ms": 516.0,
+    "erf_x50_traces": 10.0,
+    "erf_x90_traces": 50.0,
+    "erf_shallow_top25_mass": 0.12475856513709452,
+    "erf_far_flank_mass": 0.17914606083692275,
+    "attn_stats": {},
+    "inference_bench": {
+      "std_256x128": {
+        "latency_ms": 28.697403333111044,
+        "peak_vram_mb": 26.146484375
+      },
+      "volve_451x132": {
+        "latency_ms": 44.35338999998445,
+        "peak_vram_mb": 39.5498046875
+      }
+    }
+  },
+  "M2_MultiScaleUNet": {
+    "n_params": 262726,
+    "erf_t50_ms": 188.0,
+    "erf_t90_ms": 536.0,
+    "erf_x50_traces": 24.0,
+    "erf_x90_traces": 55.0,
+    "erf_shallow_top25_mass": 0.12585857323771737,
+    "erf_far_flank_mass": 0.26958316994546605,
+    "attn_stats": {},
+    "inference_bench": {
+      "std_256x128": {
+        "latency_ms": 27.59903666640942,
+        "peak_vram_mb": 40.32470703125
+      },
+      "volve_451x132": {
+        "latency_ms": 35.61442333254187,
+        "peak_vram_mb": 65.3427734375
+      }
+    }
+  },
+  "M3_PureGlobalViT": {
+    "n_params": 264014,
+    "erf_t50_ms": 176.0,
+    "erf_t90_ms": 476.0,
+    "erf_x50_traces": 22.0,
+    "erf_x90_traces": 53.0,
+    "erf_shallow_top25_mass": 0.10418699652577053,
+    "erf_far_flank_mass": 0.2599469317177199,
+    "attn_stats": {
+      "mean_norm_entropy": 0.8814782563625663,
+      "per_layer_norm_entropy": [
+        0.9387129379296215,
+        0.8774108532932324,
+        0.8588894377716202,
+        0.8508997964557907
+      ],
+      "mean_vert_span_ms": 329.3688377380371,
+      "max_layer_vert_span_ms": 358.73536682128906,
+      "mean_lat_span_traces": 36.5436945438385,
+      "deep_to_shallow_attn_frac": 0.15808462584391236,
+      "per_layer_deep_to_shallow_frac": [
+        0.38377964198589326,
+        0.09692613855004312,
+        0.08416431397199631,
+        0.0674684088677168
+      ]
+    },
+    "inference_bench": {
+      "std_256x128": {
+        "latency_ms": 19.02612000024722,
+        "peak_vram_mb": 51.72216796875
+      },
+      "volve_451x132": {
+        "latency_ms": 29.293516667288106,
+        "peak_vram_mb": 78.27685546875
+      }
+    }
+  },
+  "M4_HybridConvTrans": {
+    "n_params": 261944,
+    "erf_t50_ms": 172.0,
+    "erf_t90_ms": 536.0,
+    "erf_x50_traces": 32.0,
+    "erf_x90_traces": 59.0,
+    "erf_shallow_top25_mass": 0.14659309183263236,
+    "erf_far_flank_mass": 0.40601012721169316,
+    "attn_stats": {
+      "mean_norm_entropy": 0.9427683346990068,
+      "per_layer_norm_entropy": [
+        0.9276349162500049,
+        0.8624090741870376,
+        0.9929683965213922,
+        0.9880609518375925
+      ],
+      "mean_vert_span_ms": 352.58331069946286,
+      "max_layer_vert_span_ms": 357.22764282226564,
+      "mean_lat_span_traces": 48.45414505004883,
+      "deep_to_shallow_attn_frac": 0.3306055925786495,
+      "per_layer_deep_to_shallow_frac": [
+        0.27465739846229553,
+        0.5343932002782822,
+        0.18898792862892153,
+        0.3243838429450989
+      ]
+    },
+    "inference_bench": {
+      "std_256x128": {
+        "latency_ms": 23.537799999273073,
+        "peak_vram_mb": 84.419921875
+      },
+      "volve_451x132": {
+        "latency_ms": 24.085143333650194,
+        "peak_vram_mb": 121.1650390625
+      }
+    }
+  }
+}

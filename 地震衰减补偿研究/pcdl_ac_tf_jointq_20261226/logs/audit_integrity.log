@@ -1,0 +1,11 @@
+=== INDEPENDENT RED-TEAM INTEGRITY AUDIT ===
+[OK] SHA-256 hash check across 10 frozen files
+[OK] Parameter parity <= 3.0% across all 4 neural architectures
+[OK] Zero-omission check for all 7 methods and all 10 Volve wells incl. F-14
+[OK] Raw JSON <-> Markdown numerical spot checks passed
+[OK] Gate verdict parity & FAIL-first ordering verified
+[OK] Found 9 explicit `反超主推 / 恶化项核查` audit lines
+[OK] Zero banned marketing/exaggeration phrases detected
+[OK] Transformer long-range global self-attention verified active (non-collapsed)
+[OK] All 5 publication figures verified non-empty
+FINAL RESULT: n_errors=0, EXIT_CODE=0
