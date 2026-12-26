@@ -1,0 +1,6 @@
+{
+  "cache_dir": "/path/to/tmp_pcdl_ac_m52_decoupled_attn_20261226",
+  "shared_data_dir": "/path/to/tmp_pcdl_ac_m5_global_attn_20261226/data",
+  "m51_root_dir": "/path/to/pcdl_ac_m5_global_attn_20261226",
+  "m51_cache_dir": "/path/to/tmp_pcdl_ac_m5_global_attn_20261226"
+}

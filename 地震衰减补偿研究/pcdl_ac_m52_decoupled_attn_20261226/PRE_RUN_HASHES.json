@@ -1,0 +1,62 @@
+{
+  "experiment_id": "pcdl_ac_m52_decoupled_attn_20261226",
+  "plan_version": "1.0",
+  "baseline_commit_sha": "1ed17fad0bf2fa3c5545faf9252afd5400d3050e",
+  "upstream_m51_commit_sha": "fd1aa01c8137f11d3b12284970154c57a8c27fe7",
+  "frozen_at": "2026-12-26T23:38:40",
+  "n_files": 13,
+  "files": {
+    "PLAN_ZH.md": {
+      "sha256": "e9c9b722dd28404fd281dde8612fb6ad468bfbe3a2cf69c3aed7017ba74ea7f7",
+      "bytes": 11345
+    },
+    "config.json": {
+      "sha256": "6aa82fbe0c9c20d2e0efcd3c24fdefb0d9974754b77024514b80c3eb19fdde72",
+      "bytes": 3626
+    },
+    "paths_local.example.json": {
+      "sha256": "cb0bc76fc54d82be0fea3fc1ba2114a28d24611746aca2812200dae6e39cfe21",
+      "bytes": 273
+    },
+    "baseline_1ed17fad/BASELINE_SNAPSHOT_HASHES.json": {
+      "sha256": "b19192d65366ae7e98c0559a557a86d12e6cc985652ea5f9eeee52da186c9bb9",
+      "bytes": 2895
+    },
+    "scripts/m52_config.py": {
+      "sha256": "dbffbcaf049e99c0924dfda95e8d5bd6d5a83c71d2bfa1323bb0fc918d806ad7",
+      "bytes": 2356
+    },
+    "scripts/m52_models.py": {
+      "sha256": "90fa43a4a83abc38e91ada526f0829e4bfc5d4c6c10ba759b2f8d619a21236b2",
+      "bytes": 17741
+    },
+    "scripts/m52_datasets.py": {
+      "sha256": "f86082370f2df65387db7191cddbe04441bb84beedaf5844fc04343715574615",
+      "bytes": 18599
+    },
+    "scripts/m52_train.py": {
+      "sha256": "760334b5a7bc066e2cb8e8515ad6dba75b64887827da2b68c4ccdb312946e3a1",
+      "bytes": 19189
+    },
+    "scripts/m52_stats.py": {
+      "sha256": "09e0d05920b79d06663403335e34f2416e73294c4a547a3100575fb5994a821e",
+      "bytes": 25165
+    },
+    "scripts/run_m52_pipeline.py": {
+      "sha256": "c414e02c9b8a7fcbced09163404e2756306f29fa5c043d6790c26f16026e7b5c",
+      "bytes": 12053
+    },
+    "scripts/m52_freeze.py": {
+      "sha256": "b1c84d322ad786fb8ab330b49e489484ec5891fa85ecfea12d482a9599c5cb30",
+      "bytes": 6517
+    },
+    "scripts/audit_m52_integrity.py": {
+      "sha256": "26453cf6cada1f9249126f28fec1a93780bcb3a4360c484962dcc6a0c86b28d8",
+      "bytes": 6728
+    },
+    "tests/test_m52_pretrain.py": {
+      "sha256": "d7184e0f14796d048cde0cca6ab1da1c95d78f067b59e660be07d1691945bbc2",
+      "bytes": 11207
+    }
+  }
+}

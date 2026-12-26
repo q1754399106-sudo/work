@@ -1,0 +1,25 @@
+============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.2.0, pluggy-1.7.0 -- D:\tmp_pcdl_ac_venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\qq175\Downloads\研究
+collecting ... collected 17 items
+
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_01_param_parity_and_shared_init_hashes PASSED [  5%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_02_qonly_forward_strict_waveform_isolation[M52_QOnly_G] PASSED [ 11%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_02_qonly_forward_strict_waveform_isolation[M52_QOnly_L] PASSED [ 17%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_03_qonly_backward_strict_gradient_isolation[M52_QOnly_G] PASSED [ 23%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_03_qonly_backward_strict_gradient_isolation[M52_QOnly_L] PASSED [ 29%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_04_zerogate_init_equivalence_and_no_saddle_deadlock PASSED [ 35%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_05_shared_parallel_bidirectional_coupling PASSED [ 41%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_06_local_mask_zero_leakage_and_non_wrapping PASSED [ 47%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_07_non_divisible_input_and_return_attn_invariance PASSED [ 52%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_08_physical_output_bounds_and_tstar_monotonicity[M52_QOnly_G] PASSED [ 58%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_08_physical_output_bounds_and_tstar_monotonicity[M52_ZeroGate_G] PASSED [ 64%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_08_physical_output_bounds_and_tstar_monotonicity[M52_SharedParallel_G] PASSED [ 70%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_09_train_step_save_reload_exact_identity[M52_QOnly_G] PASSED [ 76%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_09_train_step_save_reload_exact_identity[M52_QOnly_L] PASSED [ 82%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_09_train_step_save_reload_exact_identity[M52_ZeroGate_G] PASSED [ 88%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_09_train_step_save_reload_exact_identity[M52_SharedParallel_G] PASSED [ 94%]
+pcdl_ac_m52_decoupled_attn_20261226/tests/test_m52_pretrain.py::test_10_refs_confirm_untouched_and_winner_selector PASSED [100%]
+
+============================= 17 passed in 27.10s =============================

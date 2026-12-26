@@ -1,0 +1,8758 @@
+{
+  "models": {
+    "M2_MultiScaleUNet": {
+      "arch_name": "M2_MultiScaleUNet",
+      "total_trainable_params": 262726,
+      "by_top_module": {
+        "stem": 1050,
+        "enc0": 3858,
+        "down1": 3048,
+        "enc1": 10928,
+        "down2": 7812,
+        "enc2": 24237,
+        "down3": 16250,
+        "enc3": 46562,
+        "bot1": 46562,
+        "bot2": 46562,
+        "up2": 3132,
+        "dec2": 24237,
+        "up1": 1464,
+        "dec1": 10928,
+        "up0": 546,
+        "dec0": 3858,
+        "q_fuse": 8106,
+        "head": 3586
+      },
+      "layers": [
+        {
+          "name": "stem.0.weight",
+          "shape": [
+            14,
+            8,
+            3,
+            3
+          ],
+          "numel": 1008
+        },
+        {
+          "name": "stem.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "down1.weight",
+          "shape": [
+            24,
+            14,
+            3,
+            3
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "down1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "down2.weight",
+          "shape": [
+            36,
+            24,
+            3,
+            3
+          ],
+          "numel": 7776
+        },
+        {
+          "name": "down2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "enc2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "down3.weight",
+          "shape": [
+            50,
+            36,
+            3,
+            3
+          ],
+          "numel": 16200
+        },
+        {
+          "name": "down3.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "enc3.conv1.weight",
+          "shape": [
+            50,
+            50,
+            3,
+            3
+          ],
+          "numel": 22500
+        },
+        {
+          "name": "enc3.conv1.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "enc3.norm1.weight",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "enc3.norm1.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "enc3.conv2.weight",
+          "shape": [
+            50,
+            50,
+            3,
+            3
+          ],
+          "numel": 22500
+        },
+        {
+          "name": "enc3.conv2.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "enc3.norm2.weight",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "enc3.norm2.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "enc3.se.fc1.weight",
+          "shape": [
+            12,
+            50,
+            1,
+            1
+          ],
+          "numel": 600
+        },
+        {
+          "name": "enc3.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "enc3.se.fc2.weight",
+          "shape": [
+            50,
+            12,
+            1,
+            1
+          ],
+          "numel": 600
+        },
+        {
+          "name": "enc3.se.fc2.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot1.conv1.weight",
+          "shape": [
+            50,
+            50,
+            3,
+            3
+          ],
+          "numel": 22500
+        },
+        {
+          "name": "bot1.conv1.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot1.norm1.weight",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot1.norm1.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot1.conv2.weight",
+          "shape": [
+            50,
+            50,
+            3,
+            3
+          ],
+          "numel": 22500
+        },
+        {
+          "name": "bot1.conv2.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot1.norm2.weight",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot1.norm2.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot1.se.fc1.weight",
+          "shape": [
+            12,
+            50,
+            1,
+            1
+          ],
+          "numel": 600
+        },
+        {
+          "name": "bot1.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot1.se.fc2.weight",
+          "shape": [
+            50,
+            12,
+            1,
+            1
+          ],
+          "numel": 600
+        },
+        {
+          "name": "bot1.se.fc2.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot2.conv1.weight",
+          "shape": [
+            50,
+            50,
+            3,
+            3
+          ],
+          "numel": 22500
+        },
+        {
+          "name": "bot2.conv1.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot2.norm1.weight",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot2.norm1.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot2.conv2.weight",
+          "shape": [
+            50,
+            50,
+            3,
+            3
+          ],
+          "numel": 22500
+        },
+        {
+          "name": "bot2.conv2.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot2.norm2.weight",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot2.norm2.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "bot2.se.fc1.weight",
+          "shape": [
+            12,
+            50,
+            1,
+            1
+          ],
+          "numel": 600
+        },
+        {
+          "name": "bot2.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot2.se.fc2.weight",
+          "shape": [
+            50,
+            12,
+            1,
+            1
+          ],
+          "numel": 600
+        },
+        {
+          "name": "bot2.se.fc2.bias",
+          "shape": [
+            50
+          ],
+          "numel": 50
+        },
+        {
+          "name": "up2.weight",
+          "shape": [
+            36,
+            86,
+            1,
+            1
+          ],
+          "numel": 3096
+        },
+        {
+          "name": "up2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "dec2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "up1.weight",
+          "shape": [
+            24,
+            60,
+            1,
+            1
+          ],
+          "numel": 1440
+        },
+        {
+          "name": "up1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "up0.weight",
+          "shape": [
+            14,
+            38,
+            1,
+            1
+          ],
+          "numel": 532
+        },
+        {
+          "name": "up0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.0.weight",
+          "shape": [
+            14,
+            64,
+            3,
+            3
+          ],
+          "numel": 8064
+        },
+        {
+          "name": "q_fuse.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.wave_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "head.q_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.q_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        }
+      ]
+    },
+    "M52_QOnly_G": {
+      "arch_name": "M52_QOnly_G",
+      "total_trainable_params": 262614,
+      "by_top_module": {
+        "stem": 1050,
+        "enc0": 3858,
+        "down1": 3048,
+        "enc1": 10928,
+        "down2": 7812,
+        "enc2": 24237,
+        "down3": 15600,
+        "enc3": 42972,
+        "bot1": 42972,
+        "bot2": 42972,
+        "up2": 3060,
+        "dec2": 24237,
+        "up1": 1464,
+        "dec1": 10928,
+        "up0": 546,
+        "dec0": 3858,
+        "q_fuse": 7854,
+        "head": 3586,
+        "attn_bypass": 11632
+      },
+      "layers": [
+        {
+          "name": "stem.0.weight",
+          "shape": [
+            14,
+            8,
+            3,
+            3
+          ],
+          "numel": 1008
+        },
+        {
+          "name": "stem.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "down1.weight",
+          "shape": [
+            24,
+            14,
+            3,
+            3
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "down1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "down2.weight",
+          "shape": [
+            36,
+            24,
+            3,
+            3
+          ],
+          "numel": 7776
+        },
+        {
+          "name": "down2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "enc2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "down3.weight",
+          "shape": [
+            48,
+            36,
+            3,
+            3
+          ],
+          "numel": 15552
+        },
+        {
+          "name": "down3.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "enc3.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "enc3.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "enc3.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "enc3.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "enc3.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot1.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot1.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot1.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot1.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot1.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot2.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot2.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot2.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot2.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot2.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "up2.weight",
+          "shape": [
+            36,
+            84,
+            1,
+            1
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "up2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "dec2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "up1.weight",
+          "shape": [
+            24,
+            60,
+            1,
+            1
+          ],
+          "numel": 1440
+        },
+        {
+          "name": "up1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "up0.weight",
+          "shape": [
+            14,
+            38,
+            1,
+            1
+          ],
+          "numel": 532
+        },
+        {
+          "name": "up0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.0.weight",
+          "shape": [
+            14,
+            62,
+            3,
+            3
+          ],
+          "numel": 7812
+        },
+        {
+          "name": "q_fuse.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.wave_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "head.q_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.q_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "attn_bypass.proj_in.weight",
+          "shape": [
+            32,
+            48,
+            1,
+            1
+          ],
+          "numel": 1536
+        },
+        {
+          "name": "attn_bypass.proj_in.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm1.weight",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm1.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.qkv.weight",
+          "shape": [
+            96,
+            32
+          ],
+          "numel": 3072
+        },
+        {
+          "name": "attn_bypass.attn_block.q_norm.weight",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.q_norm.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.k_norm.weight",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.k_norm.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.proj.weight",
+          "shape": [
+            32,
+            32
+          ],
+          "numel": 1024
+        },
+        {
+          "name": "attn_bypass.attn_block.proj.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm2.weight",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm2.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.0.weight",
+          "shape": [
+            64,
+            32
+          ],
+          "numel": 2048
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.0.bias",
+          "shape": [
+            64
+          ],
+          "numel": 64
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.2.weight",
+          "shape": [
+            32,
+            64
+          ],
+          "numel": 2048
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.2.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.proj_out.weight",
+          "shape": [
+            48,
+            32,
+            1,
+            1
+          ],
+          "numel": 1536
+        },
+        {
+          "name": "attn_bypass.proj_out.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        }
+      ]
+    },
+    "M52_QOnly_L": {
+      "arch_name": "M52_QOnly_L",
+      "total_trainable_params": 262614,
+      "by_top_module": {
+        "stem": 1050,
+        "enc0": 3858,
+        "down1": 3048,
+        "enc1": 10928,
+        "down2": 7812,
+        "enc2": 24237,
+        "down3": 15600,
+        "enc3": 42972,
+        "bot1": 42972,
+        "bot2": 42972,
+        "up2": 3060,
+        "dec2": 24237,
+        "up1": 1464,
+        "dec1": 10928,
+        "up0": 546,
+        "dec0": 3858,
+        "q_fuse": 7854,
+        "head": 3586,
+        "attn_bypass": 11632
+      },
+      "layers": [
+        {
+          "name": "stem.0.weight",
+          "shape": [
+            14,
+            8,
+            3,
+            3
+          ],
+          "numel": 1008
+        },
+        {
+          "name": "stem.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "down1.weight",
+          "shape": [
+            24,
+            14,
+            3,
+            3
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "down1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "down2.weight",
+          "shape": [
+            36,
+            24,
+            3,
+            3
+          ],
+          "numel": 7776
+        },
+        {
+          "name": "down2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "enc2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "down3.weight",
+          "shape": [
+            48,
+            36,
+            3,
+            3
+          ],
+          "numel": 15552
+        },
+        {
+          "name": "down3.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "enc3.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "enc3.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "enc3.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "enc3.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "enc3.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot1.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot1.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot1.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot1.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot1.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot2.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot2.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot2.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot2.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot2.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "up2.weight",
+          "shape": [
+            36,
+            84,
+            1,
+            1
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "up2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "dec2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "up1.weight",
+          "shape": [
+            24,
+            60,
+            1,
+            1
+          ],
+          "numel": 1440
+        },
+        {
+          "name": "up1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "up0.weight",
+          "shape": [
+            14,
+            38,
+            1,
+            1
+          ],
+          "numel": 532
+        },
+        {
+          "name": "up0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.0.weight",
+          "shape": [
+            14,
+            62,
+            3,
+            3
+          ],
+          "numel": 7812
+        },
+        {
+          "name": "q_fuse.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.wave_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "head.q_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.q_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "attn_bypass.proj_in.weight",
+          "shape": [
+            32,
+            48,
+            1,
+            1
+          ],
+          "numel": 1536
+        },
+        {
+          "name": "attn_bypass.proj_in.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm1.weight",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm1.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.qkv.weight",
+          "shape": [
+            96,
+            32
+          ],
+          "numel": 3072
+        },
+        {
+          "name": "attn_bypass.attn_block.q_norm.weight",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.q_norm.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.k_norm.weight",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.k_norm.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.proj.weight",
+          "shape": [
+            32,
+            32
+          ],
+          "numel": 1024
+        },
+        {
+          "name": "attn_bypass.attn_block.proj.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm2.weight",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm2.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.0.weight",
+          "shape": [
+            64,
+            32
+          ],
+          "numel": 2048
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.0.bias",
+          "shape": [
+            64
+          ],
+          "numel": 64
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.2.weight",
+          "shape": [
+            32,
+            64
+          ],
+          "numel": 2048
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.2.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.proj_out.weight",
+          "shape": [
+            48,
+            32,
+            1,
+            1
+          ],
+          "numel": 1536
+        },
+        {
+          "name": "attn_bypass.proj_out.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        }
+      ]
+    },
+    "M52_ZeroGate_G": {
+      "arch_name": "M52_ZeroGate_G",
+      "total_trainable_params": 262662,
+      "by_top_module": {
+        "wave_gate": 48,
+        "stem": 1050,
+        "enc0": 3858,
+        "down1": 3048,
+        "enc1": 10928,
+        "down2": 7812,
+        "enc2": 24237,
+        "down3": 15600,
+        "enc3": 42972,
+        "bot1": 42972,
+        "bot2": 42972,
+        "up2": 3060,
+        "dec2": 24237,
+        "up1": 1464,
+        "dec1": 10928,
+        "up0": 546,
+        "dec0": 3858,
+        "q_fuse": 7854,
+        "head": 3586,
+        "attn_bypass": 11632
+      },
+      "layers": [
+        {
+          "name": "wave_gate",
+          "shape": [
+            1,
+            48,
+            1,
+            1
+          ],
+          "numel": 48
+        },
+        {
+          "name": "stem.0.weight",
+          "shape": [
+            14,
+            8,
+            3,
+            3
+          ],
+          "numel": 1008
+        },
+        {
+          "name": "stem.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "down1.weight",
+          "shape": [
+            24,
+            14,
+            3,
+            3
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "down1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "down2.weight",
+          "shape": [
+            36,
+            24,
+            3,
+            3
+          ],
+          "numel": 7776
+        },
+        {
+          "name": "down2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "enc2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "down3.weight",
+          "shape": [
+            48,
+            36,
+            3,
+            3
+          ],
+          "numel": 15552
+        },
+        {
+          "name": "down3.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "enc3.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "enc3.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "enc3.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "enc3.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "enc3.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot1.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot1.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot1.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot1.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot1.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot2.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot2.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot2.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot2.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot2.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "up2.weight",
+          "shape": [
+            36,
+            84,
+            1,
+            1
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "up2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "dec2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "up1.weight",
+          "shape": [
+            24,
+            60,
+            1,
+            1
+          ],
+          "numel": 1440
+        },
+        {
+          "name": "up1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "up0.weight",
+          "shape": [
+            14,
+            38,
+            1,
+            1
+          ],
+          "numel": 532
+        },
+        {
+          "name": "up0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.0.weight",
+          "shape": [
+            14,
+            62,
+            3,
+            3
+          ],
+          "numel": 7812
+        },
+        {
+          "name": "q_fuse.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.wave_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "head.q_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.q_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "attn_bypass.proj_in.weight",
+          "shape": [
+            32,
+            48,
+            1,
+            1
+          ],
+          "numel": 1536
+        },
+        {
+          "name": "attn_bypass.proj_in.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm1.weight",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm1.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.qkv.weight",
+          "shape": [
+            96,
+            32
+          ],
+          "numel": 3072
+        },
+        {
+          "name": "attn_bypass.attn_block.q_norm.weight",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.q_norm.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.k_norm.weight",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.k_norm.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.proj.weight",
+          "shape": [
+            32,
+            32
+          ],
+          "numel": 1024
+        },
+        {
+          "name": "attn_bypass.attn_block.proj.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm2.weight",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm2.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.0.weight",
+          "shape": [
+            64,
+            32
+          ],
+          "numel": 2048
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.0.bias",
+          "shape": [
+            64
+          ],
+          "numel": 64
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.2.weight",
+          "shape": [
+            32,
+            64
+          ],
+          "numel": 2048
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.2.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.proj_out.weight",
+          "shape": [
+            48,
+            32,
+            1,
+            1
+          ],
+          "numel": 1536
+        },
+        {
+          "name": "attn_bypass.proj_out.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        }
+      ]
+    },
+    "M52_ZeroGate_L": {
+      "arch_name": "M52_ZeroGate_L",
+      "total_trainable_params": 262662,
+      "by_top_module": {
+        "wave_gate": 48,
+        "stem": 1050,
+        "enc0": 3858,
+        "down1": 3048,
+        "enc1": 10928,
+        "down2": 7812,
+        "enc2": 24237,
+        "down3": 15600,
+        "enc3": 42972,
+        "bot1": 42972,
+        "bot2": 42972,
+        "up2": 3060,
+        "dec2": 24237,
+        "up1": 1464,
+        "dec1": 10928,
+        "up0": 546,
+        "dec0": 3858,
+        "q_fuse": 7854,
+        "head": 3586,
+        "attn_bypass": 11632
+      },
+      "layers": [
+        {
+          "name": "wave_gate",
+          "shape": [
+            1,
+            48,
+            1,
+            1
+          ],
+          "numel": 48
+        },
+        {
+          "name": "stem.0.weight",
+          "shape": [
+            14,
+            8,
+            3,
+            3
+          ],
+          "numel": 1008
+        },
+        {
+          "name": "stem.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "down1.weight",
+          "shape": [
+            24,
+            14,
+            3,
+            3
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "down1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "down2.weight",
+          "shape": [
+            36,
+            24,
+            3,
+            3
+          ],
+          "numel": 7776
+        },
+        {
+          "name": "down2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "enc2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "down3.weight",
+          "shape": [
+            48,
+            36,
+            3,
+            3
+          ],
+          "numel": 15552
+        },
+        {
+          "name": "down3.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "enc3.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "enc3.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "enc3.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "enc3.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "enc3.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot1.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot1.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot1.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot1.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot1.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot2.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot2.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot2.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot2.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot2.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "up2.weight",
+          "shape": [
+            36,
+            84,
+            1,
+            1
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "up2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "dec2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "up1.weight",
+          "shape": [
+            24,
+            60,
+            1,
+            1
+          ],
+          "numel": 1440
+        },
+        {
+          "name": "up1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "up0.weight",
+          "shape": [
+            14,
+            38,
+            1,
+            1
+          ],
+          "numel": 532
+        },
+        {
+          "name": "up0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.0.weight",
+          "shape": [
+            14,
+            62,
+            3,
+            3
+          ],
+          "numel": 7812
+        },
+        {
+          "name": "q_fuse.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.wave_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "head.q_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.q_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "attn_bypass.proj_in.weight",
+          "shape": [
+            32,
+            48,
+            1,
+            1
+          ],
+          "numel": 1536
+        },
+        {
+          "name": "attn_bypass.proj_in.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm1.weight",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm1.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.qkv.weight",
+          "shape": [
+            96,
+            32
+          ],
+          "numel": 3072
+        },
+        {
+          "name": "attn_bypass.attn_block.q_norm.weight",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.q_norm.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.k_norm.weight",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.k_norm.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.proj.weight",
+          "shape": [
+            32,
+            32
+          ],
+          "numel": 1024
+        },
+        {
+          "name": "attn_bypass.attn_block.proj.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm2.weight",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm2.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.0.weight",
+          "shape": [
+            64,
+            32
+          ],
+          "numel": 2048
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.0.bias",
+          "shape": [
+            64
+          ],
+          "numel": 64
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.2.weight",
+          "shape": [
+            32,
+            64
+          ],
+          "numel": 2048
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.2.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.proj_out.weight",
+          "shape": [
+            48,
+            32,
+            1,
+            1
+          ],
+          "numel": 1536
+        },
+        {
+          "name": "attn_bypass.proj_out.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        }
+      ]
+    },
+    "M52_SharedParallel_G": {
+      "arch_name": "M52_SharedParallel_G",
+      "total_trainable_params": 262614,
+      "by_top_module": {
+        "stem": 1050,
+        "enc0": 3858,
+        "down1": 3048,
+        "enc1": 10928,
+        "down2": 7812,
+        "enc2": 24237,
+        "down3": 15600,
+        "enc3": 42972,
+        "bot1": 42972,
+        "bot2": 42972,
+        "up2": 3060,
+        "dec2": 24237,
+        "up1": 1464,
+        "dec1": 10928,
+        "up0": 546,
+        "dec0": 3858,
+        "q_fuse": 7854,
+        "head": 3586,
+        "attn_bypass": 11632
+      },
+      "layers": [
+        {
+          "name": "stem.0.weight",
+          "shape": [
+            14,
+            8,
+            3,
+            3
+          ],
+          "numel": 1008
+        },
+        {
+          "name": "stem.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "down1.weight",
+          "shape": [
+            24,
+            14,
+            3,
+            3
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "down1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "down2.weight",
+          "shape": [
+            36,
+            24,
+            3,
+            3
+          ],
+          "numel": 7776
+        },
+        {
+          "name": "down2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "enc2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "down3.weight",
+          "shape": [
+            48,
+            36,
+            3,
+            3
+          ],
+          "numel": 15552
+        },
+        {
+          "name": "down3.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "enc3.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "enc3.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "enc3.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "enc3.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "enc3.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot1.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot1.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot1.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot1.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot1.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot2.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot2.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot2.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot2.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot2.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "up2.weight",
+          "shape": [
+            36,
+            84,
+            1,
+            1
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "up2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "dec2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "up1.weight",
+          "shape": [
+            24,
+            60,
+            1,
+            1
+          ],
+          "numel": 1440
+        },
+        {
+          "name": "up1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "up0.weight",
+          "shape": [
+            14,
+            38,
+            1,
+            1
+          ],
+          "numel": 532
+        },
+        {
+          "name": "up0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.0.weight",
+          "shape": [
+            14,
+            62,
+            3,
+            3
+          ],
+          "numel": 7812
+        },
+        {
+          "name": "q_fuse.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.wave_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "head.q_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.q_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "attn_bypass.proj_in.weight",
+          "shape": [
+            32,
+            48,
+            1,
+            1
+          ],
+          "numel": 1536
+        },
+        {
+          "name": "attn_bypass.proj_in.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm1.weight",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm1.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.qkv.weight",
+          "shape": [
+            96,
+            32
+          ],
+          "numel": 3072
+        },
+        {
+          "name": "attn_bypass.attn_block.q_norm.weight",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.q_norm.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.k_norm.weight",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.k_norm.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.proj.weight",
+          "shape": [
+            32,
+            32
+          ],
+          "numel": 1024
+        },
+        {
+          "name": "attn_bypass.attn_block.proj.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm2.weight",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm2.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.0.weight",
+          "shape": [
+            64,
+            32
+          ],
+          "numel": 2048
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.0.bias",
+          "shape": [
+            64
+          ],
+          "numel": 64
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.2.weight",
+          "shape": [
+            32,
+            64
+          ],
+          "numel": 2048
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.2.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.proj_out.weight",
+          "shape": [
+            48,
+            32,
+            1,
+            1
+          ],
+          "numel": 1536
+        },
+        {
+          "name": "attn_bypass.proj_out.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        }
+      ]
+    },
+    "M52_SharedParallel_L": {
+      "arch_name": "M52_SharedParallel_L",
+      "total_trainable_params": 262614,
+      "by_top_module": {
+        "stem": 1050,
+        "enc0": 3858,
+        "down1": 3048,
+        "enc1": 10928,
+        "down2": 7812,
+        "enc2": 24237,
+        "down3": 15600,
+        "enc3": 42972,
+        "bot1": 42972,
+        "bot2": 42972,
+        "up2": 3060,
+        "dec2": 24237,
+        "up1": 1464,
+        "dec1": 10928,
+        "up0": 546,
+        "dec0": 3858,
+        "q_fuse": 7854,
+        "head": 3586,
+        "attn_bypass": 11632
+      },
+      "layers": [
+        {
+          "name": "stem.0.weight",
+          "shape": [
+            14,
+            8,
+            3,
+            3
+          ],
+          "numel": 1008
+        },
+        {
+          "name": "stem.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "stem.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "enc0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "enc0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "enc0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "down1.weight",
+          "shape": [
+            24,
+            14,
+            3,
+            3
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "down1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "enc1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "enc1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "enc1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "enc1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "down2.weight",
+          "shape": [
+            36,
+            24,
+            3,
+            3
+          ],
+          "numel": 7776
+        },
+        {
+          "name": "down2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "enc2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "enc2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "enc2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "enc2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "down3.weight",
+          "shape": [
+            48,
+            36,
+            3,
+            3
+          ],
+          "numel": 15552
+        },
+        {
+          "name": "down3.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "enc3.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "enc3.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "enc3.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "enc3.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "enc3.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "enc3.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot1.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot1.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot1.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot1.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot1.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot1.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.conv1.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot2.conv1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm1.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm1.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.conv2.weight",
+          "shape": [
+            48,
+            48,
+            3,
+            3
+          ],
+          "numel": 20736
+        },
+        {
+          "name": "bot2.conv2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm2.weight",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.norm2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "bot2.se.fc1.weight",
+          "shape": [
+            12,
+            48,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot2.se.fc1.bias",
+          "shape": [
+            12
+          ],
+          "numel": 12
+        },
+        {
+          "name": "bot2.se.fc2.weight",
+          "shape": [
+            48,
+            12,
+            1,
+            1
+          ],
+          "numel": 576
+        },
+        {
+          "name": "bot2.se.fc2.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        },
+        {
+          "name": "up2.weight",
+          "shape": [
+            36,
+            84,
+            1,
+            1
+          ],
+          "numel": 3024
+        },
+        {
+          "name": "up2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv1.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm1.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.conv2.weight",
+          "shape": [
+            36,
+            36,
+            3,
+            3
+          ],
+          "numel": 11664
+        },
+        {
+          "name": "dec2.conv2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.weight",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.norm2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "dec2.se.fc1.weight",
+          "shape": [
+            9,
+            36,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc1.bias",
+          "shape": [
+            9
+          ],
+          "numel": 9
+        },
+        {
+          "name": "dec2.se.fc2.weight",
+          "shape": [
+            36,
+            9,
+            1,
+            1
+          ],
+          "numel": 324
+        },
+        {
+          "name": "dec2.se.fc2.bias",
+          "shape": [
+            36
+          ],
+          "numel": 36
+        },
+        {
+          "name": "up1.weight",
+          "shape": [
+            24,
+            60,
+            1,
+            1
+          ],
+          "numel": 1440
+        },
+        {
+          "name": "up1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv1.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm1.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.conv2.weight",
+          "shape": [
+            24,
+            24,
+            3,
+            3
+          ],
+          "numel": 5184
+        },
+        {
+          "name": "dec1.conv2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.weight",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.norm2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "dec1.se.fc1.weight",
+          "shape": [
+            8,
+            24,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec1.se.fc2.weight",
+          "shape": [
+            24,
+            8,
+            1,
+            1
+          ],
+          "numel": 192
+        },
+        {
+          "name": "dec1.se.fc2.bias",
+          "shape": [
+            24
+          ],
+          "numel": 24
+        },
+        {
+          "name": "up0.weight",
+          "shape": [
+            14,
+            38,
+            1,
+            1
+          ],
+          "numel": 532
+        },
+        {
+          "name": "up0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv1.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.conv2.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "dec0.conv2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.norm2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "dec0.se.fc1.weight",
+          "shape": [
+            8,
+            14,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc1.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "dec0.se.fc2.weight",
+          "shape": [
+            14,
+            8,
+            1,
+            1
+          ],
+          "numel": 112
+        },
+        {
+          "name": "dec0.se.fc2.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.0.weight",
+          "shape": [
+            14,
+            62,
+            3,
+            3
+          ],
+          "numel": 7812
+        },
+        {
+          "name": "q_fuse.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.weight",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "q_fuse.1.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.wave_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.wave_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "head.q_head.0.weight",
+          "shape": [
+            14,
+            14,
+            3,
+            3
+          ],
+          "numel": 1764
+        },
+        {
+          "name": "head.q_head.0.bias",
+          "shape": [
+            14
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.weight",
+          "shape": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "numel": 14
+        },
+        {
+          "name": "head.q_head.2.bias",
+          "shape": [
+            1
+          ],
+          "numel": 1
+        },
+        {
+          "name": "attn_bypass.proj_in.weight",
+          "shape": [
+            32,
+            48,
+            1,
+            1
+          ],
+          "numel": 1536
+        },
+        {
+          "name": "attn_bypass.proj_in.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm1.weight",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm1.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.qkv.weight",
+          "shape": [
+            96,
+            32
+          ],
+          "numel": 3072
+        },
+        {
+          "name": "attn_bypass.attn_block.q_norm.weight",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.q_norm.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.k_norm.weight",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.k_norm.bias",
+          "shape": [
+            8
+          ],
+          "numel": 8
+        },
+        {
+          "name": "attn_bypass.attn_block.proj.weight",
+          "shape": [
+            32,
+            32
+          ],
+          "numel": 1024
+        },
+        {
+          "name": "attn_bypass.attn_block.proj.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm2.weight",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.norm2.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.0.weight",
+          "shape": [
+            64,
+            32
+          ],
+          "numel": 2048
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.0.bias",
+          "shape": [
+            64
+          ],
+          "numel": 64
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.2.weight",
+          "shape": [
+            32,
+            64
+          ],
+          "numel": 2048
+        },
+        {
+          "name": "attn_bypass.attn_block.mlp.2.bias",
+          "shape": [
+            32
+          ],
+          "numel": 32
+        },
+        {
+          "name": "attn_bypass.proj_out.weight",
+          "shape": [
+            48,
+            32,
+            1,
+            1
+          ],
+          "numel": 1536
+        },
+        {
+          "name": "attn_bypass.proj_out.bias",
+          "shape": [
+            48
+          ],
+          "numel": 48
+        }
+      ]
+    }
+  },
+  "bypass_accounting": {
+    "m2_total": 262726,
+    "m52_conv_backbone_c3_48": 250982,
+    "bypass_total": 11632,
+    "bypass_breakdown": {
+      "proj_in": 1568,
+      "attn_block": 8480,
+      "proj_out": 1584
+    },
+    "m52_qonly_and_shared_total": 262614,
+    "m52_zerogate_total": 262662,
+    "delta_qonly_minus_m2": -112,
+    "delta_zerogate_minus_m2": -64
+  }
+}

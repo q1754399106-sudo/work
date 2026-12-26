@@ -1,0 +1,145 @@
+{
+  "confirm_untouched_verified": true,
+  "splits": {
+    "train": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\train_1200.npz",
+    "val": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\val_120.npz",
+    "orig_t1": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\orig_t1_120.npz",
+    "dev": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\dev_240.npz"
+  },
+  "meta_paths": {
+    "train": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\train_1200_meta.json",
+    "val": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\val_120_meta.json",
+    "orig_t1": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\orig_t1_120_meta.json",
+    "dev": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\dev_240_meta.json"
+  },
+  "split_npz_sha256": {
+    "train": "f0860b7db4615af3944b39425aa9d0a245bf3fbab1ecc97cbc06b41d99ab20b3",
+    "val": "745c09bef49b96639571bab070d14cea13a341faf6058f3c04c961bafe49030f",
+    "orig_t1": "535f878df743d0e05fcf0ba317b2d5b1ee9347171dc237ebae514cc11180293f",
+    "dev": "ebcc61b036cd3950eec66f1d577fd76d9f87bfc9de04fc47b37d1858efb2d90e"
+  },
+  "leakage_check": {
+    "n_splits_checked": 4,
+    "split_counts": {
+      "train": 1200,
+      "val": 120,
+      "orig_t1": 120,
+      "dev": 240
+    },
+    "n_unique_mother_models": 1680,
+    "n_unique_refl_hashes": 1680,
+    "n_collisions": 0,
+    "collisions": [],
+    "n_q_violations": 0,
+    "q_violations": [],
+    "n_balance_errors": 0,
+    "balance_errors": [],
+    "passed": true
+  },
+  "upstream_m51_refs": {
+    "M2_MultiScaleUNet": [
+      {
+        "run_id": "m50__M2_MultiScaleUNet__S61001",
+        "seed": 61001,
+        "eval_json": "results/ref_m51_evals/m50__M2_MultiScaleUNet__S61001__dev_240.json",
+        "eval_sha256": "db33870b9ea21aa5b84b1e94aefc3df5f046f726b07085538a8855914beced41",
+        "ckpt_sha256_verified": true,
+        "ckpt_sha256": "4be08b729ef3a72d22326a723b3f27e05d5c51ec7debcc8394a8cc9493d65c15"
+      },
+      {
+        "run_id": "m50__M2_MultiScaleUNet__S61002",
+        "seed": 61002,
+        "eval_json": "results/ref_m51_evals/m50__M2_MultiScaleUNet__S61002__dev_240.json",
+        "eval_sha256": "46ade39b9aa5ba5ee5a28a8801da91394f9015bbf90b0b42cfad28cd62a15857",
+        "ckpt_sha256_verified": true,
+        "ckpt_sha256": "e7d9cdb4759a44d0645177fc583c0afcaa40a28be821b8463a630825c5c752dc"
+      },
+      {
+        "run_id": "m50__M2_MultiScaleUNet__S61003",
+        "seed": 61003,
+        "eval_json": "results/ref_m51_evals/m50__M2_MultiScaleUNet__S61003__dev_240.json",
+        "eval_sha256": "d00a5b83681be7ae09e8146a338483f1dddde2100cdb654380c7d253314abbd1",
+        "ckpt_sha256_verified": true,
+        "ckpt_sha256": "f824c261fb0273b5bdbbb36a996738c1db2838f7d37e8ef8f9f39d1ce5175de4"
+      }
+    ],
+    "M4_HybridConvTrans": [
+      {
+        "run_id": "m50__M4_HybridConvTrans__S61001",
+        "seed": 61001,
+        "eval_json": "results/ref_m51_evals/m50__M4_HybridConvTrans__S61001__dev_240.json",
+        "eval_sha256": "9224eca34e97c1b78854f73f09fc26644eba36de88d02310af38f8e58a6efd00",
+        "ckpt_sha256_verified": true,
+        "ckpt_sha256": "b2633fcb94aeba42d4a991a2ae361f0d33050ff233c0aeba462c24b1f5ea4f6e"
+      },
+      {
+        "run_id": "m50__M4_HybridConvTrans__S61002",
+        "seed": 61002,
+        "eval_json": "results/ref_m51_evals/m50__M4_HybridConvTrans__S61002__dev_240.json",
+        "eval_sha256": "8bbf97c76e5cad114dfd296a72535fb4230d6e49c5ab72f259ed09d51879d36f",
+        "ckpt_sha256_verified": true,
+        "ckpt_sha256": "8e0f3fd13eec708dcfcfdd3b51088394737fe469b163d066a5734171ece7b3b3"
+      },
+      {
+        "run_id": "m50__M4_HybridConvTrans__S61003",
+        "seed": 61003,
+        "eval_json": "results/ref_m51_evals/m50__M4_HybridConvTrans__S61003__dev_240.json",
+        "eval_sha256": "c2623b780523a2642543032b1f7cd1cffde5a33bddce3c3430e029947dd46808",
+        "ckpt_sha256_verified": true,
+        "ckpt_sha256": "4b03e7bc7c4be6462c800886472f6db34b2f3173e83b853d154e228f45de8fd7"
+      }
+    ],
+    "M5_GlobalAttnUNet": [
+      {
+        "run_id": "m51dev__M5_GlobalAttnUNet__S61001",
+        "seed": 61001,
+        "eval_json": "results/ref_m51_evals/m51dev__M5_GlobalAttnUNet__S61001__dev_240.json",
+        "eval_sha256": "1906d654ec4321be72b0ab08e65a095c05954f3bfef05e2dfb6b9bf304996a15",
+        "ckpt_sha256_verified": true,
+        "ckpt_sha256": "1be5ce08da255a40a3718430ddbae4c2e48fc3e9d32f035d8d91248083bf78ad"
+      },
+      {
+        "run_id": "m51dev__M5_GlobalAttnUNet__S61002",
+        "seed": 61002,
+        "eval_json": "results/ref_m51_evals/m51dev__M5_GlobalAttnUNet__S61002__dev_240.json",
+        "eval_sha256": "3a76015d7a2387f3da6723e25b34671bce07c0e9ef1963234cd033fa0b851459",
+        "ckpt_sha256_verified": true,
+        "ckpt_sha256": "2df4a5ffdf90094143d90a46aabb88af37eae88498bc4190cdb73dd9da7118f0"
+      },
+      {
+        "run_id": "m51dev__M5_GlobalAttnUNet__S61003",
+        "seed": 61003,
+        "eval_json": "results/ref_m51_evals/m51dev__M5_GlobalAttnUNet__S61003__dev_240.json",
+        "eval_sha256": "c698d1f89d492e917910165697cbf04993388c063120f9d7dbf8a7bc8be2a9c7",
+        "ckpt_sha256_verified": true,
+        "ckpt_sha256": "1284bfbf9ba819ffa9033be6caa725443b54e950b9bdef1046b4444410aaa151"
+      }
+    ],
+    "M5_LocalAttnUNet": [
+      {
+        "run_id": "m51dev__M5_LocalAttnUNet__S61001",
+        "seed": 61001,
+        "eval_json": "results/ref_m51_evals/m51dev__M5_LocalAttnUNet__S61001__dev_240.json",
+        "eval_sha256": "605159c350a9342ce5a944ca3dd6a5a946c3d55a76226a82c41f3c5d21521ccd",
+        "ckpt_sha256_verified": true,
+        "ckpt_sha256": "8db67a3af5f58efcc3687b6437c0c62d8a8724a35306915b6c14ec0409d420fe"
+      },
+      {
+        "run_id": "m51dev__M5_LocalAttnUNet__S61002",
+        "seed": 61002,
+        "eval_json": "results/ref_m51_evals/m51dev__M5_LocalAttnUNet__S61002__dev_240.json",
+        "eval_sha256": "4b1fde1c05a820bae8e1945fd431315bc33ccee796ff08b3130c4ba871a762c9",
+        "ckpt_sha256_verified": true,
+        "ckpt_sha256": "83038e9490e663bcc5185092d94b5120c35b0662abc19444654ce566b3167ab0"
+      },
+      {
+        "run_id": "m51dev__M5_LocalAttnUNet__S61003",
+        "seed": 61003,
+        "eval_json": "results/ref_m51_evals/m51dev__M5_LocalAttnUNet__S61003__dev_240.json",
+        "eval_sha256": "2c0790e00c7edf2c8bb62fe1f4c4fc4584849ba8145a23761f7541b1cb6300d3",
+        "ckpt_sha256_verified": true,
+        "ckpt_sha256": "f4186af0a980a73cfa424ccaa52c04c37ffebe4dcdce1afd3094192ab3198ca0"
+      }
+    ]
+  }
+}

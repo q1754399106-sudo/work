@@ -1,0 +1,131 @@
+{
+  "experiment_id": "pcdl_ac_m52_decoupled_attn_20261226",
+  "plan_version": "1.0",
+  "title": "M5.2 Decoupled Bottleneck Attention Bypass: Q-Only Isolation vs Zero-Init Waveform Gate vs Shared Parallel",
+  "baseline_reference": {
+    "repo_url": "https://github.com/q1754399106-sudo/work",
+    "commit_sha": "1ed17fad0bf2fa3c5545faf9252afd5400d3050e",
+    "baseline_experiment_id": "pcdl_ac_tf_jointq_20261226",
+    "upstream_m51_commit_sha": "fd1aa01c8137f11d3b12284970154c57a8c27fe7",
+    "upstream_m51_experiment_id": "pcdl_ac_m5_global_attn_20261226",
+    "snapshot_dir": "baseline_1ed17fad"
+  },
+  "paths_config_file": "paths_local.json",
+  "grid": {
+    "nt": 256,
+    "nx": 128,
+    "dt": 0.004,
+    "f_ref_hz": 125.0,
+    "q_true_min": 20.0,
+    "q_true_max": 150.0,
+    "beta_head_min": 0.4,
+    "beta_head_max": 6.0,
+    "beta_scale": 100.0
+  },
+  "dataset_splits": {
+    "n_train": 1200,
+    "train_seed": 2026122601,
+    "n_val": 120,
+    "val_seed": 2026122602,
+    "n_orig_t1_per_regime": 30,
+    "orig_t1_seed": 2026122603,
+    "n_dev_per_regime": 60,
+    "dev_seed": 2026122701,
+    "confirm_seed": 2026122702,
+    "confirm_candidate_sizes": [480, 720, 960],
+    "confirm_default_size": 480
+  },
+  "models": {
+    "target_params": 263000,
+    "param_tol_frac": 0.01,
+    "expected_params": {
+      "M2_MultiScaleUNet": 262726,
+      "M52_QOnly_G": 262614,
+      "M52_QOnly_L": 262614,
+      "M52_ZeroGate_G": 262662,
+      "M52_ZeroGate_L": 262662,
+      "M52_SharedParallel_G": 262614,
+      "M52_SharedParallel_L": 262614
+    },
+    "m52_bypass_spec": {
+      "chs": [14, 24, 36, 48],
+      "d_attn": 32,
+      "n_heads": 4,
+      "d_head": 8,
+      "mlp_ratio": 2.0,
+      "mlp_hidden": 64,
+      "bot1_dilation": 2,
+      "bot2_dilation": 4,
+      "local_radius_t": 2,
+      "local_radius_x": 2,
+      "add_pos_embed": false,
+      "use_se": true,
+      "pure_residual_delta_tok": true
+    },
+    "reused_reference_architectures": [
+      "M2_MultiScaleUNet",
+      "M4_HybridConvTrans",
+      "M5_GlobalAttnUNet",
+      "M5_LocalAttnUNet"
+    ],
+    "dev_architectures": [
+      "M52_QOnly_G",
+      "M52_QOnly_L",
+      "M52_ZeroGate_G",
+      "M52_SharedParallel_G"
+    ],
+    "screening_candidates": [
+      "M52_QOnly_G",
+      "M52_ZeroGate_G",
+      "M52_SharedParallel_G"
+    ],
+    "primary_hypothesis": "M52_QOnly_G",
+    "local_control_map": {
+      "M52_QOnly_G": "M52_QOnly_L",
+      "M52_ZeroGate_G": "M52_ZeroGate_L",
+      "M52_SharedParallel_G": "M52_SharedParallel_L"
+    }
+  },
+  "training": {
+    "dev_seeds": [61001, 61002, 61003],
+    "confirm_seeds": [62001, 62002, 62003, 62004, 62005],
+    "in_ch": 8,
+    "include_spectral": true,
+    "task_mode": "joint",
+    "batch_size": 16,
+    "epochs": 22,
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "warmup_epochs": 2,
+    "grad_clip": 1.0,
+    "use_amp": true,
+    "cudnn_benchmark": true,
+    "loss_weights": {
+      "wave_mse": 1.0,
+      "wave_l1": 0.15,
+      "wave_spec": 0.10,
+      "beta_l1": 0.50,
+      "tstar_l1": 0.50,
+      "beta_tv": 0.02
+    }
+  },
+  "stats": {
+    "bootstrap_iters": 10000,
+    "bootstrap_seed": 66001,
+    "power_sim_trials": 2000,
+    "power_sim_inner_boot": 1000,
+    "power_sim_seed": 66002,
+    "power_target_delta_beta": -0.020,
+    "power_target_delta_snr_db": 0.20,
+    "power_min_joint_pass_rate": 0.80,
+    "alpha": 0.05,
+    "min_confirm_seeds_both_improved": 4,
+    "min_dev_seeds_each_metric": 2,
+    "primary_tiebreak_rel_margin": 0.10,
+    "deep_oob_max_mean": 0.05,
+    "engineering_targets_reference_only": {
+      "beta_rmse_max": 0.470,
+      "snr_full_db_min": 8.60
+    }
+  }
+}

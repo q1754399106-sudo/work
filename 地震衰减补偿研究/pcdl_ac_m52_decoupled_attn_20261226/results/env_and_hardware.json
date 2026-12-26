@@ -1,0 +1,24 @@
+{
+  "experiment_id": "pcdl_ac_m52_decoupled_attn_20261226",
+  "plan_version": "1.0",
+  "recorded_at": "2026-12-26T23:38:39",
+  "baseline_commit_sha": "1ed17fad0bf2fa3c5545faf9252afd5400d3050e",
+  "upstream_m51_commit_sha": "fd1aa01c8137f11d3b12284970154c57a8c27fe7",
+  "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "python_executable": "D:\\tmp_pcdl_ac_venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3"
+  },
+  "gpu": {
+    "cuda_available": true,
+    "device_count": 1,
+    "device_name": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+    "total_vram_mb": 8191.5,
+    "cuda_version": "12.4",
+    "cudnn_version": 90100,
+    "nvidia_driver": "581.80"
+  }
+}
