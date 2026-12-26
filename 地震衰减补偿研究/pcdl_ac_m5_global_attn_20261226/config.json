@@ -1,0 +1,120 @@
+{
+  "experiment_id": "pcdl_ac_m5_global_attn_20261226",
+  "plan_version": "1.1",
+  "title": "M5 Controlled Ablation: Does Single-Layer Bottleneck Global Self-Attention Improve Seismic Attenuation Compensation & Q(t,x) Inversion?",
+  "baseline_reference": {
+    "repo_url": "https://github.com/q1754399106-sudo/work",
+    "commit_sha": "1ed17fad0bf2fa3c5545faf9252afd5400d3050e",
+    "baseline_experiment_id": "pcdl_ac_tf_jointq_20261226",
+    "snapshot_dir": "baseline_1ed17fad",
+    "historical_t1_120": {
+      "M2_MultiScaleUNet": {
+        "n_params": 262726,
+        "beta_rmse": 0.4970,
+        "snr_full_db": 8.30
+      },
+      "M4_HybridConvTrans": {
+        "n_params": 261944,
+        "beta_rmse": 0.5064,
+        "snr_full_db": 8.09
+      }
+    },
+    "repro_tolerance": {
+      "max_abs_delta_beta_rmse": 0.0100,
+      "max_abs_delta_snr_db": 0.10
+    }
+  },
+  "paths_config_file": "paths_local.json",
+  "grid": {
+    "nt": 256,
+    "nx": 128,
+    "dt": 0.004,
+    "f_ref_hz": 125.0,
+    "q_true_min": 20.0,
+    "q_true_max": 150.0,
+    "beta_head_min": 0.4,
+    "beta_head_max": 6.0,
+    "beta_scale": 100.0
+  },
+  "dataset_splits": {
+    "n_train": 1200,
+    "train_seed": 2026122601,
+    "n_val": 120,
+    "val_seed": 2026122602,
+    "n_orig_t1_per_regime": 30,
+    "orig_t1_seed": 2026122603,
+    "n_dev_per_regime": 60,
+    "dev_seed": 2026122701,
+    "confirm_seed": 2026122702,
+    "confirm_candidate_sizes": [480, 720, 960],
+    "confirm_default_size": 480
+  },
+  "models": {
+    "target_params": 263000,
+    "param_tol_frac": 0.01,
+    "expected_params": {
+      "M2_MultiScaleUNet": 262726,
+      "M4_HybridConvTrans": 261944,
+      "M5_GlobalAttnUNet": 262536,
+      "M5_LocalAttnUNet": 262536
+    },
+    "m5_bottleneck_spec": {
+      "chs": [14, 24, 36, 50],
+      "dim": 50,
+      "n_heads": 5,
+      "d_head": 10,
+      "mlp_ratio": 2.4,
+      "mlp_hidden": 120,
+      "bot1_dilation": 2,
+      "bot2_conv1_dilation": 4,
+      "local_radius_t": 2,
+      "local_radius_x": 2,
+      "add_pos_embed": false,
+      "use_se": true
+    },
+    "repro_architectures": ["M2_MultiScaleUNet", "M4_HybridConvTrans"],
+    "dev_architectures": ["M5_GlobalAttnUNet", "M5_LocalAttnUNet"],
+    "confirm_architectures": ["M2_MultiScaleUNet", "M5_GlobalAttnUNet", "M5_LocalAttnUNet"]
+  },
+  "training": {
+    "repro_and_dev_seeds": [61001, 61002, 61003],
+    "confirm_seeds": [62001, 62002, 62003, 62004, 62005],
+    "in_ch": 8,
+    "include_spectral": true,
+    "task_mode": "joint",
+    "batch_size": 16,
+    "epochs": 22,
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "warmup_epochs": 2,
+    "grad_clip": 1.0,
+    "use_amp": true,
+    "cudnn_benchmark": true,
+    "loss_weights": {
+      "wave_mse": 1.0,
+      "wave_l1": 0.15,
+      "wave_spec": 0.10,
+      "beta_l1": 0.50,
+      "tstar_l1": 0.50,
+      "beta_tv": 0.02
+    }
+  },
+  "stats": {
+    "bootstrap_iters": 10000,
+    "bootstrap_seed": 65001,
+    "power_sim_trials": 2000,
+    "power_sim_inner_boot": 1000,
+    "power_sim_seed": 65002,
+    "power_target_delta_beta": -0.020,
+    "power_target_delta_snr_db": 0.20,
+    "power_min_joint_pass_rate": 0.80,
+    "alpha": 0.05,
+    "min_confirm_seeds_both_improved": 4,
+    "min_dev_seeds_each_metric": 2,
+    "deep_oob_max_mean": 0.05,
+    "engineering_targets_reference_only": {
+      "beta_rmse_max": 0.470,
+      "snr_full_db_min": 8.60
+    }
+  }
+}

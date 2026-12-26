@@ -1,0 +1,16 @@
+{
+  "mode": "pre-run",
+  "n_errors": 0,
+  "n_warnings": 0,
+  "checks_passed": [
+    "PRE_RUN_HASHES.json zero-drift verified across 13 files",
+    "Baseline 1ed17fad snapshot verified (17 files, zero drift)",
+    "config.json verified portable (no hardcoded local paths)",
+    "Layer parameter table verified (M2=262,726, M4=261,944, M5-G=M5-L=262,536, within 263k +/- 1%)",
+    "logs/pretrain_tests.log verified clean all-passed pytest run",
+    "Zero banned marketing/exaggeration phrases in PLAN_ZH.md"
+  ],
+  "errors": [],
+  "warnings": [],
+  "exit_code": 0
+}

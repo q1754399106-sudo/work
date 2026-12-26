@@ -1,0 +1,61 @@
+{
+  "experiment_id": "pcdl_ac_m5_global_attn_20261226",
+  "plan_version": "1.1",
+  "baseline_commit_sha": "1ed17fad0bf2fa3c5545faf9252afd5400d3050e",
+  "frozen_at": "2026-12-26T19:16:31",
+  "n_files": 13,
+  "files": {
+    "PLAN_ZH.md": {
+      "sha256": "2d10ff492882c28360dbf58ad178a12c86ec6d6c1662c6bd26b66f2c2f583487",
+      "bytes": 21100
+    },
+    "config.json": {
+      "sha256": "246a0e19fe43a7a88613c041b58956801d2b026a8c1e67cb4cd6059b4ad4cfb6",
+      "bytes": 3373
+    },
+    "paths_local.example.json": {
+      "sha256": "8e121fd61053d34c5e91611ad5cf763526451845b31c5e7e09c351c68e59170a",
+      "bytes": 436
+    },
+    "baseline_1ed17fad/BASELINE_SNAPSHOT_HASHES.json": {
+      "sha256": "b61a09597abf9e4c28e19e9613b7871c145e9f592a28b353f0b6542b18ac99a8",
+      "bytes": 2895
+    },
+    "scripts/m5_config.py": {
+      "sha256": "23bf5de4ca2ddae62fdaa13ae79c1473967b4ddc7d7d608cb5b6bbecdb48bcfd",
+      "bytes": 2177
+    },
+    "scripts/m5_models.py": {
+      "sha256": "5183e622a6cd51b5890a40446f4a08e5d853037031c0aef2ca2adf27b855e1a4",
+      "bytes": 16809
+    },
+    "scripts/m5_datasets.py": {
+      "sha256": "d1c204693e145c03212e7fcc029c2398c68aa2822cec4bba9b3232c363a4e957",
+      "bytes": 21624
+    },
+    "scripts/m5_train.py": {
+      "sha256": "2ba3210ca6af4fd3a8f220445c98f5239a96a9adcafb488de7dbd1a65e8b1c77",
+      "bytes": 18764
+    },
+    "scripts/m5_stats.py": {
+      "sha256": "822257ad149e2b651e3bdadc750da5b5d02b176a442b8ac1ecd629cab3668e07",
+      "bytes": 25615
+    },
+    "scripts/run_m5_pipeline.py": {
+      "sha256": "0a062f5542e86af0eb4a486221ca1a1dd91e424413a3b4a27cada4363f76c16b",
+      "bytes": 14447
+    },
+    "scripts/m5_freeze.py": {
+      "sha256": "b6d9f2b3d7b6766332209287e5c5cc8fa7ddbcbd5a4e02d49a29ee3ea241da59",
+      "bytes": 7094
+    },
+    "scripts/audit_m5_integrity.py": {
+      "sha256": "594fc57f437f3ef4d7f6a96bcc90be06c3853dd4ec0b8cef93475d0ddccc435a",
+      "bytes": 7850
+    },
+    "tests/test_m5_pretrain.py": {
+      "sha256": "316318ebc94c9e3a01c66f24865fe09e2f77afc5c11b608eb25847bb2bbbf94c",
+      "bytes": 20078
+    }
+  }
+}

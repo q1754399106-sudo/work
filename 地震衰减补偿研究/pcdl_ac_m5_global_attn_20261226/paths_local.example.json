@@ -1,0 +1,15 @@
+{
+  "_comment": "Copy to paths_local.json and adjust to your local filesystem. Never hardcode local paths inside config.json.",
+  "python_exe": "python",
+  "cache_dir": "./local_cache_m5",
+  "baseline_cache_dir": "",
+  "external_data_paths": {
+    "marmousi2_mat": "",
+    "viking_vp_npy": "",
+    "volve_segy": "",
+    "volve_curtain_mat": "",
+    "volve_meta_json": "",
+    "volve_refs_mat": "",
+    "volve_multiwell_cache": ""
+  }
+}

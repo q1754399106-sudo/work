@@ -1,0 +1,16 @@
+============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.2.0, pluggy-1.7.0 -- D:\tmp_pcdl_ac_venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\qq175\Downloads\研究
+collecting ... collected 8 items
+
+pcdl_ac_m5_global_attn_20261226/tests/test_m5_pretrain.py::test_flatten_and_restore_roundtrip PASSED [ 12%]
+pcdl_ac_m5_global_attn_20261226/tests/test_m5_pretrain.py::test_layerwise_parameter_counts_and_shared_seed_init PASSED [ 25%]
+pcdl_ac_m5_global_attn_20261226/tests/test_m5_pretrain.py::test_global_open_mask_matches_original_transformer_block PASSED [ 37%]
+pcdl_ac_m5_global_attn_20261226/tests/test_m5_pretrain.py::test_local_mask_geometry_forbidden_weights_and_no_wraparound PASSED [ 50%]
+pcdl_ac_m5_global_attn_20261226/tests/test_m5_pretrain.py::test_dual_head_physics_bounds_tstar_monotonicity_and_gradients PASSED [ 62%]
+pcdl_ac_m5_global_attn_20261226/tests/test_m5_pretrain.py::test_minibatch_train_step_save_and_reload_exact_parity PASSED [ 75%]
+pcdl_ac_m5_global_attn_20261226/tests/test_m5_pretrain.py::test_dataset_q_bounds_deduplication_and_confirm_lock PASSED [ 87%]
+pcdl_ac_m5_global_attn_20261226/tests/test_m5_pretrain.py::test_stats_engine_allzero_wilcoxon_stratified_boot_power_and_verdicts PASSED [100%]
+
+============================= 8 passed in 52.61s ==============================
