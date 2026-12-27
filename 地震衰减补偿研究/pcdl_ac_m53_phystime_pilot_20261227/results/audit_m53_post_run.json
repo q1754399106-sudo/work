@@ -1,0 +1,15 @@
+{
+  "mode": "post-run",
+  "n_errors": 0,
+  "checks_passed": [
+    "PRE_RUN_HASHES.json zero-drift verified across 12 files",
+    "Baseline 1ed17fad snapshot verified (17 files, zero drift)",
+    "config.json verified portable",
+    "Layer parameter table verified (all 4 archs within 263k +/- 1%)",
+    "logs/pretrain_tests.log verified clean all-passed pytest run",
+    "Zero banned hype phrases in PLAN_ZH.md",
+    "Post-run RESULTS_ZH.md zero-omission & anti-selective checks passed"
+  ],
+  "errors": [],
+  "exit_code": 0
+}
