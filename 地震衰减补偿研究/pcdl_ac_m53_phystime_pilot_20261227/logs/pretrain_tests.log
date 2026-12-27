@@ -1,0 +1,19 @@
+============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.2.0, pluggy-1.7.0 -- D:\tmp_pcdl_ac_venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\qq175\Downloads\研究
+collecting ... collected 11 items
+
+pcdl_ac_m53_phystime_pilot_20261227/tests/test_m53_pretrain.py::test_01_param_parity_and_init_hashes PASSED [  9%]
+pcdl_ac_m53_phystime_pilot_20261227/tests/test_m53_pretrain.py::test_02_phystime_channel6_exact_id_parity_and_ood_calibration PASSED [ 18%]
+pcdl_ac_m53_phystime_pilot_20261227/tests/test_m53_pretrain.py::test_03_signed_relative_geom_antisymmetry_and_shift_invariance PASSED [ 27%]
+pcdl_ac_m53_phystime_pilot_20261227/tests/test_m53_pretrain.py::test_04_zero_init_phystime_and_step1_nonzero_gradients PASSED [ 36%]
+pcdl_ac_m53_phystime_pilot_20261227/tests/test_m53_pretrain.py::test_05_qonly_phystime_strict_forward_and_backward_isolation PASSED [ 45%]
+pcdl_ac_m53_phystime_pilot_20261227/tests/test_m53_pretrain.py::test_06_local_mask_zero_leakage_with_nonzero_rel_bias PASSED [ 54%]
+pcdl_ac_m53_phystime_pilot_20261227/tests/test_m53_pretrain.py::test_07_variable_duration_and_tstart_forward[shape_t00] PASSED [ 63%]
+pcdl_ac_m53_phystime_pilot_20261227/tests/test_m53_pretrain.py::test_07_variable_duration_and_tstart_forward[shape_t01] PASSED [ 72%]
+pcdl_ac_m53_phystime_pilot_20261227/tests/test_m53_pretrain.py::test_07_variable_duration_and_tstart_forward[shape_t02] PASSED [ 81%]
+pcdl_ac_m53_phystime_pilot_20261227/tests/test_m53_pretrain.py::test_07_variable_duration_and_tstart_forward[shape_t03] PASSED [ 90%]
+pcdl_ac_m53_phystime_pilot_20261227/tests/test_m53_pretrain.py::test_08_train_step_save_reload_and_refs_sync PASSED [100%]
+
+============================= 11 passed in 24.82s =============================

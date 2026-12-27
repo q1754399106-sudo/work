@@ -1,0 +1,8 @@
+=== M5.3 INTEGRITY AUDIT (mode=pre-run) ===
+[OK] PRE_RUN_HASHES.json zero-drift verified across 12 files
+[OK] Baseline 1ed17fad snapshot verified (17 files, zero drift)
+[OK] config.json verified portable
+[OK] Layer parameter table verified (all 4 archs within 263k +/- 1%)
+[OK] logs/pretrain_tests.log verified clean all-passed pytest run
+[OK] Zero banned hype phrases in PLAN_ZH.md
+FINAL RESULT: n_errors=0, EXIT_CODE=0

@@ -1,0 +1,123 @@
+{
+  "splits": {
+    "train": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\train_1200.npz",
+    "val": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\val_120.npz",
+    "dev": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\dev_240.npz"
+  },
+  "meta_paths": {
+    "train": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\train_1200_meta.json",
+    "val": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\val_120_meta.json",
+    "dev": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\data\\dev_240_meta.json"
+  },
+  "split_npz_sha256": {
+    "train": "f0860b7db4615af3944b39425aa9d0a245bf3fbab1ecc97cbc06b41d99ab20b3",
+    "val": "745c09bef49b96639571bab070d14cea13a341faf6058f3c04c961bafe49030f",
+    "dev": "ebcc61b036cd3950eec66f1d577fd76d9f87bfc9de04fc47b37d1858efb2d90e"
+  },
+  "upstream_refs": {
+    "M2_MultiScaleUNet": [
+      {
+        "run_id": "m50__M2_MultiScaleUNet__S61001",
+        "seed": 61001,
+        "eval_json": "results/ref_evals/m50__M2_MultiScaleUNet__S61001__dev_240.json",
+        "ckpt_path": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\checkpoints\\m50_repro\\m50__M2_MultiScaleUNet__S61001.pt",
+        "ckpt_sha256": "4be08b729ef3a72d22326a723b3f27e05d5c51ec7debcc8394a8cc9493d65c15",
+        "ckpt_verified": true
+      },
+      {
+        "run_id": "m50__M2_MultiScaleUNet__S61002",
+        "seed": 61002,
+        "eval_json": "results/ref_evals/m50__M2_MultiScaleUNet__S61002__dev_240.json",
+        "ckpt_path": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\checkpoints\\m50_repro\\m50__M2_MultiScaleUNet__S61002.pt",
+        "ckpt_sha256": "e7d9cdb4759a44d0645177fc583c0afcaa40a28be821b8463a630825c5c752dc",
+        "ckpt_verified": true
+      },
+      {
+        "run_id": "m50__M2_MultiScaleUNet__S61003",
+        "seed": 61003,
+        "eval_json": "results/ref_evals/m50__M2_MultiScaleUNet__S61003__dev_240.json",
+        "ckpt_path": "D:\\tmp_pcdl_ac_m5_global_attn_20261226\\checkpoints\\m50_repro\\m50__M2_MultiScaleUNet__S61003.pt",
+        "ckpt_sha256": "f824c261fb0273b5bdbbb36a996738c1db2838f7d37e8ef8f9f39d1ce5175de4",
+        "ckpt_verified": true
+      }
+    ],
+    "M52_QOnly_G": [
+      {
+        "run_id": "m52dev__M52_QOnly_G__S61001",
+        "seed": 61001,
+        "eval_json": "results/ref_evals/m52dev__M52_QOnly_G__S61001__dev_240.json",
+        "ckpt_path": "D:\\tmp_pcdl_ac_m52_decoupled_attn_20261226\\checkpoints\\m52_dev\\m52dev__M52_QOnly_G__S61001.pt",
+        "ckpt_sha256": "9f5631abb317e130616b9b2e466239ddf36e08f7e5e67f7bcca2e412debbcb90",
+        "ckpt_verified": true
+      },
+      {
+        "run_id": "m52dev__M52_QOnly_G__S61002",
+        "seed": 61002,
+        "eval_json": "results/ref_evals/m52dev__M52_QOnly_G__S61002__dev_240.json",
+        "ckpt_path": "D:\\tmp_pcdl_ac_m52_decoupled_attn_20261226\\checkpoints\\m52_dev\\m52dev__M52_QOnly_G__S61002.pt",
+        "ckpt_sha256": "64cf6004c5af67012b4bc9ca3b6d0f69e66773628b933e65f244d56df34f1535",
+        "ckpt_verified": true
+      },
+      {
+        "run_id": "m52dev__M52_QOnly_G__S61003",
+        "seed": 61003,
+        "eval_json": "results/ref_evals/m52dev__M52_QOnly_G__S61003__dev_240.json",
+        "ckpt_path": "D:\\tmp_pcdl_ac_m52_decoupled_attn_20261226\\checkpoints\\m52_dev\\m52dev__M52_QOnly_G__S61003.pt",
+        "ckpt_sha256": "59a071a1ca11db12da5c2af3d8c3eea0a610ae7c50251a66dbecd6127747e4f7",
+        "ckpt_verified": true
+      }
+    ],
+    "M52_QOnly_L": [
+      {
+        "run_id": "m52dev__M52_QOnly_L__S61001",
+        "seed": 61001,
+        "eval_json": "results/ref_evals/m52dev__M52_QOnly_L__S61001__dev_240.json",
+        "ckpt_path": "D:\\tmp_pcdl_ac_m52_decoupled_attn_20261226\\checkpoints\\m52_dev\\m52dev__M52_QOnly_L__S61001.pt",
+        "ckpt_sha256": "8b20b30b56dfd81817d13b730bfee48ebe96cf509db7f2955e03b83b6c6041a7",
+        "ckpt_verified": true
+      },
+      {
+        "run_id": "m52dev__M52_QOnly_L__S61002",
+        "seed": 61002,
+        "eval_json": "results/ref_evals/m52dev__M52_QOnly_L__S61002__dev_240.json",
+        "ckpt_path": "D:\\tmp_pcdl_ac_m52_decoupled_attn_20261226\\checkpoints\\m52_dev\\m52dev__M52_QOnly_L__S61002.pt",
+        "ckpt_sha256": "ed92f71d5e30d7b707b30d2ec7e3d9b500867f8c397eb3b30e41baf0ed19cf6f",
+        "ckpt_verified": true
+      },
+      {
+        "run_id": "m52dev__M52_QOnly_L__S61003",
+        "seed": 61003,
+        "eval_json": "results/ref_evals/m52dev__M52_QOnly_L__S61003__dev_240.json",
+        "ckpt_path": "D:\\tmp_pcdl_ac_m52_decoupled_attn_20261226\\checkpoints\\m52_dev\\m52dev__M52_QOnly_L__S61003.pt",
+        "ckpt_sha256": "4723e8d25fc64b126babad06c4e6acf46de4d6c01439a94b478d08ffaf4bca91",
+        "ckpt_verified": true
+      }
+    ],
+    "M52_ZeroGate_G": [
+      {
+        "run_id": "m52dev__M52_ZeroGate_G__S61001",
+        "seed": 61001,
+        "eval_json": "results/ref_evals/m52dev__M52_ZeroGate_G__S61001__dev_240.json",
+        "ckpt_path": "D:\\tmp_pcdl_ac_m52_decoupled_attn_20261226\\checkpoints\\m52_dev\\m52dev__M52_ZeroGate_G__S61001.pt",
+        "ckpt_sha256": "edda94787ce6d66d103d12050f26e747e8b6311e6f24b54e808fc14bcde5fdb8",
+        "ckpt_verified": true
+      },
+      {
+        "run_id": "m52dev__M52_ZeroGate_G__S61002",
+        "seed": 61002,
+        "eval_json": "results/ref_evals/m52dev__M52_ZeroGate_G__S61002__dev_240.json",
+        "ckpt_path": "D:\\tmp_pcdl_ac_m52_decoupled_attn_20261226\\checkpoints\\m52_dev\\m52dev__M52_ZeroGate_G__S61002.pt",
+        "ckpt_sha256": "8811dca817fba74e941ef893991fb3c61baf9d94e71aa304e500a23d5b2a25c4",
+        "ckpt_verified": true
+      },
+      {
+        "run_id": "m52dev__M52_ZeroGate_G__S61003",
+        "seed": 61003,
+        "eval_json": "results/ref_evals/m52dev__M52_ZeroGate_G__S61003__dev_240.json",
+        "ckpt_path": "D:\\tmp_pcdl_ac_m52_decoupled_attn_20261226\\checkpoints\\m52_dev\\m52dev__M52_ZeroGate_G__S61003.pt",
+        "ckpt_sha256": "2fcc9571be4b79d3536f6234c45fa61b881292085aab27d192fc47eeff9155f9",
+        "ckpt_verified": true
+      }
+    ]
+  }
+}

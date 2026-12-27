@@ -1,0 +1,56 @@
+{
+  "experiment_id": "pcdl_ac_m53_phystime_pilot_20261227",
+  "plan_version": "1.0",
+  "frozen_at": "2026-12-27T09:44:19",
+  "n_files": 12,
+  "files": {
+    "PLAN_ZH.md": {
+      "sha256": "4235f74372bce8202f939d146e1d09ffc0abc74f96e59a53a86857e81fe49900",
+      "bytes": 8265
+    },
+    "config.json": {
+      "sha256": "b8cf7ecacb7c618ddae1479d7672eb411b5f5fb10161427b4347507f449f1fff",
+      "bytes": 2904
+    },
+    "paths_local.example.json": {
+      "sha256": "11d93b0d83f9a61ee58c2c926348096b232fd3d3b8bd8f59e69aedc38d980a68",
+      "bytes": 410
+    },
+    "baseline_1ed17fad/BASELINE_SNAPSHOT_HASHES.json": {
+      "sha256": "0d06bfcdf2979b428c4e2f56a5f9563bc8284c2857d7c7430b150f8b6cc6f143",
+      "bytes": 2798
+    },
+    "scripts/m53_config.py": {
+      "sha256": "262e3b05c6de2244dcebc856e6a6c9c78a26bb72be2ec70901a8a3c221f38901",
+      "bytes": 1912
+    },
+    "scripts/m53_models.py": {
+      "sha256": "5d59aa99b0f454171012693adb9c5db5fe75a5aeef4775154468b7175d33f316",
+      "bytes": 21217
+    },
+    "scripts/m53_datasets.py": {
+      "sha256": "8c424fa1b38a43613f9134a43b04a02310e306a88a083e1ad72f4ee566c04949",
+      "bytes": 11510
+    },
+    "scripts/m53_train.py": {
+      "sha256": "6dc908f33d928e0632027f18ef96eb03b8dd2aa0d46013f1d220ac06ea53bd8c",
+      "bytes": 17345
+    },
+    "scripts/run_m53_pilot.py": {
+      "sha256": "341cb6d28e76769f4e4efa59b8fadf3596e2ed069b6a16d2c23093d126285ea5",
+      "bytes": 16284
+    },
+    "scripts/m53_freeze.py": {
+      "sha256": "8bc7e10b11187e734c0489ee482efc95ab5877e72a0c35fb3ad7bde405163eaf",
+      "bytes": 4622
+    },
+    "scripts/audit_m53_integrity.py": {
+      "sha256": "fc5ba69735b1a846ed4771b627403ea61bf30e86efaeb12beeac4b68906cff8a",
+      "bytes": 5951
+    },
+    "tests/test_m53_pretrain.py": {
+      "sha256": "d71e2906c10ee90bd5328701b9fabe51ab048a31cd54f87abac1c0820e8ba565",
+      "bytes": 7796
+    }
+  }
+}
