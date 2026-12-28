@@ -1,0 +1,1 @@
+{'proceed': True, 'checks': {'mean': True, 'lower': True, 'seeds': True, 'phase': True, 'noise': True, 'tail': True, 'standard': True, 'strongSNR': True, 'strongNoise': True, 'vsFixedNoise': True, 'vsFixedSNR': True}}

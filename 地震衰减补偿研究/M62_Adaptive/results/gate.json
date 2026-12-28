@@ -1,0 +1,16 @@
+{
+  "proceed": true,
+  "checks": {
+    "mean": true,
+    "lower": true,
+    "seeds": true,
+    "phase": true,
+    "noise": true,
+    "tail": true,
+    "standard": true,
+    "strongSNR": true,
+    "strongNoise": true,
+    "vsFixedNoise": true,
+    "vsFixedSNR": true
+  }
+}
