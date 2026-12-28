@@ -1,0 +1,6 @@
+D:/M53_run27/train 1200 1200 0
+D:/M53_run27/val 120 120 0
+data/pilot 24 24 0
+data/dev 240 240 0
+data/legacy 120 120 0
+independent training and validation reflectivity hashes 1320

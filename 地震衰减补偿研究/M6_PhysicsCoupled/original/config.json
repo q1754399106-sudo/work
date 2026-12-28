@@ -1,0 +1,73 @@
+{
+  "experiment_id": "pcdl_ac_tf_jointq_20261226",
+  "title": "Multi-Survey Supervised Pretraining & Joint Q(t,x) Inversion + Attenuation Compensation: Transformer vs CNN Controlled Benchmark",
+  "cache_dir": "D:\\tmp_pcdl_ac_tf_jointq_20261226",
+  "data_paths": {
+    "marmousi2_mat": "D:\\tmp_uqrtm_p2_geophysics_20261207\\marmousi2\\marmousi2_vp_12p5m_full.mat",
+    "viking_vp_npy": "D:\\tmp_uqrtm_p3_field_20261209\\viking_line12\\derived\\viking_initial_vp_12.5m.npy",
+    "volve_segy": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\field_vsp_volve_f11_20261026\\cache\\seismic\\MIG_RAW.segy",
+    "volve_curtain_mat": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\specslope_q_volve_20261028\\cache\\inputs\\field_vsp_volve_f11_20261026\\inputs\\posthoc_curtain.mat",
+    "volve_meta_json": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\field_vsp_volve_f11_20261026\\inputs\\posthoc_curtain_meta.json",
+    "volve_refs_mat": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\multiwell_tie_volve_20261028\\cache\\inputs\\field_vsp_volve_f11_20261026\\analysis\\posthoc_references.mat",
+    "volve_multiwell_cache": "D:\\ChatGPT\\研究\\地震衰减补偿研究\\multiwell_tie_volve_20261028\\cache"
+  },
+  "grid": {
+    "nt": 256,
+    "nx": 128,
+    "dt": 0.004,
+    "f_ref_hz": 125.0,
+    "q_min": 20.0,
+    "q_max": 150.0,
+    "beta_scale": 100.0
+  },
+  "dataset_splits": {
+    "n_train_full": 1200,
+    "data_scale_sizes": [60, 240, 1200],
+    "n_val": 120,
+    "n_test_id_per_regime": 30,
+    "n_test_gsls": 30,
+    "train_seed": 2026122601,
+    "val_seed": 2026122602,
+    "test_id_seed": 2026122603,
+    "test_ood_seed": 2026122604,
+    "test_zic_seed": 2026122605
+  },
+  "models": {
+    "target_params": 263000,
+    "param_tol_frac": 0.03,
+    "architectures": [
+      "M1_LocalCNN",
+      "M2_MultiScaleUNet",
+      "M3_PureGlobalViT",
+      "M4_HybridConvTrans"
+    ]
+  },
+  "training": {
+    "seeds": [61001, 61002, 61003],
+    "batch_size": 16,
+    "epochs_full": 22,
+    "epochs_scale_240": 35,
+    "epochs_scale_60": 55,
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "warmup_epochs": 2,
+    "grad_clip": 1.0,
+    "use_amp": true,
+    "loss_weights": {
+      "wave_mse": 1.0,
+      "wave_l1": 0.15,
+      "wave_spec": 0.10,
+      "beta_l1": 0.50,
+      "tstar_l1": 0.50,
+      "beta_tv": 0.02
+    }
+  },
+  "volve_eval": {
+    "f_max_cap_hz": 58.0,
+    "max_lag_ms": 20.0
+  },
+  "stats": {
+    "bootstrap_iters": 10000,
+    "bootstrap_seed": 63001
+  }
+}

@@ -1,0 +1,10 @@
+train dev D:/M53_run27 base,full
+compare56
+eval data dev dev extra field legacy
+stats dev
+mechanism dev data
+transfer dev
+profile_inference dev
+tables dev
+plots dev data
+COMPLETE

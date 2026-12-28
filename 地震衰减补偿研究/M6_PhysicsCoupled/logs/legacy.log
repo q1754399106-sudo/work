@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "USER_HOME/Documents\ChatGPT\��ᱨ��\M6_PhysicsCoupled\scripts\eval.py", line 94, in <module>
+    if split!=stage and p.stem.split('_')[2] not in ['base','full','noTS','noB']:continue
+                        ~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range

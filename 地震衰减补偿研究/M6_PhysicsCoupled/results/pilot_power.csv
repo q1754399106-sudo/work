@@ -1,0 +1,9 @@
+left,right,metric,sd,n
+M2_full,M2_base,snr_full,0.28112941849812007,21
+M2_full,M2_base,beta_rmse,0.014575200507650455,6
+M4_full,M4_base,snr_full,0.34782337327643276,32
+M4_full,M4_base,beta_rmse,0.013806655169873247,6
+M4_full,M2_base,snr_full,0.29391352881545907,23
+M4_full,M2_base,beta_rmse,0.023452313880169048,15
+M4_full,M2_full,snr_full,0.06496907117411774,2
+M4_full,M2_full,beta_rmse,0.0236640626229324,15

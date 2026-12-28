@@ -1,0 +1,31 @@
+{
+  "zip": {
+    "M6-dev-weights.zip": "582ab5fdd018dc82729572749bac37c43b72dba6922e67e1d15b88a85b858c96",
+    "M6-paired-reference.zip": "5f0dadebae298c4fa2de2244cfeed934dad2d925b0ac896f68715a82124da4e0",
+    "M6-pilot-weights.zip": "14428c2df8e93b038bae574d4c6aea541ab686a63f5858655fd2f10bae1382bc",
+    "M6-synthetic-eval.zip": "6a7d721ac4d6f3047c6eb7fcc5bf219b462c90170b110cfc9ceff511f3a22a9f",
+    "M6-train.zip": "54975f5ac28fd711c435b897395ac26b1a2f20f594704b57b6834062b8547680",
+    "M6-val.zip": "ce009e8ddeaf9373eac2c17820465ceb04875f7c9f5f1a68555df6cdc99f33aa",
+    "M6-velocity-credits.zip": "cc6f7d2aaaff0542a4c756e6c2d599c5627168110ad40ff6bd2082448c9d3d1c"
+  },
+  "files": {
+    "M6-dev-weights.zip": "582ab5fdd018dc82729572749bac37c43b72dba6922e67e1d15b88a85b858c96",
+    "M6-paired-reference.zip.001": "76e4e070414fa17b3815a336ee984279dc8858110432bdd3ea64abb1fdfdac98",
+    "M6-paired-reference.zip.002": "9907069e7800b34682e200508a072369e1a397b2fccf2d1ae83a26004bf1114e",
+    "M6-pilot-weights.zip": "14428c2df8e93b038bae574d4c6aea541ab686a63f5858655fd2f10bae1382bc",
+    "M6-synthetic-eval.zip.001": "44ed60acab970bed277cedac9397635f54b1efdd0206a2c5254b592b01238d73",
+    "M6-synthetic-eval.zip.002": "f579b4643e66720f4b07c076114a22ba02ccc9d2f4d0977b68ca497d09813584",
+    "M6-synthetic-eval.zip.003": "c99c68bdd58b3f198dd779ffd71949e6ccbcbebb484fec00166c531f39106cf9",
+    "M6-train.zip.001": "46f628db0ded4815a3807d28d53bf8453d5072bbe82598e8b7781682d04108dc",
+    "M6-train.zip.002": "07a58284416f86b802aace53ab4b7c143c59a1137db8135c220daa4169d521d4",
+    "M6-train.zip.003": "5a12f87512ae17271425dcf15506343f3c7ab0e7b52178e70a73592a3ee0c495",
+    "M6-train.zip.004": "57a28c30bbba18cb40ce2d807b822d4b9cfe9ee729f8bd0236adfee2c9a5cb70",
+    "M6-train.zip.005": "5d03bd1fbf58988c47c843fe89ca9a5e8961623f0c3ae1f24395a2ed968cab49",
+    "M6-train.zip.006": "0f1ee1ce43571c610af1837670ada08e4ecba265d631e38be79b22e34fb46128",
+    "M6-train.zip.007": "dea63b487a1b3d850b6dbf3f982cf7a695c201ea7cc9f93d8b6110f56ce1d983",
+    "M6-train.zip.008": "5b7b9ff663728276cb88e7ce618151cf47017590682a9b21287bd64f05230550",
+    "M6-train.zip.009": "e982cd068f8753490bc36a9147b54988a96de9868a16a708adc342b92ebe7141",
+    "M6-val.zip": "ce009e8ddeaf9373eac2c17820465ceb04875f7c9f5f1a68555df6cdc99f33aa",
+    "M6-velocity-credits.zip": "cc6f7d2aaaff0542a4c756e6c2d599c5627168110ad40ff6bd2082448c9d3d1c"
+  }
+}
