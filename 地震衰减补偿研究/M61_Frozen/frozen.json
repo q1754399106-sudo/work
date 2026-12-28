@@ -1,0 +1,23 @@
+{
+  "weights/M54_QTime_G_61001.pt": "41be46ac484ec1bb134e33228f48f9547ade6a68dd44ccb208901ff542d43fce",
+  "weights/M54_QTime_G_61002.pt": "82b2f32996531640a8c01cb164ee169c5d4a20a3ab2a902eeecb43574ce1ca60",
+  "weights/M54_QTime_G_61003.pt": "6bacf382b4b23c28af7f31cd1d0e241a9d79d5d140fc361f3edd8e1f14711d61",
+  "weights/M55_F_61001.pt": "adc025a2eca241654ffaefd19ba3146b16c876495592506b1f7c4d7c2c86f08a",
+  "weights/M55_F_61002.pt": "d792e050905e5bbff8a285298d07deaa41eb6d57ca65e403e6b5622d8ecb1b54",
+  "weights/M55_F_61003.pt": "053c35e2cdedf82363dc62481f015ac1c62d27e983116c1e9881b59f49abab8d",
+  "weights/M56_F75_61001.pt": "1b630c09057d5337727590516518ea43353ab2e12b59775fb26aacdc21ab4046",
+  "weights/M56_F75_61002.pt": "4877b97685ed2147d228c15555b24524893a5e44e60d917b8735fa247a909cb2",
+  "weights/M56_F75_61003.pt": "fb54c25c9e52923ce84bb32d612e6863000df915c86f457764bad3136e4d1eac",
+  "weights/M56_F90_61001.pt": "f986539631d25d8bd4e026d8f108c252f9be975114ae47292a5c0a0e8c4d5da6",
+  "weights/M56_F90_61002.pt": "f833e7248fd792e433ce6720abe305e4522cff7a598cb75516dccf2cf27c0608",
+  "weights/M56_F90_61003.pt": "a530bb6708786c0a502b7450c4fb7d45177f44ab36dba2551c8b698a6e7358dc",
+  "PLAN_ZH.md": "0eeb9906adeea2e91d286e918b3f3a77c42b49d3e205a9d968432ceb5e0eb077",
+  "scripts/generate.py": "42e88e40ec52dbb209b790ef9f8398349fc62a7287ec04355c4e818cfc71cc40",
+  "scripts/m53_config.py": "262e3b05c6de2244dcebc856e6a6c9c78a26bb72be2ec70901a8a3c221f38901",
+  "scripts/m53_models.py": "ca0d3473bcd552b687b47f5de39055534da2a4c90610c6efac329e2e364ed43b",
+  "scripts/wang.py": "4d6e7a57442af3b53d518f888ff744fe8d16194787b46d284cdc9bf65bbb71cb",
+  "baseline_1ed17fad/scripts/datasets_multisurvey.py": "4f1304ae776436995008d90b1808a411fa05ff95c257ae0d3023160d9557b4be",
+  "baseline_1ed17fad/scripts/metrics_jointq.py": "aaf5e1c05b10a971a5389cacd3b37b7d6908ed7aa799209a5913b44551dfc86a",
+  "baseline_1ed17fad/scripts/models_jointq.py": "b2c94d24ff4f4b2d21734f574368feb4189a4e7dc36c5920d235f64af41a5f14",
+  "baseline_1ed17fad/scripts/physics_jointq.py": "adeb082dda3ac25228c871b64b5f62f4e6e8a454b6069701a2229257edd8b9fe"
+}

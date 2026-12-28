@@ -1,0 +1,11 @@
+{
+  "standard": false,
+  "gain": true,
+  "lower": true,
+  "seeds": true,
+  "constant": true,
+  "phase": true,
+  "noise": true,
+  "tail": false,
+  "proceed": false
+}
