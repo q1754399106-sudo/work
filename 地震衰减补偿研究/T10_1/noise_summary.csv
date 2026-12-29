@@ -1,0 +1,3 @@
+section,model,true_sigma,true_sigma_sd,sigma,sigma_sd,rho,rho_sd,support,support_sd,gain,gain_sd
+native,T101,0.175006,9e-05,0.178132,0.000526,0.3,0.0,0.303698,0.042026,0.402411,0.023296
+white,T101,0.175133,7.3e-05,0.167713,0.003363,0.094722,0.003332,0.736763,0.022005,0.638513,0.01

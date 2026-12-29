@@ -1,0 +1,17 @@
+T101 control 91 {'sigma': 0.1578359603881836, 'rho': 0.07084422558546066, 'support': 1.0, 'gain': 0.9398163557052612}
+T101 marmousi 91 {'sigma': 0.16342715919017792, 'rho': 0.08041112124919891, 'support': 1.0, 'gain': 0.8296743631362915}
+T101 viking_white 91 {'sigma': 0.17314046621322632, 'rho': 0.09379062801599503, 'support': 0.37114080786705017, 'gain': 0.24370494484901428}
+T101 viking_ar 91 {'sigma': 0.15169255435466766, 'rho': 0.6580563187599182, 'support': 0.2410362958908081, 'gain': 0.16361334919929504}
+T101 91 packets done
+field 91 {'section': 'Q50', 'model': 'T101', 'seed': 91, 'rms_gain': np.float64(2.069664415062666), 'late_hf_gain': np.float64(3.1405687480825715), 'residual': np.float64(0.1146003495191409), 'input_adjacent': np.float64(0.9629899142030449), 'output_adjacent': np.float32(0.96982646), 'relative_to_Q50': np.float32(0.0), 'rho': 0.0003336683730594814, 'sigma_std': 0.004999999888241291}
+field 91 {'section': 'Q40', 'model': 'T101', 'seed': 91, 'rms_gain': np.float64(2.5504673832761435), 'late_hf_gain': np.float64(3.2007974943606734), 'residual': np.float64(0.13322472875908722), 'input_adjacent': np.float64(0.9629899142030449), 'output_adjacent': np.float32(0.97053933), 'relative_to_Q50': np.float32(0.50153667), 'rho': 0.0003336683730594814, 'sigma_std': 0.004999999888241291}
+field 91 {'section': 'Q60', 'model': 'T101', 'seed': 91, 'rms_gain': np.float64(1.818489616906247), 'late_hf_gain': np.float64(3.105008406463437), 'residual': np.float64(0.10039390876307383), 'input_adjacent': np.float64(0.9629899142030449), 'output_adjacent': np.float32(0.9695993), 'relative_to_Q50': np.float32(0.27360448), 'rho': 0.0003336683730594814, 'sigma_std': 0.004999999888241291}
+repeat native 91 0 0.8745440161633398
+repeat white 91 0 1.2578123552756457
+repeat native 91 1 1.1630693149235116
+repeat white 91 1 1.2187422368105205
+repeat native 91 2 1.0629504917542245
+repeat white 91 2 1.7129963502092436
+no_weak control 91 {'sigma': 0.15835243463516235, 'rho': 0.07097328454256058, 'support': 1.0, 'gain': 0.9393031597137451}
+no_weak marmousi 91 {'sigma': 0.16393770277500153, 'rho': 0.0805264338850975, 'support': 1.0, 'gain': 0.8294496536254883}
+no_weak 91 packets done
