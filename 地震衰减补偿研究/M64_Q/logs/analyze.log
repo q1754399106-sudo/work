@@ -1,0 +1,1 @@
+{'proceed': False, 'train': {'gain': False, 'win256': True, 'win384': True, 'strong': True, 'noise': True}, 'spatial': False, 'controls': {'q60': False, 'mean': True, 'swap': True}, 'redesign': {'hist': False, 'edge': False}}

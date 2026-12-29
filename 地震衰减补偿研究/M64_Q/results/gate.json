@@ -1,0 +1,20 @@
+{
+  "proceed": false,
+  "train": {
+    "gain": false,
+    "win256": true,
+    "win384": true,
+    "strong": true,
+    "noise": true
+  },
+  "spatial": false,
+  "controls": {
+    "q60": false,
+    "mean": true,
+    "swap": true
+  },
+  "redesign": {
+    "hist": false,
+    "edge": false
+  }
+}

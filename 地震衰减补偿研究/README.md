@@ -471,3 +471,4 @@
 - [T9_3 · 深部高频自适应校正](T9_3/)
 - [X3R_pilot · 复现实验](X3R_pilot/)
 - [uq_rtm_p4_7_gain_allocation_20261212 · 等增益逐样本分配](uq_rtm_p4_7_gain_allocation_20261212/)
+- [M6.4 物理归因与 Q 敏感性实验](M64_Q/RESULTS_ZH.md) · M5.6 加三步 Wang 迭代，窗内 Q 与前史、边界配对消融
