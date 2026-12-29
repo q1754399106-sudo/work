@@ -418,3 +418,4 @@
 - [M6 预测 Q 可微物理耦合](M6_PhysicsCoupled/reports/核心实验与下一阶段_ZH.md) · 三种子开发研究，含反例与配对统计。
 - [M6.1 冻结移窗实验](M61_Frozen/RESULTS_ZH.md) · M5.6 加三步 Wang 迭代，独立开发样本
 - [M6.2 噪声感知自适应实验](M62_Adaptive/RESULTS_ZH.md) · M5.6 加三步 Wang 迭代，独立开发样本
+- [M6.3 独立确认与噪声校准实验](M63_Calibration/RESULTS_ZH.md) · M5.6 加三步 Wang 迭代，独立确认未通过强噪声门槛

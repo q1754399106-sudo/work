@@ -1,0 +1,42 @@
+{
+  "proceed": false,
+  "checks": {
+    "adaptive": {
+      "mean": true,
+      "lower": true,
+      "seeds": true,
+      "phase": true,
+      "noise": true,
+      "tail": true,
+      "standard": true,
+      "strongSNR": true,
+      "strongNoise": false,
+      "vsFixedNoise": true,
+      "vsFixedSNR": false
+    },
+    "cal": {
+      "mean": true,
+      "lower": true,
+      "seeds": true,
+      "phase": true,
+      "noise": true,
+      "tail": true,
+      "standard": true,
+      "strongSNR": true,
+      "strongNoise": false,
+      "vsFixedNoise": true,
+      "vsFixedSNR": false
+    },
+    "extra": {
+      "recover": true,
+      "preserve": true,
+      "mae256": false,
+      "mae384": false
+    },
+    "step": {
+      "improve": false,
+      "preserve": false,
+      "safe": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "USER_HOME/Documents\ChatGPT\��ᱨ��\M63_Calibration\scripts\run.py", line 77, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\pcdl6\env\Lib\site-packages\torch\utils\_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "USER_HOME/Documents\ChatGPT\��ᱨ��\M63_Calibration\scripts\run.py", line 45, in main
+    check();ds=data();test(ds)
+    ^^^^^^^
+  File "USER_HOME/Documents\ChatGPT\��ᱨ��\M63_Calibration\scripts\core.py", line 8, in check
+    assert hashlib.sha256(Path(k).read_bytes()).hexdigest()==v,k
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: PLAN_ZH.md
