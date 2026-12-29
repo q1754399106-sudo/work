@@ -1,0 +1,61 @@
+F-11 A res1 C2 only 0.308 t_nom 0.000 t_cal 0.000 | median SE 27.42 needs 3.67 => trace ratio (SE~1/sqrt N) 56 | mean eta of ON samples None bias -1.31 +- 1.58 bias median -0.37
+F-11 A res2 C2 only 0.450 t_nom 0.025 t_cal 0.010 | median SE 16.52 needs 3.45 => trace ratio (SE~1/sqrt N) 23 | mean eta of ON samples 26.526478123189587 bias -0.05 +- 0.98 bias median 0.04
+F-1 A res1 C2 only 0.510 t_nom 0.052 t_cal 0.033 | median SE 14.05 needs 3.67 => trace ratio (SE~1/sqrt N) 15 | mean eta of ON samples 28.08455855316459 bias -1.30 +- 0.85 bias median -1.11
+F-1 A res2 C2 only 0.750 t_nom 0.157 t_cal 0.083 | median SE 8.64 needs 3.45 => trace ratio (SE~1/sqrt N) 6 | mean eta of ON samples 23.567248108478097 bias 0.19 +- 0.51 bias median 0.56
+res1 gamma!=0 eta0: false-on>0.05 in 12/24, max 0.891, |mean|>1 in 24, >1.667 in 24
+   rho 1 p10 range [0.108, 0.725] cells>=.5: 3/6
+   rho 0.97 p10 range [0.008, 0.573] cells>=.5: 1/6
+   rho 0.9 p10 range [0.0, 0.383] cells>=.5: 0/6
+   rho 0.7 p10 range [0.0, 0.226] cells>=.5: 0/6
+   rho 0.3 p10 range [0.0, 0.146] cells>=.5: 0/6
+   rho 0 p10 range [0.0, 0.117] cells>=.5: 0/6
+  closed form |bias-mean| at eta0 rho=1: max 7.29
+  gcrit range 0.01648054708605089 0.1570255908568502
+res2 gamma!=0 eta0: false-on>0.05 in 12/24, max 0.874, |mean|>1 in 24, >1.667 in 22
+   rho 1 p10 range [0.212, 0.982] cells>=.5: 5/6
+   rho 0.97 p10 range [0.064, 0.908] cells>=.5: 3/6
+   rho 0.9 p10 range [0.02, 0.716] cells>=.5: 2/6
+   rho 0.7 p10 range [0.007, 0.441] cells>=.5: 0/6
+   rho 0.3 p10 range [0.009, 0.293] cells>=.5: 0/6
+   rho 0 p10 range [0.014, 0.258] cells>=.5: 0/6
+  closed form |bias-mean| at eta0 rho=1: max 5.43
+  gcrit range 0.027883681595462374 0.26649401239602427
+gate worse than OFF: G1 wide res1 eta 4 c 0 rel +0.258 ci [0.18, 0.336]
+gate worse than OFF: G5 wide res1 eta 4 c 0 rel +1.729 ci [1.395, 2.063]
+gate worse than OFF: G5 wide res2 eta 4 c 0 rel +0.510 ci [0.384, 0.636]
+gate worse than OFF: G7 mid res1 eta 4 c 0 rel +0.352 ci [0.265, 0.44]
+gate worse than OFF: G7 mid res2 eta 4 c 0 rel +0.096 ci [0.033, 0.16]
+gate worse than OFF: G7 std res1 eta 4 c 0 rel +0.835 ci [0.638, 1.031]
+gate worse than OFF: G7 std res2 eta 4 c 0 rel +0.688 ci [0.5, 0.875]
+gate worse than OFF: G8 wide res1 eta 4 c 0 rel +0.587 ci [0.451, 0.723]
+gate worse than OFF: G8 wide res2 eta 4 c 0 rel +0.123 ci [0.055, 0.191]
+gate worse than OFF: G1 wide res1 eta 4 c -0.8 rel +0.235 ci [0.16, 0.31]
+gate worse than OFF: G5 wide res1 eta 4 c -0.8 rel +2.475 ci [2.055, 2.894]
+gate worse than OFF: G5 wide res2 eta 4 c -0.8 rel +0.886 ci [0.71, 1.061]
+gate worse than OFF: G7 mid res1 eta 4 c -0.8 rel +0.414 ci [0.308, 0.521]
+gate worse than OFF: G7 mid res2 eta 4 c -0.8 rel +0.240 ci [0.151, 0.329]
+gate worse than OFF: G7 std res1 eta 4 c -0.8 rel +1.292 ci [0.985, 1.598]
+gate worse than OFF: G7 std res2 eta 4 c -0.8 rel +1.382 ci [1.05, 1.715]
+gate worse than OFF: G8 wide res1 eta 4 c -0.8 rel +0.509 ci [0.381, 0.637]
+gate worse than OFF: G8 wide res2 eta 4 c -0.8 rel +0.117 ci [0.05, 0.183]
+gate worse than OFF: G1 wide res1 eta 4 c -0.4 rel +0.237 ci [0.162, 0.312]
+gate worse than OFF: G5 wide res1 eta 4 c -0.4 rel +2.052 ci [1.679, 2.424]
+gate worse than OFF: G5 wide res2 eta 4 c -0.4 rel +0.671 ci [0.523, 0.819]
+gate worse than OFF: G7 mid res1 eta 4 c -0.4 rel +0.378 ci [0.284, 0.472]
+gate worse than OFF: G7 mid res2 eta 4 c -0.4 rel +0.154 ci [0.081, 0.227]
+gate worse than OFF: G7 std res1 eta 4 c -0.4 rel +1.014 ci [0.774, 1.253]
+gate worse than OFF: G7 std res2 eta 4 c -0.4 rel +0.938 ci [0.694, 1.182]
+gate worse than OFF: G8 wide res1 eta 4 c -0.4 rel +0.533 ci [0.404, 0.662]
+gate worse than OFF: G8 wide res2 eta 4 c -0.4 rel +0.112 ci [0.047, 0.178]
+gate worse than OFF: G1 wide res1 eta 4 c 0.4 rel +0.288 ci [0.205, 0.372]
+gate worse than OFF: G5 wide res1 eta 4 c 0.4 rel +1.463 ci [1.162, 1.765]
+gate worse than OFF: G5 wide res2 eta 4 c 0.4 rel +0.395 ci [0.287, 0.503]
+gate worse than OFF: G7 mid res1 eta 4 c 0.4 rel +0.354 ci [0.267, 0.44]
+gate worse than OFF: G7 mid res2 eta 4 c 0.4 rel +0.049 ci [-0.009, 0.107]
+gate worse than OFF: G7 std res1 eta 4 c 0.4 rel +0.706 ci [0.536, 0.876]
+gate worse than OFF: G7 std res2 eta 4 c 0.4 rel +0.553 ci [0.399, 0.707]
+gate worse than OFF: G8 wide res1 eta 4 c 0.4 rel +0.666 ci [0.519, 0.813]
+gate worse than OFF: G8 wide res2 eta 4 c 0.4 rel +0.150 ci [0.079, 0.222]
+gate worse than OFF: G7 std res1 eta 10 c -0.8 rel +0.107 ci [0.037, 0.177]
+gate worse than OFF: G7 std res1 eta 10 c -0.4 rel +0.033 ci [-0.025, 0.09]
+jk/sd G1 R1 range 0.6946079967193306 0.7224749072926923

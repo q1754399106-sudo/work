@@ -1,0 +1,4 @@
+failed version reproduced by the +p doubling alone: max diff 0.935810674316083
+repaired vs auditor: max diff 0.00013396017610389777
+mean shift caused by bug  res1 -1.541 res2 -2.838
+{'S1': (1.7965748458342834e-14, True), 'S2': (1.4566126083082054e-13, True), 'S3': (0.0, True), 'S4': (4.574118861455645e-13, True), 'S5': (0.00013396017609323962, True)}

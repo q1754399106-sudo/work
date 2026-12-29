@@ -1,0 +1,28 @@
+F-11 A curves ['DEPTH', 'ABDCQF01', 'ABDCQF02', 'ABDCQF03', 'ABDCQF04', 'BS', 'CALI', 'DRHO', 'DT', 'DTS', 'GR', 'NPHI', 'PEF', 'RACEHM', 'RACELM', 'RD', 'RHOB', 'RM', 'ROP', 'RPCEHM', 'RPCELM', 'RT']
+  short seg MD 3547.6-3723.6 twt 0.076
+  seg (np.float64(2582.4), np.float64(3527.3)) (np.float64(2395.2584), np.float64(2891.9983168316835)) twt 0.256902 n 9450 miss 127 (after filter only 97) nd 128
+  K 0.26952758370669283 0.26952758370669283  max|dSigma| 5.684341886080802e-14  corr [0.82029693 0.9257579  0.57866116] [0.8202969316905017, 0.9257579039714764, 0.5786611583657296]
+  corrAB -0.6835156899200442 -0.6835156899200449  A->B regression slope -1.2406549734232855
+  coeff diff 3.608224830031759e-16
+  same-seed bootstrap coeff diff 2.525757381022231e-15
+  short seg MD 3546.6-3724.6 twt 0.077
+  short seg MD 3547.6-3723.6 twt 0.076
+  sensitivity coeff diff [3.3306690738754696e-16, 2.7755575615628914e-16, 4.440892098500626e-16]
+  CALI-BS>2 frac all 0.0
+F-1 A curves ['DEPTH', 'ABDCQF01', 'ABDCQF02', 'ABDCQF03', 'ABDCQF04', 'BS', 'CALI', 'DRHO', 'DT', 'DTS', 'GR', 'NPHI', 'PEF', 'RACEHM', 'RACELM', 'RHOB', 'ROP', 'RPCEHM', 'RPCELM', 'RT']
+  seg (np.float64(2619.3), np.float64(3642.3)) (np.float64(2416.7712316715542), np.float64(3156.2755970149256)) twt 0.374018 n 10231 miss 24 (after filter only 7) nd 187
+  K 0.29958719145676754 0.29958719145676754  max|dSigma| 6.394884621840902e-14  corr [0.97618083 0.84521525 0.81463133] [0.9761808254410359, 0.8452152547913123, 0.8146313340503643]
+  corrAB -0.9588545441336318 -0.9588545441336325  A->B regression slope -1.5800655851448513
+  coeff diff 1.9984014443252818e-15
+  same-seed bootstrap coeff diff 4.107825191113079e-15
+  sensitivity coeff diff [8.881784197001252e-16, 1.5543122344752192e-15, 5.551115123125783e-16]
+  CALI-BS>2 frac all 0.0
+forward: realisations 600 max|diff| h10 4.53e-04 h0 3.45e-04 163s
+mine F-11 A res1 P=0.0000 CI=[0.0000,0.0367] FAIL max boot P 0.075 sens [0. 0. 0.] | est mean 8.69 sd 38.66 median 9.63 mean SE 28.24 frac<1.67 0.443 frac>33.3 0.248
+mine F-11 A res2 P=0.0100 CI=[0.0000,0.1268] FAIL max boot P 0.180 sens [0.00166667 0.00833333 0.01      ] | est mean 9.95 sd 24.06 median 10.04 mean SE 16.96 frac<1.67 0.372 frac>33.3 0.178
+mine F-1 A res1 P=0.0333 CI=[0.0016,0.1300] FAIL max boot P 0.160 sens [0.         0.035      0.03166667] | est mean 8.70 sd 20.79 median 8.89 mean SE 14.67 frac<1.67 0.380 frac>33.3 0.110
+mine F-1 A res2 P=0.0833 CI=[0.0133,0.2900] FAIL max boot P 0.355 sens [0.01       0.085      0.08333333] | est mean 10.19 sd 12.42 median 10.56 mean SE 8.95 frac<1.67 0.212 frac>33.3 0.038
+npz F-11 A res1 P=0.0000 CI=[0.0000,0.0367] FAIL max boot P 0.075 sens [0. 0. 0.] | est mean 8.69 sd 38.66 median 9.63 mean SE 28.24 frac<1.67 0.443 frac>33.3 0.248
+npz F-11 A res2 P=0.0100 CI=[0.0000,0.1268] FAIL max boot P 0.180 sens [0.00166667 0.00833333 0.01      ] | est mean 9.95 sd 24.06 median 10.04 mean SE 16.96 frac<1.67 0.372 frac>33.3 0.178
+npz F-1 A res1 P=0.0333 CI=[0.0016,0.1300] FAIL max boot P 0.160 sens [0.         0.035      0.03166667] | est mean 8.70 sd 20.79 median 8.89 mean SE 14.67 frac<1.67 0.380 frac>33.3 0.110
+npz F-1 A res2 P=0.0833 CI=[0.0133,0.2900] FAIL max boot P 0.355 sens [0.01       0.085      0.08333333] | est mean 10.19 sd 12.42 median 10.56 mean SE 8.95 frac<1.67 0.212 frac>33.3 0.038

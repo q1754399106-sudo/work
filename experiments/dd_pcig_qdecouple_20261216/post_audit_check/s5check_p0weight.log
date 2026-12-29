@@ -1,0 +1,4 @@
+w(p=0)=0  max diff 1.929116
+w(p=0)=1  max diff 0.935811
+w(p=0)=2  max diff 1.3795e-04
+linspace midpoint P[100] = -5.421010862427522e-20 (not ==0), so failed code gave p=0 weight 2

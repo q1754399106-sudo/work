@@ -1,0 +1,9 @@
+G9 rank 40 seeds max diff 0.001388888888888884
+perm summary diff 0.0 0.0 0.0
+perm summary diff 0.0 0.0 0.0
+perm summary diff 0.0 0.0 0.0
+perm summary diff 0.0 0.0 0.0
+F-11 A res 1 false_on 0.0 0.0 loss reduction {'W1b20': (0.0, 0.0), 'UQWSym20': (0.0, 0.0), 'ideal': (0.0, 0.0)}
+F-11 A res 2 false_on 0.005 0.005 loss reduction {'W1b20': (-0.1288, -0.1288), 'UQWSym20': (-0.0949, -0.0949), 'ideal': (-0.5694, -0.5694)}
+F-1 A res 1 false_on 0.005 0.005 loss reduction {'W1b20': (-0.4183, -0.4183), 'UQWSym20': (-0.3348, -0.3348), 'ideal': (-0.4984, -0.4984)}
+F-1 A res 2 false_on 0.025 0.025 loss reduction {'W1b20': (-0.7388, -0.7388), 'UQWSym20': (-0.5151, -0.5151), 'ideal': (-2.5559, -2.5559)}
