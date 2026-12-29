@@ -34,12 +34,12 @@ def evidence(y,a,pn,dt=.002):
     height,idx=bank.abs().max(0)
     return height,idx
 
-def rescue(y,a,pn,z,conf):
+def rescue(y,a,pn):
     height,idx=evidence(y,a,pn)
     # Require both a high matched score and support from nearby event picks.
     mask=F.max_pool2d(height[None,None],(7,1),1,(3,0))
     consensus=F.avg_pool2d(mask,(1,11),1,(0,5),count_include_pad=False)[0,0]
-    ok=((consensus-3.7)/1.45).clamp(0,1)
+    ok=((consensus-3.65)/.95).clamp(0,1)
     win=F.max_pool2d(ok[None,None],(21,1),1,(10,0))
     win=F.avg_pool2d(win,(11,3),1,(5,1),count_include_pad=False)[0,0]
     return win

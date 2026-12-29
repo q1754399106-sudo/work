@@ -14,7 +14,7 @@ def score_one(name,data,s,key,z,reg):
 
 def read(path):
     with path.open() as f:
-        return [{k:v if k in ('section','model') else float(v) for k,v in row.items() if v!=''} for row in csv.DictReader(f)]
+        return [{k:v if k in ('section','model','noise') else float(v) for k,v in row.items() if v!=''} for row in csv.DictReader(f)]
 
 def save(name,rows):
     keys=dict.fromkeys(k for row in rows for k in row)
@@ -126,3 +126,4 @@ if __name__=='__main__':
                 paired(s)
             elif task=='field':volve(s)
             else:synthetic(s,task)
+

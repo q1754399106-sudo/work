@@ -3,7 +3,7 @@
 - **实验编号**：`pcdl_ac_combo_search_20261224`（与冻结只读的 v1/v2 完全隔离）
 - **计算设备**：`cuda` | **Stage 1 全量组合**：`4×4 = 16` | **Stage 2 独立种子**：`3`（`[20261224, 20261225, 20261226]`）
 - **Stage 2 综合主推（优先满足实测安全 C4）**：`T4_UnrolledProx__X0_None_1D` | **合成最高分**：`T4_UnrolledProx__X0_None_1D` | **最优 2D 组合**：`T4_UnrolledProx__X2_Bilateral`
-- **冻结方案与哈希**：[PLAN_ZH.md](../地震衰减补偿研究/pcdl_ac_combo_search_20261224/PLAN_ZH.md)、[PRE_RUN_HASHES.json](../地震衰减补偿研究/pcdl_ac_combo_search_20261224/PRE_RUN_HASHES.json)
+- **冻结方案与哈希**：[PLAN_ZH.md](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_combo_search_20261224/PLAN_ZH.md)、[PRE_RUN_HASHES.json](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_combo_search_20261224/PRE_RUN_HASHES.json)
 
 ## 0. 预登记门控与综合裁决（未通过项优先直述）
 
@@ -59,7 +59,7 @@
 
 **反超主推 / 恶化项核查（Stage 1 16 组合，相对综合主推 `T4_UnrolledProx__X0_None_1D` 合成均分 `10.75`）**：合成均分高于主推的组合：T4_UnrolledProx__X3_LocalAttn(10.95), T4_UnrolledProx__X2_Bilateral(10.87), T4_UnrolledProx__X1_CNN_NoLN(10.86)；合格池（同时满足合成 OOB≤3x 与 Volve 零泄露安全）通过数：`0/16`；最佳无监督同权经典合成均分为 `9.29 dB`。
 
-![Stage 1 4x4 Heatmaps](../地震衰减补偿研究/pcdl_ac_combo_search_20261224/figures/fig1_stage1_4x4_heatmaps.png)
+![Stage 1 4x4 Heatmaps](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_combo_search_20261224/figures/fig1_stage1_4x4_heatmaps.png)
 
 ### 表 1C：按时间主干（行均值）与按横向模块（列均值）的因子边际汇总
 
@@ -112,7 +112,7 @@
 
 **反超主推 / 恶化项核查（Stage 2 5dB，相对 `T4_UnrolledProx__X0_None_1D`）**：盲测全段反超：无；深层反超：无；断层核区反超：无。
 
-![Stage 2 3-Seed Comparison](../地震衰减补偿研究/pcdl_ac_combo_search_20261224/figures/fig2_stage2_3seed_comparison.png)
+![Stage 2 3-Seed Comparison](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_combo_search_20261224/figures/fig2_stage2_3seed_comparison.png)
 
 ## 3. Stage 2B：北海 Volve F-11A 实测 3 种子零泄露复核（单井 $N=1$）
 
@@ -130,7 +130,7 @@
 
 **反超主推 / 恶化项核查（Volve 3 种子，单井 $N=1$）**：`L0` 高于 `T4_UnrolledProx__X0_None_1D`(+0.3221)：Uncomp(+0.3274), T4_UnrolledProx__X2_Bilateral(+0.3222)；OOB 比主推更干净（<5.47x）：Uncomp(1.00x), ACS(1.20x), ACI_1D_Tw_Unsup(1.85x), ACI_2D_Tw_Unsup(1.28x), ACI_2D_Dip_Tw_Unsup(1.08x), T4_UnrolledProx__X3_LocalAttn(4.62x), T4_UnrolledProx__X2_Bilateral(5.25x)；注：$N=1$ 单井差值 $|\Delta r| < 0.01$ 属统计不可区分。
 
-![Volve Field Comparison](../地震衰减补偿研究/pcdl_ac_combo_search_20261224/figures/fig4_volve_field_comparison.png)
+![Volve Field Comparison](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_combo_search_20261224/figures/fig4_volve_field_comparison.png)
 
 ## 4. Stage 2C & 2D：Q 误差、时空变 $Q(t,x)$ 压力测试与 `+lam_lat` / `+SS` 消融
 
@@ -171,7 +171,7 @@
 
 **反超主推 / 恶化项核查（Stage 2D 消融）**：上表同时列出 15 dB 与 5 dB 盲测及断层核区变化；任何加 `+lam_lat` 或 `+SS` 导致断层退化或全段下降的项均直观可见，无删列隐藏。
 
-![Stage 2 Stress & Ablations](../地震衰减补偿研究/pcdl_ac_combo_search_20261224/figures/fig3_stage2_stress_ablations.png)
+![Stage 2 Stress & Ablations](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_combo_search_20261224/figures/fig3_stage2_stress_ablations.png)
 
 ## 5. 代码—主张逐行接线核查（铁律 #2）
 
@@ -201,7 +201,7 @@
 
 ## 7. 事后参数定标复核：修复 Volve `f_max = 58.0 Hz` 后的实测结果（非预登记确认，绝不覆盖第 0 节 C4 FAIL）
 
-> **严格口径声明（铁律 #4）**：本节数据来自独立脚本 [run_posthoc_volve_fmax_check.py](../地震衰减补偿研究/pcdl_ac_combo_search_20261224/scripts/run_posthoc_volve_fmax_check.py) 与原始产物 [posthoc_volve_fmax58.json](../地震衰减补偿研究/pcdl_ac_combo_search_20261224/results/posthoc_volve_fmax58.json)，仅将 Volve 带外截止频由误标的 `112.5 Hz` 恢复为与 v2 一致的 `58.0 Hz`，不改动任何 10 份冻结文件，也不改变第 0 节 **5/7 PASS（C3、C4 FAIL）** 的正式预登记裁决。
+> **严格口径声明（铁律 #4）**：本节数据来自独立脚本 [run_posthoc_volve_fmax_check.py](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_combo_search_20261224/scripts/run_posthoc_volve_fmax_check.py) 与原始产物 [posthoc_volve_fmax58.json](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_combo_search_20261224/results/posthoc_volve_fmax58.json)，仅将 Volve 带外截止频由误标的 `112.5 Hz` 恢复为与 v2 一致的 `58.0 Hz`，不改动任何 10 份冻结文件，也不改变第 0 节 **5/7 PASS（C3、C4 FAIL）** 的正式预登记裁决。
 
 ### 表 7A：Volve F-11A 事后 `f_max = 58.0 Hz` 复核（`T4` 四强 3 种子 + 全部 16 组合单种子摘要）
 

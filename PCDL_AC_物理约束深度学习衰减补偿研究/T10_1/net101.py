@@ -83,6 +83,8 @@ class Adaptive(nn.Module):
         sub=(ff>=43)&(ff<=62)
         support=((p[sub].mean()/(pn[sub].mean()+1e-10)-1.08)/.95).clamp(0,1)
         g=1+high*(gain-1)
+        unrestricted=g
+        recovered=None
         if mode not in ('raw','no_guard'):
             if mode=='global' or self.training:
                 # Training regularizer, retained as the global ablation.
@@ -110,10 +112,21 @@ class Adaptive(nn.Module):
                 g=g*(1-high*(1-ceiling[None,None,:]))
                 stop=((freq-21)/11).clamp(0,1)
                 g=g*(1-stop*(1-conf[None,None,:]))
+                if mode!='no_rescue':
+                    from coherent import rescue
+                    mask=rescue(y,a,pn)
+                    valid=F.interpolate((1-conf)[None,None],size=len(y),mode='linear',align_corners=True).view(-1,1)
+                    # A physically matched isolated packet can raise conf itself.
+                    # Allow it through when surrounding frames are otherwise quiet.
+                    quiet=1-F.avg_pool1d(mask.mean(1)[None,None],129,1,64,count_include_pad=False).view(-1,1)
+                    recovered=mask*torch.maximum(valid,((quiet-.25)/.4).clamp(0,1))
             if pn[sub].mean()<1.e-5:
                 cap=3*(ey/ez).sqrt()
                 g=torch.minimum(g,1+high*(cap-1))
         pred=torch.istft(v*g,n,16,window=win,length=len(y)).T
+        if recovered is not None and recovered.max()>0:
+            missing=torch.istft(v*(unrestricted-g).clamp_min(0),n,16,window=win,length=len(y)).T
+            pred=pred+recovered*missing
         return pred,(stats[0],stats[1],support,g[:,(f>=40)&(f<=70)].mean(),z)
 
 def restore101(seed,variant='full'):

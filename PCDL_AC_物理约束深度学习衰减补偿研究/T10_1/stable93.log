@@ -1,0 +1,11 @@
+93 viking_white
+93 viking_ar
+field 93 {'section': 'Q50', 'model': 'T101', 'seed': 93, 'rms_gain': np.float64(2.0655736549596884), 'late_hf_gain': np.float64(3.151475130906694), 'residual': np.float64(0.10337307413049122), 'input_adjacent': np.float64(0.9629899142030449), 'output_adjacent': np.float32(0.96819997), 'relative_to_Q50': np.float32(0.0), 'rho': 0.002770562656223774, 'sigma_std': 0.004999999888241291}
+field 93 {'section': 'Q40', 'model': 'T101', 'seed': 93, 'rms_gain': np.float64(2.538742326261362), 'late_hf_gain': np.float64(3.2113011186611153), 'residual': np.float64(0.12445970508125534), 'input_adjacent': np.float64(0.9629899142030449), 'output_adjacent': np.float32(0.96904725), 'relative_to_Q50': np.float32(0.50097877), 'rho': 0.002770562656223774, 'sigma_std': 0.004999999888241291}
+field 93 {'section': 'Q60', 'model': 'T101', 'seed': 93, 'rms_gain': np.float64(1.8203611853323958), 'late_hf_gain': np.float64(3.1151254645063307), 'residual': np.float64(0.08598259178901568), 'input_adjacent': np.float64(0.9629899142030449), 'output_adjacent': np.float32(0.96767867), 'relative_to_Q50': np.float32(0.27226067), 'rho': 0.002770562656223774, 'sigma_std': 0.004999999888241291}
+repeat native 93 0 0.8249877826173029
+repeat white 93 0 1.4114461643031264
+repeat native 93 1 1.0793452632543323
+repeat white 93 1 1.2655212435066756
+repeat native 93 2 0.9640267587483833
+repeat white 93 2 1.8221424600914993

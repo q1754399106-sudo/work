@@ -3,7 +3,7 @@
 - **实验编号**：`pcdl_ac_lateral_v2_20261224`（与冻结只读的 v1 `pcdl_ac_lateral_20261224` 完全隔离）
 - **计算设备**：`cuda` | **E2 独立种子数**：`3`（`[20261224, 20261225, 20261226]`）
 - **主推 2D 无监督候选**：`PCDL_2D_DipWarpNet_US`（按 15/5 dB 均值从 `DipWarpNet_US` / `StructNet_v2_US` 自动选出）
-- **冻结方案与哈希**：[PLAN_ZH.md](../地震衰减补偿研究/pcdl_ac_lateral_v2_20261224/PLAN_ZH.md)、[PRE_RUN_HASHES.json](../地震衰减补偿研究/pcdl_ac_lateral_v2_20261224/PRE_RUN_HASHES.json)
+- **冻结方案与哈希**：[PLAN_ZH.md](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_v2_20261224/PLAN_ZH.md)、[PRE_RUN_HASHES.json](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_v2_20261224/PRE_RUN_HASHES.json)
 
 ## 0. 预登记门控与止损线裁决（未通过项优先直述）
 
@@ -51,7 +51,7 @@
 
 **反超主推 / 恶化项核查（E1 noisy_15db）**：Q=25: ACI_1D_Tw_Oracle(9.52)
 
-![v2 E1](../地震衰减补偿研究/pcdl_ac_lateral_v2_20261224/figures/fig1_v2_e1.png)
+![v2 E1](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_v2_20261224/figures/fig1_v2_e1.png)
 
 ## 2. 实验 E2：Marmousi-II 3 种子严格公平对决（全部经典基线已补齐同款 $\mathbf{T}$ 权）
 
@@ -115,7 +115,7 @@
 
 **反超主推 / 恶化项核查（纯横向边际）**：相对严格 1D 同构对照，`PCDL_2D_DipWarpNet_US` 纯横向净增益为 15 dB `-0.06 dB`（断层 `-0.04 dB`）、5 dB `+0.25 dB`（断层 `-0.13 dB`）；相对无监督同权经典 `ACI_2D_Dip_Tw_Unsup` 差值为 15 dB `-4.87 dB`、5 dB `-1.89 dB`。
 
-![v2 E2 Fair Comparison](../地震衰减补偿研究/pcdl_ac_lateral_v2_20261224/figures/fig2_v2_e2_fair_comparison.png)
+![v2 E2 Fair Comparison](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_v2_20261224/figures/fig2_v2_e2_fair_comparison.png)
 
 ## 3. 实验 E3：Q 误差（含 3 点 UQ 消融）与时空变 $Q(t,x)$ 公平对决
 
@@ -147,7 +147,7 @@
 
 **反超主推 / 恶化项核查（E3c，相对 `PCDL_2D_DipWarpNet_US_ExactVarQ`=6.38 dB）**：反超方法：ACI_1D_Tw_ConstQ_Mismatch(10.90), ACI_2D_Dip_Tw_ConstQ_Mismatch(10.90), PCDL_2D_DipWarpNet_US_ConstQ_Mismatch(8.26), ACI_1D_Tw_ExactVarQ(13.18), ACI_2D_Dip_Tw_ExactVarQ(13.17), PCDL_1D_MatchedResBiGRU_US_ExactVarQ(6.64), PCDL_2D_StructNet_v2_US_ExactVarQ(6.86)。
 
-![v2 E3 Q-err UQ VarQ](../地震衰减补偿研究/pcdl_ac_lateral_v2_20261224/figures/fig3_v2_e3_qerr_uq_varq.png)
+![v2 E3 Q-err UQ VarQ](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_v2_20261224/figures/fig3_v2_e3_qerr_uq_varq.png)
 
 ## 4. 实验 E4：北海 Volve F-11A 实测零泄露测试（主频基准 $f_{\text{ref}}=24.35\text{ Hz}$，相干截止 $f_{\max}=58.0\text{ Hz}$）
 
@@ -166,7 +166,7 @@
 
 **反超主推 / 恶化项核查（E4 Volve 实测，单井 $N=1$）**：`L0` 高于 `PCDL_2D_DipWarpNet_US`(+0.2872)：Uncomp(+0.3274), ACS(+0.3209), ACI_1D_Tw_Unsup(+0.3200), ACI_2D_Tw_Unsup(+0.3195), ACI_2D_Dip_Tw_Unsup(+0.3217), PCDL_1D_LSTM_US(+0.3243), PCDL_2D_IsoSmooth_v2_US(+0.2906)；`max_r` 高于 `PCDL_2D_DipWarpNet_US`(+0.2895)：Uncomp(+0.3274), ACS(+0.3209), ACI_1D_Tw_Unsup(+0.3200), ACI_2D_Tw_Unsup(+0.3195), ACI_2D_Dip_Tw_Unsup(+0.3217), PCDL_1D_LSTM_US(+0.3243), PCDL_2D_IsoSmooth_v2_US(+0.2952)；注：$N=1$ 样本上 $|\Delta r| < 0.01$ 属统计不可区分，严禁夸大为实测胜出。
 
-![v2 E4 Volve](../地震衰减补偿研究/pcdl_ac_lateral_v2_20261224/figures/fig4_v2_e4_volve.png)
+![v2 E4 Volve](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_v2_20261224/figures/fig4_v2_e4_volve.png)
 
 ## 5. 代码—主张逐行接线核查（铁律 #2）
 
@@ -198,7 +198,7 @@
 
 ## 7. 事后补充根因排查：剥离 `ChannelLayerNorm` 缺陷后的真实上限（非预登记确认，绝不替代第 0 节止损裁决）
 
-> **严格口径声明（铁律 #4）**：本节数据来自独立脚本 [run_v2_posthoc_diag.py](../地震衰减补偿研究/pcdl_ac_lateral_v2_20261224/scripts/run_v2_posthoc_diag.py) 与原始产物 [v2_posthoc_diag.json](../地震衰减补偿研究/pcdl_ac_lateral_v2_20261224/results/v2_posthoc_diag.json)（单种子 `20261224`），属于发现冻结 E2/E4 异常后的**事后根因排查**，绝不修改任何 12 份冻结文件，也不改变第 0 节 **3/7 PASS、V3 止损触发** 的正式预登记裁决。目的仅在于区分“v2 工程实现缺陷”与“2D 神经网络相对同 $\mathbf{T}$ 权经典的真实物理上限”。
+> **严格口径声明（铁律 #4）**：本节数据来自独立脚本 [run_v2_posthoc_diag.py](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_v2_20261224/scripts/run_v2_posthoc_diag.py) 与原始产物 [v2_posthoc_diag.json](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_v2_20261224/results/v2_posthoc_diag.json)（单种子 `20261224`），属于发现冻结 E2/E4 异常后的**事后根因排查**，绝不修改任何 12 份冻结文件，也不改变第 0 节 **3/7 PASS、V3 止损触发** 的正式预登记裁决。目的仅在于区分“v2 工程实现缺陷”与“2D 神经网络相对同 $\mathbf{T}$ 权经典的真实物理上限”。
 
 ### 表 7A：Marmousi-II 15 dB 单因子根因剥离（对比冻结同 $\mathbf{T}$ 权经典基线）
 

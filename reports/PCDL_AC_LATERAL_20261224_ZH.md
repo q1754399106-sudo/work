@@ -4,7 +4,7 @@
 - **计算设备**：`cuda`
 - **复现目标**：Gao et al. (2025, *IEEE TGRS*, Vol. 63, Art. 4502415)
 - **主推无监督横向融合候选**：`PCDL_2D_StructNet_US`（按预登记规则从 2D 无监督候选中取 E2a/E2b 平均盲测 SNR 最高者）
-- **预登记方案与哈希冻结**：[PLAN_ZH.md](../地震衰减补偿研究/pcdl_ac_lateral_20261224/PLAN_ZH.md)、[PRE_RUN_HASHES.json](../地震衰减补偿研究/pcdl_ac_lateral_20261224/PRE_RUN_HASHES.json)
+- **预登记方案与哈希冻结**：[PLAN_ZH.md](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_20261224/PLAN_ZH.md)、[PRE_RUN_HASHES.json](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_20261224/PRE_RUN_HASHES.json)
 
 ## 0. 预登记门控裁决总览（未通过项优先直述）
 
@@ -53,7 +53,7 @@
 
 **反超主推 / 恶化项核查（noisy_15db）**：以下工况下存在高于 `PCDL_1D_US` 的基线——Q=100: ACS(11.45 vs 9.16), ACI(13.59 vs 9.16), ACI_Oracle(13.62 vs 9.16)；Q=50: ACS(10.24 vs 5.09), ACI(10.41 vs 5.09), ACI_Oracle(11.32 vs 5.09)；Q=25: ACS(4.59 vs 2.89), ACI(5.44 vs 2.89), ACI_Oracle(7.03 vs 2.89)。
 
-![E1 1D Sparse Reproduction](../地震衰减补偿研究/pcdl_ac_lateral_20261224/figures/fig1_e1_sparse_1d.png)
+![E1 1D Sparse Reproduction](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_20261224/figures/fig1_e1_sparse_1d.png)
 
 ## 2. 实验 E2：Marmousi-II 2D 复现与横向信息融合 4 级阶梯消融
 
@@ -118,11 +118,11 @@
 
 **反超主推 / 恶化项核查（阶梯与各向同性对照）**：总横向无监督增量 15 dB 为 `+1.72 dB`、5 dB 为 `+1.57 dB`；各向同性对照 `PCDL_2D_IsoSmooth_US` vs 构造导向 `PCDL_2D_StructNet_US` 断层/陡倾区对比：15 dB `8.96` vs `9.65` dB（差 `+0.69` dB），5 dB `6.42` vs `6.98` dB（差 `+0.56` dB）；半监督模式 `PCDL_2D_StructNet_SS` 在 15 dB/5 dB 盲测分别为 `5.13` / `4.64` dB。
 
-![E2a 15 dB Sections](../地震衰减补偿研究/pcdl_ac_lateral_20261224/figures/fig2_e2_marmousi_15db_sections.png)
+![E2a 15 dB Sections](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_20261224/figures/fig2_e2_marmousi_15db_sections.png)
 
-![E2b 5 dB Sections](../地震衰减补偿研究/pcdl_ac_lateral_20261224/figures/fig2b_e2_marmousi_5db_sections.png)
+![E2b 5 dB Sections](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_20261224/figures/fig2b_e2_marmousi_5db_sections.png)
 
-![E2 Ablation and Spectra](../地震衰减补偿研究/pcdl_ac_lateral_20261224/figures/fig3_e2_ablation_and_spectra.png)
+![E2 Ablation and Spectra](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_20261224/figures/fig3_e2_ablation_and_spectra.png)
 
 ## 3. 实验 E3：窗口敏感性、Q 模型误差与时空变 Q(t,x) 压力测试
 
@@ -166,7 +166,7 @@
 
 **反超主推 / 恶化项核查（E3c，相对 `PCDL_2D_StructNet_US_ExactVarQ`=12.20 dB）**：高于主推的方法：无；在仅给常 Q 失配算子时，常 Q `PCDL_2D_StructNet_US_ConstQ_Mismatch`=11.16 dB 较精确变 Q 下降 `+1.05 dB`，证实变 Q 场建模精度仍是物理约束方法的关键前提。
 
-![E3 Stress Tests](../地震衰减补偿研究/pcdl_ac_lateral_20261224/figures/fig4_e3_stress_tests.png)
+![E3 Stress Tests](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_20261224/figures/fig4_e3_stress_tests.png)
 
 ## 4. 实验 E4：北海 Volve F-11A 实测剖面零泄露盲井测试
 
@@ -187,7 +187,7 @@
 
 **反超主推 / 恶化项核查（E4 Volve 实测，相对 `PCDL_2D_StructNet_US`）**：单井盲测（$N=1$）上 `L0` 高于 `PCDL_2D_StructNet_US`(+0.1985) 的方法：Uncomp(+0.3274), ACS(+0.2087), ACI(+0.2098), ACI_2D(+0.1996), ACI_2D_Dip(+0.1986), PCDL_1D_US(+0.2122), PCDL_1D_DipReg_US(+0.2139), PCDL_2D_PatchLSTM_US(+0.2061), PCDL_2D_IsoSmooth_US(+0.2039)；`max_r` 高于 `PCDL_2D_StructNet_US`(+0.3233) 的方法：Uncomp(+0.3274), ACI_2D_Dip(+0.3256), PCDL_1D_US(+0.3372), PCDL_1D_DipReg_US(+0.3275)；深层横向相干高于 `PCDL_2D_StructNet_US`(0.963) 的方法：Uncomp(0.973), PCDL_2D_PatchLSTM_US(0.967), PCDL_2D_IsoSmooth_US(0.966)。注：单井相关性受井震标定、提取子波与剩余偏移拉升影响，且 $N=1$ 样本下 $|\Delta r| < 0.01$ 属统计不可区分，不可夸大为全面超越。
 
-![E4 Volve Field](../地震衰减补偿研究/pcdl_ac_lateral_20261224/figures/fig5_e4_volve_field.png)
+![E4 Volve Field](../PCDL_AC_物理约束深度学习衰减补偿研究/pcdl_ac_lateral_20261224/figures/fig5_e4_volve_field.png)
 
 ## 5. 代码—主张逐行接线与算子生效核查（铁律 #2）
 
