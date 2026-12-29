@@ -1,0 +1,17 @@
+{
+  "seed": 92,
+  "updates": 220,
+  "samples_total": 880,
+  "device": "cuda",
+  "seconds": 381.19,
+  "best_val": {
+    "pruned": 0.30188931901939214,
+    "no_asym": 0.9757380276918411,
+    "full": 0.9060723261907697
+  },
+  "best_step": {
+    "pruned": 100,
+    "no_asym": 220,
+    "full": 220
+  }
+}
