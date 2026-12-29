@@ -1,0 +1,5 @@
+P4.1: 90 estimators, 660 decisions, 32 fold checks OK
+p42 40 decision rows OK
+p43 70 decision rows OK
+Native code sha256 6ab1f8bff4aafdd32961461a450bf18bddf59a16dff9af3fae679003601a658b
+MATLAB 24.2.0.3212159 (R2024b) Update 9 8 x 20 variants verified. Legacy reproduces P3. Magnitudes invariant.

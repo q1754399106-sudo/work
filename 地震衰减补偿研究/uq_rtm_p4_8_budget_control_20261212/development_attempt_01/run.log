@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\Codex\2026-12-12\new-chat\work\����˥�������о�\uq_rtm_p4_8_budget_control_20261212\scripts\develop.py", line 276, in <module>
+    main()
+  File "C:\Users\DELL\Documents\Codex\2026-12-12\new-chat\work\����˥�������о�\uq_rtm_p4_8_budget_control_20261212\scripts\develop.py", line 262, in main
+    fitted = B.fit_stream()
+             ^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\Codex\2026-12-12\new-chat\work\����˥�������о�\uq_rtm_p4_8_budget_control_20261212\scripts\budget.py", line 71, in fit_stream
+    raise ValueError("Fitting stream cannot establish the archived training feature map")
+ValueError: Fitting stream cannot establish the archived training feature map

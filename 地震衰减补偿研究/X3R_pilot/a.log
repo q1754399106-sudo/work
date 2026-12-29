@@ -1,0 +1,10 @@
+START out\61001_5_30_X3_30_48
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\ChatGPT\��ᱨ��\X3R_pilot\scripts\pilot.py", line 75, in <module>
+    fit(int(sys.argv[1]),h,arm)
+  File "C:\Users\DELL\Documents\ChatGPT\��ᱨ��\X3R_pilot\scripts\pilot.py", line 65, in fit
+    res=train_combo_model('T4_UnrolledProx',key,y,d['L_Q'],tw,.001,F,p,c,epochs=epochs,lam_lat=lat,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\ChatGPT\��ᱨ��\X3R_pilot\scripts\trainers.py", line 328, in train_combo_model
+    from strict import replace_padding
+ModuleNotFoundError: No module named 'strict'

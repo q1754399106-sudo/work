@@ -1,0 +1,35 @@
+{
+  "seed": 2026122771,
+  "zero_overlap_verified": false,
+  "reference_hash_count": 1560,
+  "n_collisions": 0,
+  "scenarios": {
+    "S1_Short_064s": {
+      "npz": "D:\\M57_run\\data\\time_ood_72_absolute_v2\\S1_Short_064s.npz",
+      "meta": "D:\\M57_run\\data\\time_ood_72_absolute_v2\\S1_Short_064s_meta.json",
+      "nt": 160,
+      "nx": 128,
+      "t_start_s": 0.0,
+      "n_sections": 24,
+      "sha256": "b86a490f1722a8744c2de910ccb605280d11f73c5bfcf31d15d7f12ced57ef9f"
+    },
+    "S2_Long_141s": {
+      "npz": "D:\\M57_run\\data\\time_ood_72_absolute_v2\\S2_Long_141s.npz",
+      "meta": "D:\\M57_run\\data\\time_ood_72_absolute_v2\\S2_Long_141s_meta.json",
+      "nt": 352,
+      "nx": 128,
+      "t_start_s": 0.0,
+      "n_sections": 24,
+      "sha256": "ef40a2419704c6f3f4772f98082ae28b314a66e7c76cc9cca6f2fd82d5199678"
+    },
+    "S3_Shifted_026s": {
+      "npz": "D:\\M57_run\\data\\time_ood_72_absolute_v2\\S3_Shifted_026s.npz",
+      "meta": "D:\\M57_run\\data\\time_ood_72_absolute_v2\\S3_Shifted_026s_meta.json",
+      "nt": 256,
+      "nx": 128,
+      "t_start_s": 0.256,
+      "n_sections": 24,
+      "sha256": "222ce315bff53361124e452c2fbf482070325bb923d966ddacabef0c68dffeef"
+    }
+  }
+}

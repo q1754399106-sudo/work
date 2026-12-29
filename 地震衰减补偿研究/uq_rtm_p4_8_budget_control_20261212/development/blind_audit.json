@@ -1,0 +1,62 @@
+{
+  "main/wide": {
+    "holdout_truth_and_label_blind": true,
+    "permutation_equivariant": true,
+    "dynamic_permutation_equivariant": true
+  },
+  "main/weak": {
+    "holdout_truth_and_label_blind": true,
+    "permutation_equivariant": true,
+    "dynamic_permutation_equivariant": true
+  },
+  "main/zero": {
+    "holdout_truth_and_label_blind": true,
+    "permutation_equivariant": true,
+    "dynamic_permutation_equivariant": true
+  },
+  "main/mismatch": {
+    "holdout_truth_and_label_blind": true,
+    "permutation_equivariant": true,
+    "dynamic_permutation_equivariant": true
+  },
+  "main/confounded": {
+    "holdout_truth_and_label_blind": true,
+    "permutation_equivariant": true,
+    "dynamic_permutation_equivariant": true
+  },
+  "main/delay": {
+    "holdout_truth_and_label_blind": true,
+    "permutation_equivariant": true,
+    "dynamic_permutation_equivariant": true
+  },
+  "main/alias": {
+    "holdout_truth_and_label_blind": true,
+    "permutation_equivariant": true,
+    "dynamic_permutation_equivariant": true
+  },
+  "stress/narrow": {
+    "holdout_truth_and_label_blind": true,
+    "permutation_equivariant": true,
+    "dynamic_permutation_equivariant": true
+  },
+  "stress/high_noise": {
+    "holdout_truth_and_label_blind": true,
+    "permutation_equivariant": true,
+    "dynamic_permutation_equivariant": true
+  },
+  "stress/wide_spread": {
+    "holdout_truth_and_label_blind": true,
+    "permutation_equivariant": true,
+    "dynamic_permutation_equivariant": true
+  },
+  "stress/narrow_high_noise": {
+    "holdout_truth_and_label_blind": true,
+    "permutation_equivariant": true,
+    "dynamic_permutation_equivariant": true
+  },
+  "mix/mixed_primary": {
+    "holdout_truth_and_label_blind": true,
+    "permutation_equivariant": true,
+    "dynamic_permutation_equivariant": true
+  }
+}

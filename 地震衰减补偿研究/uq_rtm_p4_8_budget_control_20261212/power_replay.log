@@ -1,0 +1,4 @@
+Exact recomputation power_plan.json SHA-256 b2e2330eb81f96f0210198fed427fe39d79200925b9e696d798271d1ec771f4a
+Exact recomputation power_by_criterion.csv SHA-256 d27be6178fe3f222870f891bb3b3943e6e208b288cda00e3cb80948e6571a01a
+Exact recomputation precision_covariance.json SHA-256 2fb8024d33076ce3f5ef2694fb88a5f37c93adf6a8024e278bfc833395084024
+Exact recomputation rare_events.csv after ordering by group and method

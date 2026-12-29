@@ -419,3 +419,55 @@
 - [M6.1 冻结移窗实验](M61_Frozen/RESULTS_ZH.md) · M5.6 加三步 Wang 迭代，独立开发样本
 - [M6.2 噪声感知自适应实验](M62_Adaptive/RESULTS_ZH.md) · M5.6 加三步 Wang 迭代，独立开发样本
 - [M6.3 独立确认与噪声校准实验](M63_Calibration/RESULTS_ZH.md) · M5.6 加三步 Wang 迭代，独立确认未通过强噪声门槛
+## 2026-12-29 实验补档
+
+本批保留原始实验记录，包括未通过门槛及中间版本。原稿未经统一复审，不能据此认定实验通过。M5 系列原包中的额外文件保存在 original 子目录。
+
+从[附件页](https://github.com/q1754399106-sudo/work/releases/tag/research-20261229)下载所需附件，按[校验和](SHA256SUMS-29.txt)核验后解压至本目录，保留实验子目录。[逐文件清单](archive29.csv)标明存放位置。
+
+### 还原说明
+
+- 普通附件解压至本目录。B4_single 先解压同名包，再解压 B4_single-update.zip，包含事后选择的 S 组复测。T10_validation-update.zip 是北京时间 11:06 的训练快照，后续训练不在本批内。
+- P4.6 至 P4.8 使用 formal- 开头的附件。该前缀用于区分源目录，不代表通过验收。P4.7 的[复跑版](pilot/uq_rtm_p4_7_gain_allocation_20261212/)使用不带前缀的同名包，单独解压至 pilot/，防止覆盖原版汇总表。
+- [P4 合成相位与 MATLAB 复验](uq_rtm_p4_bias_20261212/)、[P4.6 时移与风险分层](uq_rtm_p4_6_delay_risk_20261212/)、[P4.8 预算控制](uq_rtm_p4_8_budget_control_20261212/)及 P4.7 原版均保留 audit_archive29.log。P4.7 新增 E2–E4 未通过。P4.8 联合功效未达到预设目标，在正式冻结前停止。
+- [T10 追加验证](T10_validation/) 为进行中记录。部分原始报告引用本机路径，请按清单定位文件。
+
+### 实验目录
+
+- [05_自适应横向结构约束 · 自适应横向约束](05_自适应横向结构约束/)
+- [A2_A4 · 双变量展开对照](A2_A4/)
+- [A5_tstar · 时间衰减参数估计](A5_tstar/)
+- [A6_v1 · 统计初始化与受约束更新](A6_v1/)
+- [A7_v1 · 三项物理约束](A7_v1/)
+- [B4_cal · 可校准衰减算子](B4_cal/)
+- [B4_loss · 损失函数消融](B4_loss/)
+- [B4_ops · 四种衰减算子](B4_ops/)
+- [B4_single · 单观测相位基准可辨识性](B4_single/)
+- [B4_standard · 标准剖面长训练](B4_standard/)
+- [B4_tuned · 带外损失调权](B4_tuned/)
+- [FaultAblation · 跨断层误差消融](FaultAblation/)
+- [M53_Diagnostic · 物理时间诊断](M53_Diagnostic/)
+- [M54 · Q分支变窗](M54/)
+- [M55 · 随机裁窗与双分支时间特征](M55/)
+- [M56 · 标准窗与变窗对照](M56/)
+- [M57 · 单网络蒸馏](M57/)
+- [M6_epoch_compare · 最优轮与末轮对照](M6_epoch_compare/)
+- [Marmousi_B4_long · 完整横向剖面长训练](Marmousi_B4_long/)
+- [Phase_v1 · 相位响应](Phase_v1/)
+- [Q_diagnosis_v1 · Q反演诊断](Q_diagnosis_v1/)
+- [Q_unfold_pilot · Q展开预实验](Q_unfold_pilot/)
+- [Section_v1 · 固定剖面评估](Section_v1/)
+- [T10 · 端到端地震衰减反演](T10/)
+- [T4_Axial · 轴向注意力消融](T4_Axial/)
+- [T4_B4 · 卷积与空间轴注意力](T4_B4/)
+- [T5_BiMamba · 双向状态空间网络](T5_BiMamba/)
+- [T6_Parallel · 并联卷积与双向状态空间网络](T6_Parallel/)
+- [T7_WaveMamba · 小波状态空间网络](T7_WaveMamba/)
+- [T8 · 留出集验证](T8/)
+- [T8_1 · 标准模型验证](T8_1/)
+- [T9_0 · 物理条件双向状态空间网络](T9_0/)
+- [T9_1 · 深部弱信号补偿](T9_1/)
+- [T9_2 · 横向传播与断层保护](T9_2/)
+- [T9_3 · 深部高频自适应校正](T9_3/)
+- [X3R_pilot · 复现实验](X3R_pilot/)
+- [uq_rtm_p4_7_gain_allocation_20261212 · 等增益逐样本分配](uq_rtm_p4_7_gain_allocation_20261212/)

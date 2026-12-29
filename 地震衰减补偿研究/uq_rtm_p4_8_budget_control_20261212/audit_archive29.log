@@ -1,0 +1,26 @@
+audited selection main/wide 100 53
+audited selection main/weak 100 53
+audited selection main/zero 100 53
+audited selection main/mismatch 100 53
+audited selection main/confounded 100 53
+audited selection main/delay 100 53
+audited selection main/alias 100 53
+audited selection stress/narrow 100 53
+audited selection stress/high_noise 100 53
+audited selection stress/wide_spread 100 53
+audited selection stress/narrow_high_noise 100 53
+audited selection mix/mixed_primary 100 53
+audited precision main/wide 100 53
+audited precision main/weak 100 53
+audited precision main/zero 100 53
+audited precision main/mismatch 100 53
+audited precision main/confounded 100 53
+audited precision main/delay 100 53
+audited precision main/alias 100 53
+audited precision stress/narrow 100 53
+audited precision stress/high_noise 100 53
+audited precision stress/wide_spread 100 53
+audited precision stress/narrow_high_noise 100 53
+audited precision mix/mixed_primary 100 53
+audited 38 source groups and four methods per group
+Baseline, sealed dose replay, candidate screening, full method exports and fixed inputs verified.

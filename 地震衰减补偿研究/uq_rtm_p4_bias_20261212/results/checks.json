@@ -1,0 +1,11 @@
+{
+  "closure": {
+    "fixed": 3.331316955058988e-16,
+    "legacy": 1.2837873453682622
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "seed": 20261212,
+  "trials": 2000,
+  "sha256": "a34c18059966ea58967e9bb17e924ccdfae0e0c2d8d4432c65cdae079edc3be1"
+}

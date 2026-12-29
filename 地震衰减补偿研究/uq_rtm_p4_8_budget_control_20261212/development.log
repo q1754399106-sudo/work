@@ -1,0 +1,14 @@
+fit 300 batches 200 models
+selection main/wide 100 20
+selection main/weak 100 20
+selection main/zero 100 20
+selection main/mismatch 100 20
+selection main/confounded 100 20
+selection main/delay 100 20
+selection main/alias 100 20
+selection stress/narrow 100 20
+selection stress/high_noise 100 20
+selection stress/wide_spread 100 20
+selection stress/narrow_high_noise 100 20
+selection mix/mixed_primary 100 20
+development_passed C

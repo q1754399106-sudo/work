@@ -1,0 +1,4 @@
+PASS common X1 initialization and identity
+B4 9 PASS QKV updates, gradients, branch reach and zero gate
+B4P 9 PASS QKV updates, gradients, branch reach and zero gate
+B4L 9 PASS QKV updates, gradients, branch reach and zero gate

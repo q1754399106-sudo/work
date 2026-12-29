@@ -1,0 +1,12 @@
+{
+  "stage": "precision",
+  "primary": "C",
+  "best_fixed": "C",
+  "input_sha256": {
+    "DEVELOPMENT_LOCK.json": "44020c7490758db0c40c3db6e2619ece47d2007dccf6f4115544e5187eb0052d",
+    "fit.json": "7b6f74874d78c4a63e43d39cd86f8296a4e796699b630f9c92b02d2f1df6a399",
+    "selection.json": "756c770e9e2510f01d49c5570be4bc2dabda1bb7f6516d1b63f6358c456632e4"
+  },
+  "config_sha256": "14818951e849e137fe08e7091597eb4b960ab204a411dfbb26347f57d7060a06",
+  "code_sha256": "1c4a309238de3d018040ca0be04efc104fd1d07145c992d90c4eefa1f12240f1"
+}

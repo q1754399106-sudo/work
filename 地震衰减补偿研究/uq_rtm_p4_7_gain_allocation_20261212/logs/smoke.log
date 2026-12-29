@@ -1,0 +1,32 @@
+smoke main/wide 2 4 18
+smoke main/weak 2 4 18
+smoke main/zero 2 4 18
+smoke main/mismatch 2 4 18
+smoke main/confounded 2 4 18
+smoke main/delay 2 4 18
+smoke main/alias 2 4 18
+smoke stress/t0 2 4 1
+smoke stress/tm1 2 4 1
+smoke stress/tp1 2 4 1
+smoke stress/tm2 2 4 1
+smoke stress/tp2 2 4 1
+smoke stress/tm4 2 4 1
+smoke stress/tp4 2 4 1
+smoke stress/narrow 2 4 1
+smoke stress/broad 2 4 1
+smoke stress/low_noise 2 4 1
+smoke stress/high_noise 2 4 1
+smoke stress/no_dispersion_spread 2 4 1
+smoke stress/wide_spread 2 4 1
+smoke stress/narrow_high_noise 2 4 1
+smoke mix/mixed_primary 2 4 1
+smoke mix/imbalanced 2 4 1
+smoke mix/new_band 2 4 1
+smoke mix/drift 2 4 1
+smoke mix/change_point 2 4 1
+smoke mix/singleton 2 1 1
+smoke mix/small_batch 2 4 1
+smoke mix/large_batch 2 4 1
+legacy {"C1_alias": true, "C2_wide": false, "C3_delay": true, "C4_weak": true, "C5_zero": true, "C6_mismatch": true, "C7_confounded": true, "C8_counterexample": true, "D1_delay": true, "D2_wide_alias": false, "D3_tail": true, "D4_stress": false, "H1_anchor_safety": true, "H2_no_anchor": true, "H3_usefulness": true, "H4_anchor_comparison": false}
+P4.7 {"E1_gain": true, "E2_delay": false, "E3_safety": false, "E4_independent": false}
+equivalence {"main/wide": true, "main/weak": true, "main/zero": true, "main/mismatch": true, "main/confounded": true, "main/delay": true, "main/alias": true, "mix/mixed_primary": true} safety {"main/delay": true, "stress/narrow": true, "stress/high_noise": true, "stress/wide_spread": false, "main/wide": true, "stress/narrow_high_noise": true, "mix/mixed_primary": true}

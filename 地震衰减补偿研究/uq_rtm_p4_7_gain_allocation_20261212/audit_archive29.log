@@ -1,0 +1,32 @@
+verified main/wide 18 groups
+verified main/weak 18 groups
+verified main/zero 18 groups
+verified main/mismatch 18 groups
+verified main/confounded 18 groups
+verified main/delay 18 groups
+verified main/alias 18 groups
+verified stress/t0 1 groups
+verified stress/tm1 1 groups
+verified stress/tp1 1 groups
+verified stress/tm2 1 groups
+verified stress/tp2 1 groups
+verified stress/tm4 1 groups
+verified stress/tp4 1 groups
+verified stress/narrow 1 groups
+verified stress/broad 1 groups
+verified stress/low_noise 1 groups
+verified stress/high_noise 1 groups
+verified stress/no_dispersion_spread 1 groups
+verified stress/wide_spread 1 groups
+verified stress/narrow_high_noise 1 groups
+verified mix/mixed_primary 1 groups
+verified mix/imbalanced 1 groups
+verified mix/new_band 1 groups
+verified mix/drift 1 groups
+verified mix/change_point 1 groups
+verified mix/singleton 1 groups
+verified mix/small_batch 1 groups
+verified mix/large_batch 1 groups
+Native C9 True comparisons 387 max 4.440892098500626e-16
+35760 independent trials 148 groups 3399 method summary rows 4112400 method-trials
+Full hashes, telemetry, dose refits, bootstrap, provenance and blind-input audit verified.

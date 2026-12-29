@@ -1,0 +1,4 @@
+91
+92
+93
+[{'model': 'T92', 'weak_db': 6.485709, 'weak_db_sd': 3.491943, 'deep_db': 13.767446, 'deep_db_sd': 3.804688, 'hf_db': 7.413788, 'hf_db_sd': 4.050051}, {'model': 'two_view', 'weak_db': 6.587322, 'weak_db_sd': 3.461367, 'deep_db': 13.889158, 'deep_db_sd': 3.834812, 'hf_db': 7.5, 'hf_db_sd': 4.030054}, {'model': 'T93', 'weak_db': 6.651472, 'weak_db_sd': 3.430981, 'deep_db': 14.007118, 'deep_db_sd': 3.851314, 'hf_db': 7.652076, 'hf_db_sd': 4.057507}]

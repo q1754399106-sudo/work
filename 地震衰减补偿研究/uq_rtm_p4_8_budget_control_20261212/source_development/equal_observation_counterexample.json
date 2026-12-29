@@ -1,0 +1,10 @@
+{
+  "train_max_abs": 3.7238012298709097e-16,
+  "holdout_max_abs": 3.376611507232129e-16,
+  "reversal_train_max_abs": 4.965068306494546e-16,
+  "reversal_holdout_max_abs": 3.433175098891678e-16,
+  "target_rel_gap_A": 0.45606214553883767,
+  "minimax_relative_lower_bound": 0.18766030386450985,
+  "zero_world_delta": 0.20441804261385038,
+  "positive_world_delta": -0.14279875894483882
+}

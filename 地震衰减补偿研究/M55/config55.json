@@ -1,0 +1,112 @@
+{
+  "experiment_id": "M55",
+  "plan_version": "1.0",
+  "title": "Random windows and separate time features",
+  "baseline_reference": {
+    "repo_url": "https://github.com/q1754399106-sudo/work",
+    "commit_sha": "1ed17fad0bf2fa3c5545faf9252afd5400d3050e",
+    "baseline_experiment_id": "pcdl_ac_tf_jointq_20261226",
+    "upstream_m52_commit_sha": "1f9457b9e56e1dddbf0a8e635ab90b99c4ef0c86",
+    "upstream_m52_experiment_id": "pcdl_ac_m52_decoupled_attn_20261226",
+    "snapshot_dir": "baseline_1ed17fad"
+  },
+  "paths_config_file": "paths_local.json",
+  "grid": {
+    "nt": 256,
+    "nx": 128,
+    "dt": 0.004,
+    "t_ref_scale_s": 1.02,
+    "f_ref_hz": 125,
+    "q_true_min": 20,
+    "q_true_max": 150,
+    "beta_head_min": 0.4,
+    "beta_head_max": 6,
+    "beta_scale": 100
+  },
+  "dataset_splits": {
+    "n_train": 1200,
+    "train_seed": 2026122601,
+    "n_val": 120,
+    "val_seed": 2026122602,
+    "n_dev_per_regime": 60,
+    "dev_seed": 2026122701,
+    "time_ood_seed": 2026122755,
+    "time_ood_scenarios": [
+      {
+        "name": "S1_Short_064s",
+        "nt": 160,
+        "nx": 128,
+        "t_start_s": 0,
+        "n_sections": 24
+      },
+      {
+        "name": "S2_Long_141s",
+        "nt": 352,
+        "nx": 128,
+        "t_start_s": 0,
+        "n_sections": 24
+      },
+      {
+        "name": "S3_Shifted_026s",
+        "nt": 256,
+        "nx": 128,
+        "t_start_s": 0.256,
+        "n_sections": 24
+      }
+    ]
+  },
+  "models": {
+    "baseline": "M54_QTime_G",
+    "arms": [
+      "A",
+      "F"
+    ]
+  },
+  "training": {
+    "pilot_seeds": [
+      61001,
+      61002,
+      61003
+    ],
+    "in_ch": 8,
+    "include_spectral": true,
+    "task_mode": "joint",
+    "batch_size": 16,
+    "epochs": 22,
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "warmup_epochs": 2,
+    "grad_clip": 1,
+    "use_amp": true,
+    "cudnn_benchmark": false,
+    "loss_weights": {
+      "wave_mse": 1,
+      "wave_l1": 0.15,
+      "wave_spec": 0.1,
+      "beta_l1": 0.5,
+      "tstar_l1": 0.5,
+      "beta_tv": 0.02
+    }
+  },
+  "stats": {
+    "bootstrap_iters": 10000,
+    "bootstrap_seed": 68001,
+    "alpha": 0.05,
+    "min_pilot_seeds_each_metric": 2
+  },
+  "crops": {
+    "original": 624,
+    "extended": 576,
+    "parent_nt": 416,
+    "lengths": [
+      160,
+      192,
+      224,
+      256,
+      288,
+      320,
+      352
+    ],
+    "max_start": 96
+  }
+}

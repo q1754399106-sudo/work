@@ -1,0 +1,596 @@
+group,channel,record_id,observed_records,relative_epoch_days,path,processing,field_verified
+source/wide__independent_anchor,instrument,SYN/source/wide__independent_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__independent_anchor,reference,SYN/source/wide__independent_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__independent_anchor,vsp,SYN/source/wide__independent_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__independent_anchor,anchor,SYN/source/wide__independent_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__independent_anchor,verification,SYN/source/wide__independent_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__one_positive,instrument,SYN/source/wide__one_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__one_positive,reference,SYN/source/wide__one_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__one_positive,vsp,SYN/source/wide__one_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__one_positive,anchor,SYN/source/wide__one_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__one_positive,verification,SYN/source/wide__one_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__partial_negative,instrument,SYN/source/wide__partial_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__partial_negative,reference,SYN/source/wide__partial_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__partial_negative,vsp,SYN/source/wide__partial_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__partial_negative,anchor,SYN/source/wide__partial_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__partial_negative,verification,SYN/source/wide__partial_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__shared_positive,instrument,SYN/source/wide__shared_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__shared_positive,reference,SYN/source/wide__shared_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__shared_positive,vsp,SYN/source/wide__shared_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__shared_positive,anchor,SYN/source/wide__shared_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__shared_positive,verification,SYN/source/wide__shared_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__shared_negative,instrument,SYN/source/wide__shared_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__shared_negative,reference,SYN/source/wide__shared_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__shared_negative,vsp,SYN/source/wide__shared_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__shared_negative,anchor,SYN/source/wide__shared_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__shared_negative,verification,SYN/source/wide__shared_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__shared_no_anchor,instrument,SYN/source/wide__shared_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__shared_no_anchor,reference,SYN/source/wide__shared_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__shared_no_anchor,vsp,SYN/source/wide__shared_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__shared_no_anchor,anchor,SYN/source/wide__shared_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__shared_no_anchor,verification,SYN/source/wide__shared_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__unknown_no_anchor,instrument,SYN/source/wide__unknown_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__unknown_no_anchor,reference,SYN/source/wide__unknown_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__unknown_no_anchor,vsp,SYN/source/wide__unknown_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__unknown_no_anchor,anchor,SYN/source/wide__unknown_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__unknown_no_anchor,verification,SYN/source/wide__unknown_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__missing_precision,instrument,SYN/source/wide__missing_precision/instrument/batch-trial,841,-2,direct response,spectral ratio,False
+source/wide__missing_precision,reference,SYN/source/wide__missing_precision/reference/batch-trial,844,-4,reference reflector,reference layer,False
+source/wide__missing_precision,vsp,SYN/source/wide__missing_precision/vsp/batch-trial,845,-7,downhole,transfer estimate,False
+source/wide__missing_precision,anchor,SYN/source/wide__missing_precision/anchor/batch-trial,839,-1,independent chain,alternate instrument,False
+source/wide__missing_precision,verification,SYN/source/wide__missing_precision/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__bad_anchor,instrument,SYN/source/wide__bad_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__bad_anchor,reference,SYN/source/wide__bad_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__bad_anchor,vsp,SYN/source/wide__bad_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__bad_anchor,anchor,SYN/source/wide__bad_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__bad_anchor,verification,SYN/source/wide__bad_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__hidden_shared,instrument,SYN/source/wide__hidden_shared/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__hidden_shared,reference,SYN/source/wide__hidden_shared/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__hidden_shared,vsp,SYN/source/wide__hidden_shared/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__hidden_shared,anchor,SYN/source/wide__hidden_shared/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__hidden_shared,verification,SYN/source/wide__hidden_shared/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__partial_anchor_drift,instrument,SYN/source/wide__partial_anchor_drift/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__partial_anchor_drift,reference,SYN/source/wide__partial_anchor_drift/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__partial_anchor_drift,vsp,SYN/source/wide__partial_anchor_drift/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__partial_anchor_drift,anchor,SYN/source/wide__partial_anchor_drift/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__partial_anchor_drift,verification,SYN/source/wide__partial_anchor_drift/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__misregistration_5,instrument,SYN/source/wide__misregistration_5/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__misregistration_5,reference,SYN/source/wide__misregistration_5/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__misregistration_5,vsp,SYN/source/wide__misregistration_5/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__misregistration_5,anchor,SYN/source/wide__misregistration_5/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__misregistration_5,verification,SYN/source/wide__misregistration_5/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__misregistration_20,instrument,SYN/source/wide__misregistration_20/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__misregistration_20,reference,SYN/source/wide__misregistration_20/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__misregistration_20,vsp,SYN/source/wide__misregistration_20/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__misregistration_20,anchor,SYN/source/wide__misregistration_20/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__misregistration_20,verification,SYN/source/wide__misregistration_20/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__misregistration_50,instrument,SYN/source/wide__misregistration_50/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__misregistration_50,reference,SYN/source/wide__misregistration_50/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__misregistration_50,vsp,SYN/source/wide__misregistration_50/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__misregistration_50,anchor,SYN/source/wide__misregistration_50/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__misregistration_50,verification,SYN/source/wide__misregistration_50/verification/batch-trial,0,0,repeat chain,independent log,False
+source/wide__verified_record,instrument,SYN/source/wide__verified_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__verified_record,reference,SYN/source/wide__verified_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__verified_record,vsp,SYN/source/wide__verified_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__verified_record,anchor,SYN/source/wide__verified_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__verified_record,verification,SYN/source/wide__verified_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/wide__inconsistent_record,instrument,SYN/source/wide__inconsistent_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__inconsistent_record,reference,SYN/source/wide__inconsistent_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__inconsistent_record,vsp,SYN/source/wide__inconsistent_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__inconsistent_record,anchor,SYN/source/wide__inconsistent_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__inconsistent_record,verification,SYN/source/wide__inconsistent_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/wide__missing_record,instrument,SYN/source/wide__missing_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/wide__missing_record,reference,SYN/source/wide__missing_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/wide__missing_record,vsp,SYN/source/wide__missing_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/wide__missing_record,anchor,SYN/source/wide__missing_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/wide__missing_record,verification,SYN/source/wide__missing_record/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__independent_anchor,instrument,SYN/source/weak__independent_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__independent_anchor,reference,SYN/source/weak__independent_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__independent_anchor,vsp,SYN/source/weak__independent_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__independent_anchor,anchor,SYN/source/weak__independent_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__independent_anchor,verification,SYN/source/weak__independent_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__one_positive,instrument,SYN/source/weak__one_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__one_positive,reference,SYN/source/weak__one_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__one_positive,vsp,SYN/source/weak__one_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__one_positive,anchor,SYN/source/weak__one_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__one_positive,verification,SYN/source/weak__one_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__partial_negative,instrument,SYN/source/weak__partial_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__partial_negative,reference,SYN/source/weak__partial_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__partial_negative,vsp,SYN/source/weak__partial_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__partial_negative,anchor,SYN/source/weak__partial_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__partial_negative,verification,SYN/source/weak__partial_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__shared_positive,instrument,SYN/source/weak__shared_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__shared_positive,reference,SYN/source/weak__shared_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__shared_positive,vsp,SYN/source/weak__shared_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__shared_positive,anchor,SYN/source/weak__shared_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__shared_positive,verification,SYN/source/weak__shared_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__shared_negative,instrument,SYN/source/weak__shared_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__shared_negative,reference,SYN/source/weak__shared_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__shared_negative,vsp,SYN/source/weak__shared_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__shared_negative,anchor,SYN/source/weak__shared_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__shared_negative,verification,SYN/source/weak__shared_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__shared_no_anchor,instrument,SYN/source/weak__shared_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__shared_no_anchor,reference,SYN/source/weak__shared_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__shared_no_anchor,vsp,SYN/source/weak__shared_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__shared_no_anchor,anchor,SYN/source/weak__shared_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__shared_no_anchor,verification,SYN/source/weak__shared_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__unknown_no_anchor,instrument,SYN/source/weak__unknown_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__unknown_no_anchor,reference,SYN/source/weak__unknown_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__unknown_no_anchor,vsp,SYN/source/weak__unknown_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__unknown_no_anchor,anchor,SYN/source/weak__unknown_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__unknown_no_anchor,verification,SYN/source/weak__unknown_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__missing_precision,instrument,SYN/source/weak__missing_precision/instrument/batch-trial,830,-2,direct response,spectral ratio,False
+source/weak__missing_precision,reference,SYN/source/weak__missing_precision/reference/batch-trial,856,-4,reference reflector,reference layer,False
+source/weak__missing_precision,vsp,SYN/source/weak__missing_precision/vsp/batch-trial,849,-7,downhole,transfer estimate,False
+source/weak__missing_precision,anchor,SYN/source/weak__missing_precision/anchor/batch-trial,822,-1,independent chain,alternate instrument,False
+source/weak__missing_precision,verification,SYN/source/weak__missing_precision/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__bad_anchor,instrument,SYN/source/weak__bad_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__bad_anchor,reference,SYN/source/weak__bad_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__bad_anchor,vsp,SYN/source/weak__bad_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__bad_anchor,anchor,SYN/source/weak__bad_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__bad_anchor,verification,SYN/source/weak__bad_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__hidden_shared,instrument,SYN/source/weak__hidden_shared/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__hidden_shared,reference,SYN/source/weak__hidden_shared/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__hidden_shared,vsp,SYN/source/weak__hidden_shared/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__hidden_shared,anchor,SYN/source/weak__hidden_shared/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__hidden_shared,verification,SYN/source/weak__hidden_shared/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__partial_anchor_drift,instrument,SYN/source/weak__partial_anchor_drift/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__partial_anchor_drift,reference,SYN/source/weak__partial_anchor_drift/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__partial_anchor_drift,vsp,SYN/source/weak__partial_anchor_drift/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__partial_anchor_drift,anchor,SYN/source/weak__partial_anchor_drift/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__partial_anchor_drift,verification,SYN/source/weak__partial_anchor_drift/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__misregistration_5,instrument,SYN/source/weak__misregistration_5/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__misregistration_5,reference,SYN/source/weak__misregistration_5/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__misregistration_5,vsp,SYN/source/weak__misregistration_5/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__misregistration_5,anchor,SYN/source/weak__misregistration_5/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__misregistration_5,verification,SYN/source/weak__misregistration_5/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__misregistration_20,instrument,SYN/source/weak__misregistration_20/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__misregistration_20,reference,SYN/source/weak__misregistration_20/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__misregistration_20,vsp,SYN/source/weak__misregistration_20/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__misregistration_20,anchor,SYN/source/weak__misregistration_20/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__misregistration_20,verification,SYN/source/weak__misregistration_20/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__misregistration_50,instrument,SYN/source/weak__misregistration_50/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__misregistration_50,reference,SYN/source/weak__misregistration_50/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__misregistration_50,vsp,SYN/source/weak__misregistration_50/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__misregistration_50,anchor,SYN/source/weak__misregistration_50/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__misregistration_50,verification,SYN/source/weak__misregistration_50/verification/batch-trial,0,0,repeat chain,independent log,False
+source/weak__verified_record,instrument,SYN/source/weak__verified_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__verified_record,reference,SYN/source/weak__verified_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__verified_record,vsp,SYN/source/weak__verified_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__verified_record,anchor,SYN/source/weak__verified_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__verified_record,verification,SYN/source/weak__verified_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/weak__inconsistent_record,instrument,SYN/source/weak__inconsistent_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__inconsistent_record,reference,SYN/source/weak__inconsistent_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__inconsistent_record,vsp,SYN/source/weak__inconsistent_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__inconsistent_record,anchor,SYN/source/weak__inconsistent_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__inconsistent_record,verification,SYN/source/weak__inconsistent_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/weak__missing_record,instrument,SYN/source/weak__missing_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/weak__missing_record,reference,SYN/source/weak__missing_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/weak__missing_record,vsp,SYN/source/weak__missing_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/weak__missing_record,anchor,SYN/source/weak__missing_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/weak__missing_record,verification,SYN/source/weak__missing_record/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__independent_anchor,instrument,SYN/source/zero__independent_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__independent_anchor,reference,SYN/source/zero__independent_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__independent_anchor,vsp,SYN/source/zero__independent_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__independent_anchor,anchor,SYN/source/zero__independent_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__independent_anchor,verification,SYN/source/zero__independent_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__one_positive,instrument,SYN/source/zero__one_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__one_positive,reference,SYN/source/zero__one_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__one_positive,vsp,SYN/source/zero__one_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__one_positive,anchor,SYN/source/zero__one_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__one_positive,verification,SYN/source/zero__one_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__partial_negative,instrument,SYN/source/zero__partial_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__partial_negative,reference,SYN/source/zero__partial_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__partial_negative,vsp,SYN/source/zero__partial_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__partial_negative,anchor,SYN/source/zero__partial_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__partial_negative,verification,SYN/source/zero__partial_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__shared_positive,instrument,SYN/source/zero__shared_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__shared_positive,reference,SYN/source/zero__shared_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__shared_positive,vsp,SYN/source/zero__shared_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__shared_positive,anchor,SYN/source/zero__shared_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__shared_positive,verification,SYN/source/zero__shared_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__shared_negative,instrument,SYN/source/zero__shared_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__shared_negative,reference,SYN/source/zero__shared_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__shared_negative,vsp,SYN/source/zero__shared_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__shared_negative,anchor,SYN/source/zero__shared_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__shared_negative,verification,SYN/source/zero__shared_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__shared_no_anchor,instrument,SYN/source/zero__shared_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__shared_no_anchor,reference,SYN/source/zero__shared_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__shared_no_anchor,vsp,SYN/source/zero__shared_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__shared_no_anchor,anchor,SYN/source/zero__shared_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__shared_no_anchor,verification,SYN/source/zero__shared_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__unknown_no_anchor,instrument,SYN/source/zero__unknown_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__unknown_no_anchor,reference,SYN/source/zero__unknown_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__unknown_no_anchor,vsp,SYN/source/zero__unknown_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__unknown_no_anchor,anchor,SYN/source/zero__unknown_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__unknown_no_anchor,verification,SYN/source/zero__unknown_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__missing_precision,instrument,SYN/source/zero__missing_precision/instrument/batch-trial,838,-2,direct response,spectral ratio,False
+source/zero__missing_precision,reference,SYN/source/zero__missing_precision/reference/batch-trial,828,-4,reference reflector,reference layer,False
+source/zero__missing_precision,vsp,SYN/source/zero__missing_precision/vsp/batch-trial,823,-7,downhole,transfer estimate,False
+source/zero__missing_precision,anchor,SYN/source/zero__missing_precision/anchor/batch-trial,870,-1,independent chain,alternate instrument,False
+source/zero__missing_precision,verification,SYN/source/zero__missing_precision/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__bad_anchor,instrument,SYN/source/zero__bad_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__bad_anchor,reference,SYN/source/zero__bad_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__bad_anchor,vsp,SYN/source/zero__bad_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__bad_anchor,anchor,SYN/source/zero__bad_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__bad_anchor,verification,SYN/source/zero__bad_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__hidden_shared,instrument,SYN/source/zero__hidden_shared/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__hidden_shared,reference,SYN/source/zero__hidden_shared/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__hidden_shared,vsp,SYN/source/zero__hidden_shared/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__hidden_shared,anchor,SYN/source/zero__hidden_shared/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__hidden_shared,verification,SYN/source/zero__hidden_shared/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__partial_anchor_drift,instrument,SYN/source/zero__partial_anchor_drift/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__partial_anchor_drift,reference,SYN/source/zero__partial_anchor_drift/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__partial_anchor_drift,vsp,SYN/source/zero__partial_anchor_drift/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__partial_anchor_drift,anchor,SYN/source/zero__partial_anchor_drift/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__partial_anchor_drift,verification,SYN/source/zero__partial_anchor_drift/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__misregistration_5,instrument,SYN/source/zero__misregistration_5/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__misregistration_5,reference,SYN/source/zero__misregistration_5/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__misregistration_5,vsp,SYN/source/zero__misregistration_5/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__misregistration_5,anchor,SYN/source/zero__misregistration_5/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__misregistration_5,verification,SYN/source/zero__misregistration_5/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__misregistration_20,instrument,SYN/source/zero__misregistration_20/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__misregistration_20,reference,SYN/source/zero__misregistration_20/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__misregistration_20,vsp,SYN/source/zero__misregistration_20/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__misregistration_20,anchor,SYN/source/zero__misregistration_20/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__misregistration_20,verification,SYN/source/zero__misregistration_20/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__misregistration_50,instrument,SYN/source/zero__misregistration_50/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__misregistration_50,reference,SYN/source/zero__misregistration_50/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__misregistration_50,vsp,SYN/source/zero__misregistration_50/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__misregistration_50,anchor,SYN/source/zero__misregistration_50/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__misregistration_50,verification,SYN/source/zero__misregistration_50/verification/batch-trial,0,0,repeat chain,independent log,False
+source/zero__verified_record,instrument,SYN/source/zero__verified_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__verified_record,reference,SYN/source/zero__verified_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__verified_record,vsp,SYN/source/zero__verified_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__verified_record,anchor,SYN/source/zero__verified_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__verified_record,verification,SYN/source/zero__verified_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/zero__inconsistent_record,instrument,SYN/source/zero__inconsistent_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__inconsistent_record,reference,SYN/source/zero__inconsistent_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__inconsistent_record,vsp,SYN/source/zero__inconsistent_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__inconsistent_record,anchor,SYN/source/zero__inconsistent_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__inconsistent_record,verification,SYN/source/zero__inconsistent_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/zero__missing_record,instrument,SYN/source/zero__missing_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/zero__missing_record,reference,SYN/source/zero__missing_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/zero__missing_record,vsp,SYN/source/zero__missing_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/zero__missing_record,anchor,SYN/source/zero__missing_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/zero__missing_record,verification,SYN/source/zero__missing_record/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__independent_anchor,instrument,SYN/source/mismatch__independent_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__independent_anchor,reference,SYN/source/mismatch__independent_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__independent_anchor,vsp,SYN/source/mismatch__independent_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__independent_anchor,anchor,SYN/source/mismatch__independent_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__independent_anchor,verification,SYN/source/mismatch__independent_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__one_positive,instrument,SYN/source/mismatch__one_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__one_positive,reference,SYN/source/mismatch__one_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__one_positive,vsp,SYN/source/mismatch__one_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__one_positive,anchor,SYN/source/mismatch__one_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__one_positive,verification,SYN/source/mismatch__one_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__partial_negative,instrument,SYN/source/mismatch__partial_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__partial_negative,reference,SYN/source/mismatch__partial_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__partial_negative,vsp,SYN/source/mismatch__partial_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__partial_negative,anchor,SYN/source/mismatch__partial_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__partial_negative,verification,SYN/source/mismatch__partial_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__shared_positive,instrument,SYN/source/mismatch__shared_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__shared_positive,reference,SYN/source/mismatch__shared_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__shared_positive,vsp,SYN/source/mismatch__shared_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__shared_positive,anchor,SYN/source/mismatch__shared_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__shared_positive,verification,SYN/source/mismatch__shared_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__shared_negative,instrument,SYN/source/mismatch__shared_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__shared_negative,reference,SYN/source/mismatch__shared_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__shared_negative,vsp,SYN/source/mismatch__shared_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__shared_negative,anchor,SYN/source/mismatch__shared_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__shared_negative,verification,SYN/source/mismatch__shared_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__shared_no_anchor,instrument,SYN/source/mismatch__shared_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__shared_no_anchor,reference,SYN/source/mismatch__shared_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__shared_no_anchor,vsp,SYN/source/mismatch__shared_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__shared_no_anchor,anchor,SYN/source/mismatch__shared_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__shared_no_anchor,verification,SYN/source/mismatch__shared_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__unknown_no_anchor,instrument,SYN/source/mismatch__unknown_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__unknown_no_anchor,reference,SYN/source/mismatch__unknown_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__unknown_no_anchor,vsp,SYN/source/mismatch__unknown_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__unknown_no_anchor,anchor,SYN/source/mismatch__unknown_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__unknown_no_anchor,verification,SYN/source/mismatch__unknown_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__missing_precision,instrument,SYN/source/mismatch__missing_precision/instrument/batch-trial,859,-2,direct response,spectral ratio,False
+source/mismatch__missing_precision,reference,SYN/source/mismatch__missing_precision/reference/batch-trial,823,-4,reference reflector,reference layer,False
+source/mismatch__missing_precision,vsp,SYN/source/mismatch__missing_precision/vsp/batch-trial,812,-7,downhole,transfer estimate,False
+source/mismatch__missing_precision,anchor,SYN/source/mismatch__missing_precision/anchor/batch-trial,848,-1,independent chain,alternate instrument,False
+source/mismatch__missing_precision,verification,SYN/source/mismatch__missing_precision/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__bad_anchor,instrument,SYN/source/mismatch__bad_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__bad_anchor,reference,SYN/source/mismatch__bad_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__bad_anchor,vsp,SYN/source/mismatch__bad_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__bad_anchor,anchor,SYN/source/mismatch__bad_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__bad_anchor,verification,SYN/source/mismatch__bad_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__hidden_shared,instrument,SYN/source/mismatch__hidden_shared/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__hidden_shared,reference,SYN/source/mismatch__hidden_shared/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__hidden_shared,vsp,SYN/source/mismatch__hidden_shared/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__hidden_shared,anchor,SYN/source/mismatch__hidden_shared/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__hidden_shared,verification,SYN/source/mismatch__hidden_shared/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__partial_anchor_drift,instrument,SYN/source/mismatch__partial_anchor_drift/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__partial_anchor_drift,reference,SYN/source/mismatch__partial_anchor_drift/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__partial_anchor_drift,vsp,SYN/source/mismatch__partial_anchor_drift/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__partial_anchor_drift,anchor,SYN/source/mismatch__partial_anchor_drift/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__partial_anchor_drift,verification,SYN/source/mismatch__partial_anchor_drift/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__misregistration_5,instrument,SYN/source/mismatch__misregistration_5/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__misregistration_5,reference,SYN/source/mismatch__misregistration_5/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__misregistration_5,vsp,SYN/source/mismatch__misregistration_5/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__misregistration_5,anchor,SYN/source/mismatch__misregistration_5/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__misregistration_5,verification,SYN/source/mismatch__misregistration_5/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__misregistration_20,instrument,SYN/source/mismatch__misregistration_20/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__misregistration_20,reference,SYN/source/mismatch__misregistration_20/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__misregistration_20,vsp,SYN/source/mismatch__misregistration_20/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__misregistration_20,anchor,SYN/source/mismatch__misregistration_20/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__misregistration_20,verification,SYN/source/mismatch__misregistration_20/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__misregistration_50,instrument,SYN/source/mismatch__misregistration_50/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__misregistration_50,reference,SYN/source/mismatch__misregistration_50/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__misregistration_50,vsp,SYN/source/mismatch__misregistration_50/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__misregistration_50,anchor,SYN/source/mismatch__misregistration_50/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__misregistration_50,verification,SYN/source/mismatch__misregistration_50/verification/batch-trial,0,0,repeat chain,independent log,False
+source/mismatch__verified_record,instrument,SYN/source/mismatch__verified_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__verified_record,reference,SYN/source/mismatch__verified_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__verified_record,vsp,SYN/source/mismatch__verified_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__verified_record,anchor,SYN/source/mismatch__verified_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__verified_record,verification,SYN/source/mismatch__verified_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/mismatch__inconsistent_record,instrument,SYN/source/mismatch__inconsistent_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__inconsistent_record,reference,SYN/source/mismatch__inconsistent_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__inconsistent_record,vsp,SYN/source/mismatch__inconsistent_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__inconsistent_record,anchor,SYN/source/mismatch__inconsistent_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__inconsistent_record,verification,SYN/source/mismatch__inconsistent_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/mismatch__missing_record,instrument,SYN/source/mismatch__missing_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/mismatch__missing_record,reference,SYN/source/mismatch__missing_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/mismatch__missing_record,vsp,SYN/source/mismatch__missing_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/mismatch__missing_record,anchor,SYN/source/mismatch__missing_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/mismatch__missing_record,verification,SYN/source/mismatch__missing_record/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__independent_anchor,instrument,SYN/source/confounded__independent_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__independent_anchor,reference,SYN/source/confounded__independent_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__independent_anchor,vsp,SYN/source/confounded__independent_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__independent_anchor,anchor,SYN/source/confounded__independent_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__independent_anchor,verification,SYN/source/confounded__independent_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__one_positive,instrument,SYN/source/confounded__one_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__one_positive,reference,SYN/source/confounded__one_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__one_positive,vsp,SYN/source/confounded__one_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__one_positive,anchor,SYN/source/confounded__one_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__one_positive,verification,SYN/source/confounded__one_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__partial_negative,instrument,SYN/source/confounded__partial_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__partial_negative,reference,SYN/source/confounded__partial_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__partial_negative,vsp,SYN/source/confounded__partial_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__partial_negative,anchor,SYN/source/confounded__partial_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__partial_negative,verification,SYN/source/confounded__partial_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__shared_positive,instrument,SYN/source/confounded__shared_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__shared_positive,reference,SYN/source/confounded__shared_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__shared_positive,vsp,SYN/source/confounded__shared_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__shared_positive,anchor,SYN/source/confounded__shared_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__shared_positive,verification,SYN/source/confounded__shared_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__shared_negative,instrument,SYN/source/confounded__shared_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__shared_negative,reference,SYN/source/confounded__shared_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__shared_negative,vsp,SYN/source/confounded__shared_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__shared_negative,anchor,SYN/source/confounded__shared_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__shared_negative,verification,SYN/source/confounded__shared_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__shared_no_anchor,instrument,SYN/source/confounded__shared_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__shared_no_anchor,reference,SYN/source/confounded__shared_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__shared_no_anchor,vsp,SYN/source/confounded__shared_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__shared_no_anchor,anchor,SYN/source/confounded__shared_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__shared_no_anchor,verification,SYN/source/confounded__shared_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__unknown_no_anchor,instrument,SYN/source/confounded__unknown_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__unknown_no_anchor,reference,SYN/source/confounded__unknown_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__unknown_no_anchor,vsp,SYN/source/confounded__unknown_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__unknown_no_anchor,anchor,SYN/source/confounded__unknown_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__unknown_no_anchor,verification,SYN/source/confounded__unknown_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__missing_precision,instrument,SYN/source/confounded__missing_precision/instrument/batch-trial,845,-2,direct response,spectral ratio,False
+source/confounded__missing_precision,reference,SYN/source/confounded__missing_precision/reference/batch-trial,842,-4,reference reflector,reference layer,False
+source/confounded__missing_precision,vsp,SYN/source/confounded__missing_precision/vsp/batch-trial,824,-7,downhole,transfer estimate,False
+source/confounded__missing_precision,anchor,SYN/source/confounded__missing_precision/anchor/batch-trial,823,-1,independent chain,alternate instrument,False
+source/confounded__missing_precision,verification,SYN/source/confounded__missing_precision/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__bad_anchor,instrument,SYN/source/confounded__bad_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__bad_anchor,reference,SYN/source/confounded__bad_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__bad_anchor,vsp,SYN/source/confounded__bad_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__bad_anchor,anchor,SYN/source/confounded__bad_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__bad_anchor,verification,SYN/source/confounded__bad_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__hidden_shared,instrument,SYN/source/confounded__hidden_shared/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__hidden_shared,reference,SYN/source/confounded__hidden_shared/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__hidden_shared,vsp,SYN/source/confounded__hidden_shared/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__hidden_shared,anchor,SYN/source/confounded__hidden_shared/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__hidden_shared,verification,SYN/source/confounded__hidden_shared/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__partial_anchor_drift,instrument,SYN/source/confounded__partial_anchor_drift/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__partial_anchor_drift,reference,SYN/source/confounded__partial_anchor_drift/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__partial_anchor_drift,vsp,SYN/source/confounded__partial_anchor_drift/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__partial_anchor_drift,anchor,SYN/source/confounded__partial_anchor_drift/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__partial_anchor_drift,verification,SYN/source/confounded__partial_anchor_drift/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__misregistration_5,instrument,SYN/source/confounded__misregistration_5/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__misregistration_5,reference,SYN/source/confounded__misregistration_5/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__misregistration_5,vsp,SYN/source/confounded__misregistration_5/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__misregistration_5,anchor,SYN/source/confounded__misregistration_5/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__misregistration_5,verification,SYN/source/confounded__misregistration_5/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__misregistration_20,instrument,SYN/source/confounded__misregistration_20/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__misregistration_20,reference,SYN/source/confounded__misregistration_20/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__misregistration_20,vsp,SYN/source/confounded__misregistration_20/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__misregistration_20,anchor,SYN/source/confounded__misregistration_20/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__misregistration_20,verification,SYN/source/confounded__misregistration_20/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__misregistration_50,instrument,SYN/source/confounded__misregistration_50/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__misregistration_50,reference,SYN/source/confounded__misregistration_50/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__misregistration_50,vsp,SYN/source/confounded__misregistration_50/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__misregistration_50,anchor,SYN/source/confounded__misregistration_50/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__misregistration_50,verification,SYN/source/confounded__misregistration_50/verification/batch-trial,0,0,repeat chain,independent log,False
+source/confounded__verified_record,instrument,SYN/source/confounded__verified_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__verified_record,reference,SYN/source/confounded__verified_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__verified_record,vsp,SYN/source/confounded__verified_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__verified_record,anchor,SYN/source/confounded__verified_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__verified_record,verification,SYN/source/confounded__verified_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/confounded__inconsistent_record,instrument,SYN/source/confounded__inconsistent_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__inconsistent_record,reference,SYN/source/confounded__inconsistent_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__inconsistent_record,vsp,SYN/source/confounded__inconsistent_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__inconsistent_record,anchor,SYN/source/confounded__inconsistent_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__inconsistent_record,verification,SYN/source/confounded__inconsistent_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/confounded__missing_record,instrument,SYN/source/confounded__missing_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/confounded__missing_record,reference,SYN/source/confounded__missing_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/confounded__missing_record,vsp,SYN/source/confounded__missing_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/confounded__missing_record,anchor,SYN/source/confounded__missing_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/confounded__missing_record,verification,SYN/source/confounded__missing_record/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__independent_anchor,instrument,SYN/source/delay__independent_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__independent_anchor,reference,SYN/source/delay__independent_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__independent_anchor,vsp,SYN/source/delay__independent_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__independent_anchor,anchor,SYN/source/delay__independent_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__independent_anchor,verification,SYN/source/delay__independent_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__one_positive,instrument,SYN/source/delay__one_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__one_positive,reference,SYN/source/delay__one_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__one_positive,vsp,SYN/source/delay__one_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__one_positive,anchor,SYN/source/delay__one_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__one_positive,verification,SYN/source/delay__one_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__partial_negative,instrument,SYN/source/delay__partial_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__partial_negative,reference,SYN/source/delay__partial_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__partial_negative,vsp,SYN/source/delay__partial_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__partial_negative,anchor,SYN/source/delay__partial_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__partial_negative,verification,SYN/source/delay__partial_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__shared_positive,instrument,SYN/source/delay__shared_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__shared_positive,reference,SYN/source/delay__shared_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__shared_positive,vsp,SYN/source/delay__shared_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__shared_positive,anchor,SYN/source/delay__shared_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__shared_positive,verification,SYN/source/delay__shared_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__shared_negative,instrument,SYN/source/delay__shared_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__shared_negative,reference,SYN/source/delay__shared_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__shared_negative,vsp,SYN/source/delay__shared_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__shared_negative,anchor,SYN/source/delay__shared_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__shared_negative,verification,SYN/source/delay__shared_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__shared_no_anchor,instrument,SYN/source/delay__shared_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__shared_no_anchor,reference,SYN/source/delay__shared_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__shared_no_anchor,vsp,SYN/source/delay__shared_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__shared_no_anchor,anchor,SYN/source/delay__shared_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__shared_no_anchor,verification,SYN/source/delay__shared_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__unknown_no_anchor,instrument,SYN/source/delay__unknown_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__unknown_no_anchor,reference,SYN/source/delay__unknown_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__unknown_no_anchor,vsp,SYN/source/delay__unknown_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__unknown_no_anchor,anchor,SYN/source/delay__unknown_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__unknown_no_anchor,verification,SYN/source/delay__unknown_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__missing_precision,instrument,SYN/source/delay__missing_precision/instrument/batch-trial,828,-2,direct response,spectral ratio,False
+source/delay__missing_precision,reference,SYN/source/delay__missing_precision/reference/batch-trial,860,-4,reference reflector,reference layer,False
+source/delay__missing_precision,vsp,SYN/source/delay__missing_precision/vsp/batch-trial,852,-7,downhole,transfer estimate,False
+source/delay__missing_precision,anchor,SYN/source/delay__missing_precision/anchor/batch-trial,862,-1,independent chain,alternate instrument,False
+source/delay__missing_precision,verification,SYN/source/delay__missing_precision/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__bad_anchor,instrument,SYN/source/delay__bad_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__bad_anchor,reference,SYN/source/delay__bad_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__bad_anchor,vsp,SYN/source/delay__bad_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__bad_anchor,anchor,SYN/source/delay__bad_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__bad_anchor,verification,SYN/source/delay__bad_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__hidden_shared,instrument,SYN/source/delay__hidden_shared/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__hidden_shared,reference,SYN/source/delay__hidden_shared/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__hidden_shared,vsp,SYN/source/delay__hidden_shared/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__hidden_shared,anchor,SYN/source/delay__hidden_shared/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__hidden_shared,verification,SYN/source/delay__hidden_shared/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__partial_anchor_drift,instrument,SYN/source/delay__partial_anchor_drift/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__partial_anchor_drift,reference,SYN/source/delay__partial_anchor_drift/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__partial_anchor_drift,vsp,SYN/source/delay__partial_anchor_drift/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__partial_anchor_drift,anchor,SYN/source/delay__partial_anchor_drift/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__partial_anchor_drift,verification,SYN/source/delay__partial_anchor_drift/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__misregistration_5,instrument,SYN/source/delay__misregistration_5/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__misregistration_5,reference,SYN/source/delay__misregistration_5/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__misregistration_5,vsp,SYN/source/delay__misregistration_5/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__misregistration_5,anchor,SYN/source/delay__misregistration_5/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__misregistration_5,verification,SYN/source/delay__misregistration_5/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__misregistration_20,instrument,SYN/source/delay__misregistration_20/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__misregistration_20,reference,SYN/source/delay__misregistration_20/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__misregistration_20,vsp,SYN/source/delay__misregistration_20/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__misregistration_20,anchor,SYN/source/delay__misregistration_20/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__misregistration_20,verification,SYN/source/delay__misregistration_20/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__misregistration_50,instrument,SYN/source/delay__misregistration_50/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__misregistration_50,reference,SYN/source/delay__misregistration_50/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__misregistration_50,vsp,SYN/source/delay__misregistration_50/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__misregistration_50,anchor,SYN/source/delay__misregistration_50/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__misregistration_50,verification,SYN/source/delay__misregistration_50/verification/batch-trial,0,0,repeat chain,independent log,False
+source/delay__verified_record,instrument,SYN/source/delay__verified_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__verified_record,reference,SYN/source/delay__verified_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__verified_record,vsp,SYN/source/delay__verified_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__verified_record,anchor,SYN/source/delay__verified_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__verified_record,verification,SYN/source/delay__verified_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/delay__inconsistent_record,instrument,SYN/source/delay__inconsistent_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__inconsistent_record,reference,SYN/source/delay__inconsistent_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__inconsistent_record,vsp,SYN/source/delay__inconsistent_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__inconsistent_record,anchor,SYN/source/delay__inconsistent_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__inconsistent_record,verification,SYN/source/delay__inconsistent_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/delay__missing_record,instrument,SYN/source/delay__missing_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/delay__missing_record,reference,SYN/source/delay__missing_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/delay__missing_record,vsp,SYN/source/delay__missing_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/delay__missing_record,anchor,SYN/source/delay__missing_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/delay__missing_record,verification,SYN/source/delay__missing_record/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__independent_anchor,instrument,SYN/source/alias__independent_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__independent_anchor,reference,SYN/source/alias__independent_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__independent_anchor,vsp,SYN/source/alias__independent_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__independent_anchor,anchor,SYN/source/alias__independent_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__independent_anchor,verification,SYN/source/alias__independent_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__one_positive,instrument,SYN/source/alias__one_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__one_positive,reference,SYN/source/alias__one_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__one_positive,vsp,SYN/source/alias__one_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__one_positive,anchor,SYN/source/alias__one_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__one_positive,verification,SYN/source/alias__one_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__partial_negative,instrument,SYN/source/alias__partial_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__partial_negative,reference,SYN/source/alias__partial_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__partial_negative,vsp,SYN/source/alias__partial_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__partial_negative,anchor,SYN/source/alias__partial_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__partial_negative,verification,SYN/source/alias__partial_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__shared_positive,instrument,SYN/source/alias__shared_positive/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__shared_positive,reference,SYN/source/alias__shared_positive/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__shared_positive,vsp,SYN/source/alias__shared_positive/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__shared_positive,anchor,SYN/source/alias__shared_positive/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__shared_positive,verification,SYN/source/alias__shared_positive/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__shared_negative,instrument,SYN/source/alias__shared_negative/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__shared_negative,reference,SYN/source/alias__shared_negative/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__shared_negative,vsp,SYN/source/alias__shared_negative/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__shared_negative,anchor,SYN/source/alias__shared_negative/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__shared_negative,verification,SYN/source/alias__shared_negative/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__shared_no_anchor,instrument,SYN/source/alias__shared_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__shared_no_anchor,reference,SYN/source/alias__shared_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__shared_no_anchor,vsp,SYN/source/alias__shared_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__shared_no_anchor,anchor,SYN/source/alias__shared_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__shared_no_anchor,verification,SYN/source/alias__shared_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__unknown_no_anchor,instrument,SYN/source/alias__unknown_no_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__unknown_no_anchor,reference,SYN/source/alias__unknown_no_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__unknown_no_anchor,vsp,SYN/source/alias__unknown_no_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__unknown_no_anchor,anchor,SYN/source/alias__unknown_no_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__unknown_no_anchor,verification,SYN/source/alias__unknown_no_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__missing_precision,instrument,SYN/source/alias__missing_precision/instrument/batch-trial,855,-2,direct response,spectral ratio,False
+source/alias__missing_precision,reference,SYN/source/alias__missing_precision/reference/batch-trial,812,-4,reference reflector,reference layer,False
+source/alias__missing_precision,vsp,SYN/source/alias__missing_precision/vsp/batch-trial,869,-7,downhole,transfer estimate,False
+source/alias__missing_precision,anchor,SYN/source/alias__missing_precision/anchor/batch-trial,853,-1,independent chain,alternate instrument,False
+source/alias__missing_precision,verification,SYN/source/alias__missing_precision/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__bad_anchor,instrument,SYN/source/alias__bad_anchor/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__bad_anchor,reference,SYN/source/alias__bad_anchor/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__bad_anchor,vsp,SYN/source/alias__bad_anchor/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__bad_anchor,anchor,SYN/source/alias__bad_anchor/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__bad_anchor,verification,SYN/source/alias__bad_anchor/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__hidden_shared,instrument,SYN/source/alias__hidden_shared/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__hidden_shared,reference,SYN/source/alias__hidden_shared/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__hidden_shared,vsp,SYN/source/alias__hidden_shared/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__hidden_shared,anchor,SYN/source/alias__hidden_shared/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__hidden_shared,verification,SYN/source/alias__hidden_shared/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__partial_anchor_drift,instrument,SYN/source/alias__partial_anchor_drift/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__partial_anchor_drift,reference,SYN/source/alias__partial_anchor_drift/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__partial_anchor_drift,vsp,SYN/source/alias__partial_anchor_drift/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__partial_anchor_drift,anchor,SYN/source/alias__partial_anchor_drift/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__partial_anchor_drift,verification,SYN/source/alias__partial_anchor_drift/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__misregistration_5,instrument,SYN/source/alias__misregistration_5/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__misregistration_5,reference,SYN/source/alias__misregistration_5/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__misregistration_5,vsp,SYN/source/alias__misregistration_5/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__misregistration_5,anchor,SYN/source/alias__misregistration_5/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__misregistration_5,verification,SYN/source/alias__misregistration_5/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__misregistration_20,instrument,SYN/source/alias__misregistration_20/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__misregistration_20,reference,SYN/source/alias__misregistration_20/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__misregistration_20,vsp,SYN/source/alias__misregistration_20/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__misregistration_20,anchor,SYN/source/alias__misregistration_20/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__misregistration_20,verification,SYN/source/alias__misregistration_20/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__misregistration_50,instrument,SYN/source/alias__misregistration_50/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__misregistration_50,reference,SYN/source/alias__misregistration_50/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__misregistration_50,vsp,SYN/source/alias__misregistration_50/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__misregistration_50,anchor,SYN/source/alias__misregistration_50/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__misregistration_50,verification,SYN/source/alias__misregistration_50/verification/batch-trial,0,0,repeat chain,independent log,False
+source/alias__verified_record,instrument,SYN/source/alias__verified_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__verified_record,reference,SYN/source/alias__verified_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__verified_record,vsp,SYN/source/alias__verified_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__verified_record,anchor,SYN/source/alias__verified_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__verified_record,verification,SYN/source/alias__verified_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/alias__inconsistent_record,instrument,SYN/source/alias__inconsistent_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__inconsistent_record,reference,SYN/source/alias__inconsistent_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__inconsistent_record,vsp,SYN/source/alias__inconsistent_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__inconsistent_record,anchor,SYN/source/alias__inconsistent_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__inconsistent_record,verification,SYN/source/alias__inconsistent_record/verification/batch-trial,1200,0,repeat chain,independent log,False
+source/alias__missing_record,instrument,SYN/source/alias__missing_record/instrument/batch-trial,1200,-2,direct response,spectral ratio,False
+source/alias__missing_record,reference,SYN/source/alias__missing_record/reference/batch-trial,1200,-4,reference reflector,reference layer,False
+source/alias__missing_record,vsp,SYN/source/alias__missing_record/vsp/batch-trial,1200,-7,downhole,transfer estimate,False
+source/alias__missing_record,anchor,SYN/source/alias__missing_record/anchor/batch-trial,1200,-1,independent chain,alternate instrument,False
+source/alias__missing_record,verification,SYN/source/alias__missing_record/verification/batch-trial,0,0,repeat chain,independent log,False

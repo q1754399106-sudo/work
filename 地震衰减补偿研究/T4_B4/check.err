@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\ChatGPT\组会报告\T4_B4\scripts\check.py", line 43, in <module>
+    assert torch.equal(reach,expected),(key,reach)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('B4P', tensor([False, False, False,  True,  True,  True,  True,  True,  True,  True,
+         True,  True, False, False, False]))

@@ -1,0 +1,39 @@
+audited selection main/wide 100 53
+audited selection main/weak 100 53
+audited selection main/zero 100 53
+audited selection main/mismatch 100 53
+audited selection main/confounded 100 53
+audited selection main/delay 100 53
+audited selection main/alias 100 53
+audited selection stress/narrow 100 53
+audited selection stress/high_noise 100 53
+audited selection stress/wide_spread 100 53
+audited selection stress/narrow_high_noise 100 53
+audited selection mix/mixed_primary 100 53
+audited precision main/wide 100 53
+audited precision main/weak 100 53
+audited precision main/zero 100 53
+audited precision main/mismatch 100 53
+audited precision main/confounded 100 53
+audited precision main/delay 100 53
+audited precision main/alias 100 53
+audited precision stress/narrow 100 53
+audited precision stress/high_noise 100 53
+audited precision stress/wide_spread 100 53
+audited precision stress/narrow_high_noise 100 53
+audited precision mix/mixed_primary 100 53
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\Codex\2026-12-12\new-chat\work\地震衰减补偿研究\uq_rtm_p4_8_budget_control_20261212\scripts\audit_report_integrity.py", line 205, in <module>
+    run(parser.parse_args().root.resolve())
+  File "C:\Users\DELL\Documents\Codex\2026-12-12\new-chat\work\地震衰减补偿研究\uq_rtm_p4_8_budget_control_20261212\scripts\audit_report_integrity.py", line 194, in run
+    source_audit(root / "source_development")
+  File "C:\Users\DELL\Documents\Codex\2026-12-12\new-chat\work\地震衰减补偿研究\uq_rtm_p4_8_budget_control_20261212\scripts\audit_report_integrity.py", line 160, in source_audit
+    old, chain, conflict = Q.guards(obs, np.asarray(r["verification"], dtype=float),
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\Codex\2026-12-12\new-chat\work\地震衰减补偿研究\uq_rtm_p4_8_budget_control_20261212\scripts\source_check.py", line 39, in guards
+    old, conflict = M.record_guard(obs, verification, required, se)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\Codex\2026-12-12\new-chat\work\地震衰减补偿研究\uq_rtm_p4_7_gain_allocation_20261212\scripts\model.py", line 271, in record_guard
+    return required & (~attested | ~usable | conflict),conflict
+                       ^^^^^^^^^
+TypeError: ufunc 'invert' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''

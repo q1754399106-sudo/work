@@ -1,0 +1,7 @@
+candidate,weight,mixed_l2,E1,E2,E3,F1,eligible
+A,0.0,0.46853780098203207,True,True,True,False,False
+B,0.25,0.4683137279981104,True,True,True,False,False
+C,0.5,0.4682980054136319,True,True,True,True,True
+D,0.75,0.4684793597644269,True,False,True,True,False
+E,1.0,0.4688462806693059,True,False,False,True,False
+F,,0.46837745983973544,True,True,True,True,True

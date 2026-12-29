@@ -1,0 +1,13 @@
+Verified main trial archive, full rows, transitions, and applicable bootstrap
+Verified stress trial archive, full rows, transitions, and applicable bootstrap
+Verified source_wide trial archive, full rows, transitions, and applicable bootstrap
+Verified source_weak trial archive, full rows, transitions, and applicable bootstrap
+Verified source_zero trial archive, full rows, transitions, and applicable bootstrap
+Verified source_mismatch trial archive, full rows, transitions, and applicable bootstrap
+Verified source_confounded trial archive, full rows, transitions, and applicable bootstrap
+Verified source_delay trial archive, full rows, transitions, and applicable bootstrap
+Verified source_alias trial archive, full rows, transitions, and applicable bootstrap
+24.2.0.3212159 (R2024b) Update 9 2621 native scalar checks, max absolute difference 1.7763568394002505e-15
+1967 method rows; 2466800 method-trials; 119 paired case groups verified
+Historical inputs, development hashes, formal freeze and all CSVs verified
+Formal Python verdicts {"C1_alias": true, "C2_wide": true, "C3_delay": true, "C4_weak": true, "C5_zero": true, "C6_mismatch": true, "C7_confounded": true, "C8_counterexample": true, "D1_delay": true, "D2_wide_alias": true, "D3_tail": true, "D4_stress": true, "H1_anchor_safety": true, "H2_no_anchor": true, "H3_usefulness": true, "H4_anchor_comparison": true}

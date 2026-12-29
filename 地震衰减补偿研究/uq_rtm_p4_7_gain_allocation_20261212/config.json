@@ -1,0 +1,114 @@
+{
+  "seeds": {
+    "fit": 4771201,
+    "development": 4771202,
+    "formal": 4771203,
+    "permutation": 4771204,
+    "fixture": 4771205,
+    "bootstrap": 4771206,
+    "development_bootstrap": 4771207
+  },
+  "dev": {
+    "fit_batches": 140,
+    "selection_batches": 24,
+    "batch_size": 20,
+    "boot": 500
+  },
+  "formal": {
+    "main_batches": 60,
+    "stress_batches": 60,
+    "mixed_batches": 120,
+    "default_size": 20,
+    "boot": 1500,
+    "singleton_batches": 480,
+    "secondary_mix_batches": 60
+  },
+  "fit": {
+    "dose_grid": [
+      0.08,
+      0.17,
+      0.26,
+      0.35,
+      0.44,
+      0.53,
+      0.62,
+      0.71,
+      0.8,
+      0.89,
+      0.98,
+      1
+    ],
+    "ridge": 5,
+    "tail_weight": 0.2,
+    "severe_weight": 0.15,
+    "lambda_grid": [
+      0.25,
+      0.5,
+      1
+    ]
+  },
+  "margins": {
+    "gain_db": 0.1,
+    "delay": 0.001,
+    "tail": 0.005,
+    "severe_rate": 0.01,
+    "severe_loss": 0.1,
+    "legacy_mean": 0.005,
+    "native": 1e-10
+  },
+  "solve_steps": 34,
+  "mixes": {
+    "mixed_primary": 20,
+    "imbalanced": 20,
+    "new_band": 20,
+    "drift": 20,
+    "change_point": 20,
+    "singleton": 1,
+    "small_batch": 8,
+    "large_batch": 40
+  },
+  "decision": {
+    "fit": {
+      "features": [
+        "noise_ratio",
+        "block_spread",
+        "phase_cv",
+        "bandwidth",
+        "center_frequency",
+        "noise_iqr",
+        "delay_fraction"
+      ],
+      "center": [
+        0.19163498137796833,
+        0.002972439506015193,
+        0.019734391661972012,
+        25.071428571428573,
+        23.735714285714284,
+        0.12934805823692755,
+        0.5564285714285714
+      ],
+      "scale": [
+        0.042727843810583276,
+        0.0006221130978276125,
+        0.007050101136457802,
+        2.7610630901439235,
+        2.1928804093693555,
+        0.038983587174053994,
+        0.12127932004009487
+      ],
+      "coef": [
+        0.7202142857142856,
+        -0.027643309118798864,
+        -0.038873690353605085,
+        -0.037288834580677936,
+        -0.025143932872480564,
+        0.03151346297271708,
+        0.0015555077085206172,
+        0.00027845028411938516
+      ],
+      "global": 0.71
+    },
+    "lambda_primary": 0.25
+  },
+  "historical_source_commit": "957278c8872a2c4ffcef30059427414b5d14e29c"
+}

@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-12T06:04:41+00:00",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "sha256": {
+    "uq_rtm_p4_6_delay_risk_20261212/PLAN_ZH.md": "04a7a7d18620b291c95053a928fd0562ec52051563c697f32df57d086f4bbce9",
+    "uq_rtm_p4_6_delay_risk_20261212/DEVELOPMENT_ZH.md": "e6d8daddd4490199dbe91d1b04eb2d7919971957f44dd034278972c17773e745",
+    "uq_rtm_p4_6_delay_risk_20261212/config.json": "f3e9164d0a47c35afc63dd5ea0a76b52e513c2864eeee2ac7d968cfef681a7dc",
+    "uq_rtm_p4_6_delay_risk_20261212/development/selection.json": "dbaec4ea14e9f8c91cca819d5146fc87928689741242b63ac132b68829d5283c",
+    "uq_rtm_p4_6_delay_risk_20261212/development/SHA256SUMS.txt": "0b1521ab47f6df92ed7098de6ec0319650cd3ca7467db13fd2ba4fbbae366aeb",
+    "uq_rtm_p4_6_delay_risk_20261212/scripts/model.py": "01941feeeda9722956946a0487bd313b49fee9edda4b40be481fb2b33569e91e",
+    "uq_rtm_p4_6_delay_risk_20261212/scripts/experiment.py": "eb3de3965f29a260c0018b39549e94171a34e651d9e7b04ffacffa1ec791da5e",
+    "uq_rtm_p4_6_delay_risk_20261212/scripts/fixture.py": "d0aecd1606febcf6feaa2fe0522e687dab8353ab809d51b18702fffd87c0a8d5",
+    "uq_rtm_p4_6_delay_risk_20261212/scripts/p46_fixture.m": "08e008db5c3c8878d72dbf3555d823d1402b29a5f05d03679bf649bbbbb0c470",
+    "uq_rtm_p4_6_delay_risk_20261212/scripts/audit_report_integrity.py": "b8c06f1bfc1b8cad274c92ce4a04fadb1629d88875a5e8b26f55276d3f4b345e",
+    "uq_rtm_p4_6_delay_risk_20261212/scripts/replay_p45.py": "bf9aaf38c56066aec2800192af00e7d5a389bae52c86e20b45e28f9406c5aab8",
+    "uq_rtm_p4_5_phase_calibration_20261212/config.json": "00758a178f9824000fdf9d79a6db59d3bb14eb93cca4f559c69ca5da87d1b548",
+    "uq_rtm_p4_5_phase_calibration_20261212/scripts/model.py": "8db0974e1b6e5f59957b7ea0b81ec2f100729205d5ebf6ab8578f285131961d7",
+    "uq_rtm_p4_4_identifiability_20261212/config.json": "d195036f569fc04e086460e76ba100c3b0e31de35b7b8acc394331f947699af0",
+    "uq_rtm_p4_4_identifiability_20261212/scripts/experiment.py": "d01160463962423bab0a2064782e72f6e43b3133e23aef1ec7c77fae6652d11a"
+  }
+}

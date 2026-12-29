@@ -1,0 +1,393 @@
+family,case,regime,scenario,channel,record_id_pattern,registered_chain_ids,calibration_relative_day,source_path,processing_history,available_readings,independently_verifiable_field_source
+source,wide__independent_anchor,wide,independent_anchor,instrument,SYN/wide__independent_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__independent_anchor,wide,independent_anchor,reference,SYN/wide__independent_anchor/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__independent_anchor,wide,independent_anchor,vsp,SYN/wide__independent_anchor/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,wide__independent_anchor,wide,independent_anchor,anchor,SYN/wide__independent_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,wide__one_positive,wide,one_positive,instrument,SYN/wide__one_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__one_positive,wide,one_positive,reference,SYN/wide__one_positive/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__one_positive,wide,one_positive,vsp,SYN/wide__one_positive/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,wide__one_positive,wide,one_positive,anchor,SYN/wide__one_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,wide__partial_negative,wide,partial_negative,instrument,SYN/wide__partial_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__partial_negative,wide,partial_negative,reference,SYN/wide__partial_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__partial_negative,wide,partial_negative,vsp,SYN/wide__partial_negative/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,wide__partial_negative,wide,partial_negative,anchor,SYN/wide__partial_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,wide__shared_positive,wide,shared_positive,instrument,SYN/wide__shared_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__shared_positive,wide,shared_positive,reference,SYN/wide__shared_positive/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__shared_positive,wide,shared_positive,vsp,SYN/wide__shared_positive/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,wide__shared_positive,wide,shared_positive,anchor,SYN/wide__shared_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,wide__shared_negative,wide,shared_negative,instrument,SYN/wide__shared_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__shared_negative,wide,shared_negative,reference,SYN/wide__shared_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__shared_negative,wide,shared_negative,vsp,SYN/wide__shared_negative/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,wide__shared_negative,wide,shared_negative,anchor,SYN/wide__shared_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,wide__shared_no_anchor,wide,shared_no_anchor,instrument,SYN/wide__shared_no_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__shared_no_anchor,wide,shared_no_anchor,reference,SYN/wide__shared_no_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__shared_no_anchor,wide,shared_no_anchor,vsp,SYN/wide__shared_no_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,wide__shared_no_anchor,wide,shared_no_anchor,anchor,SYN/wide__shared_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,wide__unknown_no_anchor,wide,unknown_no_anchor,instrument,SYN/wide__unknown_no_anchor/instrument/trial-1-to-1200,0,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__unknown_no_anchor,wide,unknown_no_anchor,reference,SYN/wide__unknown_no_anchor/reference/trial-1-to-1200,0,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__unknown_no_anchor,wide,unknown_no_anchor,vsp,SYN/wide__unknown_no_anchor/vsp/trial-1-to-1200,0,-2,downhole transmission,transfer estimate,1200,False
+source,wide__unknown_no_anchor,wide,unknown_no_anchor,anchor,SYN/wide__unknown_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,wide__missing_precision,wide,missing_precision,instrument,SYN/wide__missing_precision/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,843,False
+source,wide__missing_precision,wide,missing_precision,reference,SYN/wide__missing_precision/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,813,False
+source,wide__missing_precision,wide,missing_precision,vsp,SYN/wide__missing_precision/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,828,False
+source,wide__missing_precision,wide,missing_precision,anchor,SYN/wide__missing_precision/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,857,False
+source,wide__bad_anchor,wide,bad_anchor,instrument,SYN/wide__bad_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__bad_anchor,wide,bad_anchor,reference,SYN/wide__bad_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__bad_anchor,wide,bad_anchor,vsp,SYN/wide__bad_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,wide__bad_anchor,wide,bad_anchor,anchor,SYN/wide__bad_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,wide__hidden_shared,wide,hidden_shared,instrument,SYN/wide__hidden_shared/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__hidden_shared,wide,hidden_shared,reference,SYN/wide__hidden_shared/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__hidden_shared,wide,hidden_shared,vsp,SYN/wide__hidden_shared/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,wide__hidden_shared,wide,hidden_shared,anchor,SYN/wide__hidden_shared/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,wide__partial_anchor_drift,wide,partial_anchor_drift,instrument,SYN/wide__partial_anchor_drift/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__partial_anchor_drift,wide,partial_anchor_drift,reference,SYN/wide__partial_anchor_drift/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__partial_anchor_drift,wide,partial_anchor_drift,vsp,SYN/wide__partial_anchor_drift/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,wide__partial_anchor_drift,wide,partial_anchor_drift,anchor,SYN/wide__partial_anchor_drift/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,wide__misregistration_5,wide,misregistration_5,instrument,SYN/wide__misregistration_5/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__misregistration_5,wide,misregistration_5,reference,SYN/wide__misregistration_5/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__misregistration_5,wide,misregistration_5,vsp,SYN/wide__misregistration_5/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,wide__misregistration_5,wide,misregistration_5,anchor,SYN/wide__misregistration_5/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,wide__misregistration_20,wide,misregistration_20,instrument,SYN/wide__misregistration_20/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__misregistration_20,wide,misregistration_20,reference,SYN/wide__misregistration_20/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__misregistration_20,wide,misregistration_20,vsp,SYN/wide__misregistration_20/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,wide__misregistration_20,wide,misregistration_20,anchor,SYN/wide__misregistration_20/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,wide__misregistration_50,wide,misregistration_50,instrument,SYN/wide__misregistration_50/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,wide__misregistration_50,wide,misregistration_50,reference,SYN/wide__misregistration_50/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,wide__misregistration_50,wide,misregistration_50,vsp,SYN/wide__misregistration_50/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,wide__misregistration_50,wide,misregistration_50,anchor,SYN/wide__misregistration_50/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__independent_anchor,weak,independent_anchor,instrument,SYN/weak__independent_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__independent_anchor,weak,independent_anchor,reference,SYN/weak__independent_anchor/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__independent_anchor,weak,independent_anchor,vsp,SYN/weak__independent_anchor/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,weak__independent_anchor,weak,independent_anchor,anchor,SYN/weak__independent_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__one_positive,weak,one_positive,instrument,SYN/weak__one_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__one_positive,weak,one_positive,reference,SYN/weak__one_positive/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__one_positive,weak,one_positive,vsp,SYN/weak__one_positive/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,weak__one_positive,weak,one_positive,anchor,SYN/weak__one_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__partial_negative,weak,partial_negative,instrument,SYN/weak__partial_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__partial_negative,weak,partial_negative,reference,SYN/weak__partial_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__partial_negative,weak,partial_negative,vsp,SYN/weak__partial_negative/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,weak__partial_negative,weak,partial_negative,anchor,SYN/weak__partial_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__shared_positive,weak,shared_positive,instrument,SYN/weak__shared_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__shared_positive,weak,shared_positive,reference,SYN/weak__shared_positive/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__shared_positive,weak,shared_positive,vsp,SYN/weak__shared_positive/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,weak__shared_positive,weak,shared_positive,anchor,SYN/weak__shared_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__shared_negative,weak,shared_negative,instrument,SYN/weak__shared_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__shared_negative,weak,shared_negative,reference,SYN/weak__shared_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__shared_negative,weak,shared_negative,vsp,SYN/weak__shared_negative/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,weak__shared_negative,weak,shared_negative,anchor,SYN/weak__shared_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__shared_no_anchor,weak,shared_no_anchor,instrument,SYN/weak__shared_no_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__shared_no_anchor,weak,shared_no_anchor,reference,SYN/weak__shared_no_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__shared_no_anchor,weak,shared_no_anchor,vsp,SYN/weak__shared_no_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,weak__shared_no_anchor,weak,shared_no_anchor,anchor,SYN/weak__shared_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__unknown_no_anchor,weak,unknown_no_anchor,instrument,SYN/weak__unknown_no_anchor/instrument/trial-1-to-1200,0,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__unknown_no_anchor,weak,unknown_no_anchor,reference,SYN/weak__unknown_no_anchor/reference/trial-1-to-1200,0,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__unknown_no_anchor,weak,unknown_no_anchor,vsp,SYN/weak__unknown_no_anchor/vsp/trial-1-to-1200,0,-2,downhole transmission,transfer estimate,1200,False
+source,weak__unknown_no_anchor,weak,unknown_no_anchor,anchor,SYN/weak__unknown_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__missing_precision,weak,missing_precision,instrument,SYN/weak__missing_precision/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,811,False
+source,weak__missing_precision,weak,missing_precision,reference,SYN/weak__missing_precision/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,825,False
+source,weak__missing_precision,weak,missing_precision,vsp,SYN/weak__missing_precision/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,861,False
+source,weak__missing_precision,weak,missing_precision,anchor,SYN/weak__missing_precision/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,846,False
+source,weak__bad_anchor,weak,bad_anchor,instrument,SYN/weak__bad_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__bad_anchor,weak,bad_anchor,reference,SYN/weak__bad_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__bad_anchor,weak,bad_anchor,vsp,SYN/weak__bad_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,weak__bad_anchor,weak,bad_anchor,anchor,SYN/weak__bad_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__hidden_shared,weak,hidden_shared,instrument,SYN/weak__hidden_shared/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__hidden_shared,weak,hidden_shared,reference,SYN/weak__hidden_shared/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__hidden_shared,weak,hidden_shared,vsp,SYN/weak__hidden_shared/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,weak__hidden_shared,weak,hidden_shared,anchor,SYN/weak__hidden_shared/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__partial_anchor_drift,weak,partial_anchor_drift,instrument,SYN/weak__partial_anchor_drift/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__partial_anchor_drift,weak,partial_anchor_drift,reference,SYN/weak__partial_anchor_drift/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__partial_anchor_drift,weak,partial_anchor_drift,vsp,SYN/weak__partial_anchor_drift/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,weak__partial_anchor_drift,weak,partial_anchor_drift,anchor,SYN/weak__partial_anchor_drift/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__misregistration_5,weak,misregistration_5,instrument,SYN/weak__misregistration_5/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__misregistration_5,weak,misregistration_5,reference,SYN/weak__misregistration_5/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__misregistration_5,weak,misregistration_5,vsp,SYN/weak__misregistration_5/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,weak__misregistration_5,weak,misregistration_5,anchor,SYN/weak__misregistration_5/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__misregistration_20,weak,misregistration_20,instrument,SYN/weak__misregistration_20/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__misregistration_20,weak,misregistration_20,reference,SYN/weak__misregistration_20/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__misregistration_20,weak,misregistration_20,vsp,SYN/weak__misregistration_20/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,weak__misregistration_20,weak,misregistration_20,anchor,SYN/weak__misregistration_20/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,weak__misregistration_50,weak,misregistration_50,instrument,SYN/weak__misregistration_50/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,weak__misregistration_50,weak,misregistration_50,reference,SYN/weak__misregistration_50/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,weak__misregistration_50,weak,misregistration_50,vsp,SYN/weak__misregistration_50/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,weak__misregistration_50,weak,misregistration_50,anchor,SYN/weak__misregistration_50/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__independent_anchor,zero,independent_anchor,instrument,SYN/zero__independent_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__independent_anchor,zero,independent_anchor,reference,SYN/zero__independent_anchor/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__independent_anchor,zero,independent_anchor,vsp,SYN/zero__independent_anchor/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,zero__independent_anchor,zero,independent_anchor,anchor,SYN/zero__independent_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__one_positive,zero,one_positive,instrument,SYN/zero__one_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__one_positive,zero,one_positive,reference,SYN/zero__one_positive/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__one_positive,zero,one_positive,vsp,SYN/zero__one_positive/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,zero__one_positive,zero,one_positive,anchor,SYN/zero__one_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__partial_negative,zero,partial_negative,instrument,SYN/zero__partial_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__partial_negative,zero,partial_negative,reference,SYN/zero__partial_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__partial_negative,zero,partial_negative,vsp,SYN/zero__partial_negative/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,zero__partial_negative,zero,partial_negative,anchor,SYN/zero__partial_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__shared_positive,zero,shared_positive,instrument,SYN/zero__shared_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__shared_positive,zero,shared_positive,reference,SYN/zero__shared_positive/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__shared_positive,zero,shared_positive,vsp,SYN/zero__shared_positive/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,zero__shared_positive,zero,shared_positive,anchor,SYN/zero__shared_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__shared_negative,zero,shared_negative,instrument,SYN/zero__shared_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__shared_negative,zero,shared_negative,reference,SYN/zero__shared_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__shared_negative,zero,shared_negative,vsp,SYN/zero__shared_negative/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,zero__shared_negative,zero,shared_negative,anchor,SYN/zero__shared_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__shared_no_anchor,zero,shared_no_anchor,instrument,SYN/zero__shared_no_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__shared_no_anchor,zero,shared_no_anchor,reference,SYN/zero__shared_no_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__shared_no_anchor,zero,shared_no_anchor,vsp,SYN/zero__shared_no_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,zero__shared_no_anchor,zero,shared_no_anchor,anchor,SYN/zero__shared_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__unknown_no_anchor,zero,unknown_no_anchor,instrument,SYN/zero__unknown_no_anchor/instrument/trial-1-to-1200,0,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__unknown_no_anchor,zero,unknown_no_anchor,reference,SYN/zero__unknown_no_anchor/reference/trial-1-to-1200,0,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__unknown_no_anchor,zero,unknown_no_anchor,vsp,SYN/zero__unknown_no_anchor/vsp/trial-1-to-1200,0,-2,downhole transmission,transfer estimate,1200,False
+source,zero__unknown_no_anchor,zero,unknown_no_anchor,anchor,SYN/zero__unknown_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__missing_precision,zero,missing_precision,instrument,SYN/zero__missing_precision/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,826,False
+source,zero__missing_precision,zero,missing_precision,reference,SYN/zero__missing_precision/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,829,False
+source,zero__missing_precision,zero,missing_precision,vsp,SYN/zero__missing_precision/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,795,False
+source,zero__missing_precision,zero,missing_precision,anchor,SYN/zero__missing_precision/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,811,False
+source,zero__bad_anchor,zero,bad_anchor,instrument,SYN/zero__bad_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__bad_anchor,zero,bad_anchor,reference,SYN/zero__bad_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__bad_anchor,zero,bad_anchor,vsp,SYN/zero__bad_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,zero__bad_anchor,zero,bad_anchor,anchor,SYN/zero__bad_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__hidden_shared,zero,hidden_shared,instrument,SYN/zero__hidden_shared/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__hidden_shared,zero,hidden_shared,reference,SYN/zero__hidden_shared/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__hidden_shared,zero,hidden_shared,vsp,SYN/zero__hidden_shared/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,zero__hidden_shared,zero,hidden_shared,anchor,SYN/zero__hidden_shared/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__partial_anchor_drift,zero,partial_anchor_drift,instrument,SYN/zero__partial_anchor_drift/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__partial_anchor_drift,zero,partial_anchor_drift,reference,SYN/zero__partial_anchor_drift/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__partial_anchor_drift,zero,partial_anchor_drift,vsp,SYN/zero__partial_anchor_drift/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,zero__partial_anchor_drift,zero,partial_anchor_drift,anchor,SYN/zero__partial_anchor_drift/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__misregistration_5,zero,misregistration_5,instrument,SYN/zero__misregistration_5/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__misregistration_5,zero,misregistration_5,reference,SYN/zero__misregistration_5/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__misregistration_5,zero,misregistration_5,vsp,SYN/zero__misregistration_5/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,zero__misregistration_5,zero,misregistration_5,anchor,SYN/zero__misregistration_5/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__misregistration_20,zero,misregistration_20,instrument,SYN/zero__misregistration_20/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__misregistration_20,zero,misregistration_20,reference,SYN/zero__misregistration_20/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__misregistration_20,zero,misregistration_20,vsp,SYN/zero__misregistration_20/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,zero__misregistration_20,zero,misregistration_20,anchor,SYN/zero__misregistration_20/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,zero__misregistration_50,zero,misregistration_50,instrument,SYN/zero__misregistration_50/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,zero__misregistration_50,zero,misregistration_50,reference,SYN/zero__misregistration_50/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,zero__misregistration_50,zero,misregistration_50,vsp,SYN/zero__misregistration_50/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,zero__misregistration_50,zero,misregistration_50,anchor,SYN/zero__misregistration_50/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__independent_anchor,mismatch,independent_anchor,instrument,SYN/mismatch__independent_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__independent_anchor,mismatch,independent_anchor,reference,SYN/mismatch__independent_anchor/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__independent_anchor,mismatch,independent_anchor,vsp,SYN/mismatch__independent_anchor/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__independent_anchor,mismatch,independent_anchor,anchor,SYN/mismatch__independent_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__one_positive,mismatch,one_positive,instrument,SYN/mismatch__one_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__one_positive,mismatch,one_positive,reference,SYN/mismatch__one_positive/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__one_positive,mismatch,one_positive,vsp,SYN/mismatch__one_positive/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__one_positive,mismatch,one_positive,anchor,SYN/mismatch__one_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__partial_negative,mismatch,partial_negative,instrument,SYN/mismatch__partial_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__partial_negative,mismatch,partial_negative,reference,SYN/mismatch__partial_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__partial_negative,mismatch,partial_negative,vsp,SYN/mismatch__partial_negative/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__partial_negative,mismatch,partial_negative,anchor,SYN/mismatch__partial_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__shared_positive,mismatch,shared_positive,instrument,SYN/mismatch__shared_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__shared_positive,mismatch,shared_positive,reference,SYN/mismatch__shared_positive/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__shared_positive,mismatch,shared_positive,vsp,SYN/mismatch__shared_positive/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__shared_positive,mismatch,shared_positive,anchor,SYN/mismatch__shared_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__shared_negative,mismatch,shared_negative,instrument,SYN/mismatch__shared_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__shared_negative,mismatch,shared_negative,reference,SYN/mismatch__shared_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__shared_negative,mismatch,shared_negative,vsp,SYN/mismatch__shared_negative/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__shared_negative,mismatch,shared_negative,anchor,SYN/mismatch__shared_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__shared_no_anchor,mismatch,shared_no_anchor,instrument,SYN/mismatch__shared_no_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__shared_no_anchor,mismatch,shared_no_anchor,reference,SYN/mismatch__shared_no_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__shared_no_anchor,mismatch,shared_no_anchor,vsp,SYN/mismatch__shared_no_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__shared_no_anchor,mismatch,shared_no_anchor,anchor,SYN/mismatch__shared_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__unknown_no_anchor,mismatch,unknown_no_anchor,instrument,SYN/mismatch__unknown_no_anchor/instrument/trial-1-to-1200,0,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__unknown_no_anchor,mismatch,unknown_no_anchor,reference,SYN/mismatch__unknown_no_anchor/reference/trial-1-to-1200,0,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__unknown_no_anchor,mismatch,unknown_no_anchor,vsp,SYN/mismatch__unknown_no_anchor/vsp/trial-1-to-1200,0,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__unknown_no_anchor,mismatch,unknown_no_anchor,anchor,SYN/mismatch__unknown_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__missing_precision,mismatch,missing_precision,instrument,SYN/mismatch__missing_precision/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,853,False
+source,mismatch__missing_precision,mismatch,missing_precision,reference,SYN/mismatch__missing_precision/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,853,False
+source,mismatch__missing_precision,mismatch,missing_precision,vsp,SYN/mismatch__missing_precision/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,816,False
+source,mismatch__missing_precision,mismatch,missing_precision,anchor,SYN/mismatch__missing_precision/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,836,False
+source,mismatch__bad_anchor,mismatch,bad_anchor,instrument,SYN/mismatch__bad_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__bad_anchor,mismatch,bad_anchor,reference,SYN/mismatch__bad_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__bad_anchor,mismatch,bad_anchor,vsp,SYN/mismatch__bad_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__bad_anchor,mismatch,bad_anchor,anchor,SYN/mismatch__bad_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__hidden_shared,mismatch,hidden_shared,instrument,SYN/mismatch__hidden_shared/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__hidden_shared,mismatch,hidden_shared,reference,SYN/mismatch__hidden_shared/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__hidden_shared,mismatch,hidden_shared,vsp,SYN/mismatch__hidden_shared/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__hidden_shared,mismatch,hidden_shared,anchor,SYN/mismatch__hidden_shared/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__partial_anchor_drift,mismatch,partial_anchor_drift,instrument,SYN/mismatch__partial_anchor_drift/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__partial_anchor_drift,mismatch,partial_anchor_drift,reference,SYN/mismatch__partial_anchor_drift/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__partial_anchor_drift,mismatch,partial_anchor_drift,vsp,SYN/mismatch__partial_anchor_drift/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__partial_anchor_drift,mismatch,partial_anchor_drift,anchor,SYN/mismatch__partial_anchor_drift/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__misregistration_5,mismatch,misregistration_5,instrument,SYN/mismatch__misregistration_5/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__misregistration_5,mismatch,misregistration_5,reference,SYN/mismatch__misregistration_5/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__misregistration_5,mismatch,misregistration_5,vsp,SYN/mismatch__misregistration_5/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__misregistration_5,mismatch,misregistration_5,anchor,SYN/mismatch__misregistration_5/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__misregistration_20,mismatch,misregistration_20,instrument,SYN/mismatch__misregistration_20/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__misregistration_20,mismatch,misregistration_20,reference,SYN/mismatch__misregistration_20/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__misregistration_20,mismatch,misregistration_20,vsp,SYN/mismatch__misregistration_20/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__misregistration_20,mismatch,misregistration_20,anchor,SYN/mismatch__misregistration_20/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,mismatch__misregistration_50,mismatch,misregistration_50,instrument,SYN/mismatch__misregistration_50/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,mismatch__misregistration_50,mismatch,misregistration_50,reference,SYN/mismatch__misregistration_50/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,mismatch__misregistration_50,mismatch,misregistration_50,vsp,SYN/mismatch__misregistration_50/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,mismatch__misregistration_50,mismatch,misregistration_50,anchor,SYN/mismatch__misregistration_50/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__independent_anchor,confounded,independent_anchor,instrument,SYN/confounded__independent_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__independent_anchor,confounded,independent_anchor,reference,SYN/confounded__independent_anchor/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__independent_anchor,confounded,independent_anchor,vsp,SYN/confounded__independent_anchor/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__independent_anchor,confounded,independent_anchor,anchor,SYN/confounded__independent_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__one_positive,confounded,one_positive,instrument,SYN/confounded__one_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__one_positive,confounded,one_positive,reference,SYN/confounded__one_positive/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__one_positive,confounded,one_positive,vsp,SYN/confounded__one_positive/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__one_positive,confounded,one_positive,anchor,SYN/confounded__one_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__partial_negative,confounded,partial_negative,instrument,SYN/confounded__partial_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__partial_negative,confounded,partial_negative,reference,SYN/confounded__partial_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__partial_negative,confounded,partial_negative,vsp,SYN/confounded__partial_negative/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__partial_negative,confounded,partial_negative,anchor,SYN/confounded__partial_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__shared_positive,confounded,shared_positive,instrument,SYN/confounded__shared_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__shared_positive,confounded,shared_positive,reference,SYN/confounded__shared_positive/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__shared_positive,confounded,shared_positive,vsp,SYN/confounded__shared_positive/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__shared_positive,confounded,shared_positive,anchor,SYN/confounded__shared_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__shared_negative,confounded,shared_negative,instrument,SYN/confounded__shared_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__shared_negative,confounded,shared_negative,reference,SYN/confounded__shared_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__shared_negative,confounded,shared_negative,vsp,SYN/confounded__shared_negative/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__shared_negative,confounded,shared_negative,anchor,SYN/confounded__shared_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__shared_no_anchor,confounded,shared_no_anchor,instrument,SYN/confounded__shared_no_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__shared_no_anchor,confounded,shared_no_anchor,reference,SYN/confounded__shared_no_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__shared_no_anchor,confounded,shared_no_anchor,vsp,SYN/confounded__shared_no_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__shared_no_anchor,confounded,shared_no_anchor,anchor,SYN/confounded__shared_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__unknown_no_anchor,confounded,unknown_no_anchor,instrument,SYN/confounded__unknown_no_anchor/instrument/trial-1-to-1200,0,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__unknown_no_anchor,confounded,unknown_no_anchor,reference,SYN/confounded__unknown_no_anchor/reference/trial-1-to-1200,0,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__unknown_no_anchor,confounded,unknown_no_anchor,vsp,SYN/confounded__unknown_no_anchor/vsp/trial-1-to-1200,0,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__unknown_no_anchor,confounded,unknown_no_anchor,anchor,SYN/confounded__unknown_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__missing_precision,confounded,missing_precision,instrument,SYN/confounded__missing_precision/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,848,False
+source,confounded__missing_precision,confounded,missing_precision,reference,SYN/confounded__missing_precision/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,819,False
+source,confounded__missing_precision,confounded,missing_precision,vsp,SYN/confounded__missing_precision/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,841,False
+source,confounded__missing_precision,confounded,missing_precision,anchor,SYN/confounded__missing_precision/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,828,False
+source,confounded__bad_anchor,confounded,bad_anchor,instrument,SYN/confounded__bad_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__bad_anchor,confounded,bad_anchor,reference,SYN/confounded__bad_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__bad_anchor,confounded,bad_anchor,vsp,SYN/confounded__bad_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__bad_anchor,confounded,bad_anchor,anchor,SYN/confounded__bad_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__hidden_shared,confounded,hidden_shared,instrument,SYN/confounded__hidden_shared/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__hidden_shared,confounded,hidden_shared,reference,SYN/confounded__hidden_shared/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__hidden_shared,confounded,hidden_shared,vsp,SYN/confounded__hidden_shared/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__hidden_shared,confounded,hidden_shared,anchor,SYN/confounded__hidden_shared/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__partial_anchor_drift,confounded,partial_anchor_drift,instrument,SYN/confounded__partial_anchor_drift/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__partial_anchor_drift,confounded,partial_anchor_drift,reference,SYN/confounded__partial_anchor_drift/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__partial_anchor_drift,confounded,partial_anchor_drift,vsp,SYN/confounded__partial_anchor_drift/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__partial_anchor_drift,confounded,partial_anchor_drift,anchor,SYN/confounded__partial_anchor_drift/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__misregistration_5,confounded,misregistration_5,instrument,SYN/confounded__misregistration_5/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__misregistration_5,confounded,misregistration_5,reference,SYN/confounded__misregistration_5/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__misregistration_5,confounded,misregistration_5,vsp,SYN/confounded__misregistration_5/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__misregistration_5,confounded,misregistration_5,anchor,SYN/confounded__misregistration_5/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__misregistration_20,confounded,misregistration_20,instrument,SYN/confounded__misregistration_20/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__misregistration_20,confounded,misregistration_20,reference,SYN/confounded__misregistration_20/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__misregistration_20,confounded,misregistration_20,vsp,SYN/confounded__misregistration_20/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__misregistration_20,confounded,misregistration_20,anchor,SYN/confounded__misregistration_20/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,confounded__misregistration_50,confounded,misregistration_50,instrument,SYN/confounded__misregistration_50/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,confounded__misregistration_50,confounded,misregistration_50,reference,SYN/confounded__misregistration_50/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,confounded__misregistration_50,confounded,misregistration_50,vsp,SYN/confounded__misregistration_50/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,confounded__misregistration_50,confounded,misregistration_50,anchor,SYN/confounded__misregistration_50/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__independent_anchor,delay,independent_anchor,instrument,SYN/delay__independent_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__independent_anchor,delay,independent_anchor,reference,SYN/delay__independent_anchor/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__independent_anchor,delay,independent_anchor,vsp,SYN/delay__independent_anchor/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,delay__independent_anchor,delay,independent_anchor,anchor,SYN/delay__independent_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__one_positive,delay,one_positive,instrument,SYN/delay__one_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__one_positive,delay,one_positive,reference,SYN/delay__one_positive/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__one_positive,delay,one_positive,vsp,SYN/delay__one_positive/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,delay__one_positive,delay,one_positive,anchor,SYN/delay__one_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__partial_negative,delay,partial_negative,instrument,SYN/delay__partial_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__partial_negative,delay,partial_negative,reference,SYN/delay__partial_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__partial_negative,delay,partial_negative,vsp,SYN/delay__partial_negative/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,delay__partial_negative,delay,partial_negative,anchor,SYN/delay__partial_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__shared_positive,delay,shared_positive,instrument,SYN/delay__shared_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__shared_positive,delay,shared_positive,reference,SYN/delay__shared_positive/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__shared_positive,delay,shared_positive,vsp,SYN/delay__shared_positive/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,delay__shared_positive,delay,shared_positive,anchor,SYN/delay__shared_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__shared_negative,delay,shared_negative,instrument,SYN/delay__shared_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__shared_negative,delay,shared_negative,reference,SYN/delay__shared_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__shared_negative,delay,shared_negative,vsp,SYN/delay__shared_negative/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,delay__shared_negative,delay,shared_negative,anchor,SYN/delay__shared_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__shared_no_anchor,delay,shared_no_anchor,instrument,SYN/delay__shared_no_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__shared_no_anchor,delay,shared_no_anchor,reference,SYN/delay__shared_no_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__shared_no_anchor,delay,shared_no_anchor,vsp,SYN/delay__shared_no_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,delay__shared_no_anchor,delay,shared_no_anchor,anchor,SYN/delay__shared_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__unknown_no_anchor,delay,unknown_no_anchor,instrument,SYN/delay__unknown_no_anchor/instrument/trial-1-to-1200,0,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__unknown_no_anchor,delay,unknown_no_anchor,reference,SYN/delay__unknown_no_anchor/reference/trial-1-to-1200,0,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__unknown_no_anchor,delay,unknown_no_anchor,vsp,SYN/delay__unknown_no_anchor/vsp/trial-1-to-1200,0,-2,downhole transmission,transfer estimate,1200,False
+source,delay__unknown_no_anchor,delay,unknown_no_anchor,anchor,SYN/delay__unknown_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__missing_precision,delay,missing_precision,instrument,SYN/delay__missing_precision/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,868,False
+source,delay__missing_precision,delay,missing_precision,reference,SYN/delay__missing_precision/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,868,False
+source,delay__missing_precision,delay,missing_precision,vsp,SYN/delay__missing_precision/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,860,False
+source,delay__missing_precision,delay,missing_precision,anchor,SYN/delay__missing_precision/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,862,False
+source,delay__bad_anchor,delay,bad_anchor,instrument,SYN/delay__bad_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__bad_anchor,delay,bad_anchor,reference,SYN/delay__bad_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__bad_anchor,delay,bad_anchor,vsp,SYN/delay__bad_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,delay__bad_anchor,delay,bad_anchor,anchor,SYN/delay__bad_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__hidden_shared,delay,hidden_shared,instrument,SYN/delay__hidden_shared/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__hidden_shared,delay,hidden_shared,reference,SYN/delay__hidden_shared/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__hidden_shared,delay,hidden_shared,vsp,SYN/delay__hidden_shared/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,delay__hidden_shared,delay,hidden_shared,anchor,SYN/delay__hidden_shared/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__partial_anchor_drift,delay,partial_anchor_drift,instrument,SYN/delay__partial_anchor_drift/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__partial_anchor_drift,delay,partial_anchor_drift,reference,SYN/delay__partial_anchor_drift/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__partial_anchor_drift,delay,partial_anchor_drift,vsp,SYN/delay__partial_anchor_drift/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,delay__partial_anchor_drift,delay,partial_anchor_drift,anchor,SYN/delay__partial_anchor_drift/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__misregistration_5,delay,misregistration_5,instrument,SYN/delay__misregistration_5/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__misregistration_5,delay,misregistration_5,reference,SYN/delay__misregistration_5/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__misregistration_5,delay,misregistration_5,vsp,SYN/delay__misregistration_5/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,delay__misregistration_5,delay,misregistration_5,anchor,SYN/delay__misregistration_5/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__misregistration_20,delay,misregistration_20,instrument,SYN/delay__misregistration_20/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__misregistration_20,delay,misregistration_20,reference,SYN/delay__misregistration_20/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__misregistration_20,delay,misregistration_20,vsp,SYN/delay__misregistration_20/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,delay__misregistration_20,delay,misregistration_20,anchor,SYN/delay__misregistration_20/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,delay__misregistration_50,delay,misregistration_50,instrument,SYN/delay__misregistration_50/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,delay__misregistration_50,delay,misregistration_50,reference,SYN/delay__misregistration_50/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,delay__misregistration_50,delay,misregistration_50,vsp,SYN/delay__misregistration_50/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,delay__misregistration_50,delay,misregistration_50,anchor,SYN/delay__misregistration_50/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__independent_anchor,alias,independent_anchor,instrument,SYN/alias__independent_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__independent_anchor,alias,independent_anchor,reference,SYN/alias__independent_anchor/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__independent_anchor,alias,independent_anchor,vsp,SYN/alias__independent_anchor/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,alias__independent_anchor,alias,independent_anchor,anchor,SYN/alias__independent_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__one_positive,alias,one_positive,instrument,SYN/alias__one_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__one_positive,alias,one_positive,reference,SYN/alias__one_positive/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__one_positive,alias,one_positive,vsp,SYN/alias__one_positive/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,alias__one_positive,alias,one_positive,anchor,SYN/alias__one_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__partial_negative,alias,partial_negative,instrument,SYN/alias__partial_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__partial_negative,alias,partial_negative,reference,SYN/alias__partial_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__partial_negative,alias,partial_negative,vsp,SYN/alias__partial_negative/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,alias__partial_negative,alias,partial_negative,anchor,SYN/alias__partial_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__shared_positive,alias,shared_positive,instrument,SYN/alias__shared_positive/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__shared_positive,alias,shared_positive,reference,SYN/alias__shared_positive/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__shared_positive,alias,shared_positive,vsp,SYN/alias__shared_positive/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,alias__shared_positive,alias,shared_positive,anchor,SYN/alias__shared_positive/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__shared_negative,alias,shared_negative,instrument,SYN/alias__shared_negative/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__shared_negative,alias,shared_negative,reference,SYN/alias__shared_negative/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__shared_negative,alias,shared_negative,vsp,SYN/alias__shared_negative/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,alias__shared_negative,alias,shared_negative,anchor,SYN/alias__shared_negative/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__shared_no_anchor,alias,shared_no_anchor,instrument,SYN/alias__shared_no_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__shared_no_anchor,alias,shared_no_anchor,reference,SYN/alias__shared_no_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__shared_no_anchor,alias,shared_no_anchor,vsp,SYN/alias__shared_no_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,alias__shared_no_anchor,alias,shared_no_anchor,anchor,SYN/alias__shared_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__unknown_no_anchor,alias,unknown_no_anchor,instrument,SYN/alias__unknown_no_anchor/instrument/trial-1-to-1200,0,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__unknown_no_anchor,alias,unknown_no_anchor,reference,SYN/alias__unknown_no_anchor/reference/trial-1-to-1200,0,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__unknown_no_anchor,alias,unknown_no_anchor,vsp,SYN/alias__unknown_no_anchor/vsp/trial-1-to-1200,0,-2,downhole transmission,transfer estimate,1200,False
+source,alias__unknown_no_anchor,alias,unknown_no_anchor,anchor,SYN/alias__unknown_no_anchor/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__missing_precision,alias,missing_precision,instrument,SYN/alias__missing_precision/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,814,False
+source,alias__missing_precision,alias,missing_precision,reference,SYN/alias__missing_precision/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,834,False
+source,alias__missing_precision,alias,missing_precision,vsp,SYN/alias__missing_precision/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,803,False
+source,alias__missing_precision,alias,missing_precision,anchor,SYN/alias__missing_precision/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,823,False
+source,alias__bad_anchor,alias,bad_anchor,instrument,SYN/alias__bad_anchor/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__bad_anchor,alias,bad_anchor,reference,SYN/alias__bad_anchor/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__bad_anchor,alias,bad_anchor,vsp,SYN/alias__bad_anchor/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,alias__bad_anchor,alias,bad_anchor,anchor,SYN/alias__bad_anchor/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__hidden_shared,alias,hidden_shared,instrument,SYN/alias__hidden_shared/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__hidden_shared,alias,hidden_shared,reference,SYN/alias__hidden_shared/reference/trial-1-to-1200,2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__hidden_shared,alias,hidden_shared,vsp,SYN/alias__hidden_shared/vsp/trial-1-to-1200,3,-2,downhole transmission,transfer estimate,1200,False
+source,alias__hidden_shared,alias,hidden_shared,anchor,SYN/alias__hidden_shared/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__partial_anchor_drift,alias,partial_anchor_drift,instrument,SYN/alias__partial_anchor_drift/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__partial_anchor_drift,alias,partial_anchor_drift,reference,SYN/alias__partial_anchor_drift/reference/trial-1-to-1200,1,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__partial_anchor_drift,alias,partial_anchor_drift,vsp,SYN/alias__partial_anchor_drift/vsp/trial-1-to-1200,1,-2,downhole transmission,transfer estimate,1200,False
+source,alias__partial_anchor_drift,alias,partial_anchor_drift,anchor,SYN/alias__partial_anchor_drift/anchor/trial-1-to-1200,anchor_attested,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__misregistration_5,alias,misregistration_5,instrument,SYN/alias__misregistration_5/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__misregistration_5,alias,misregistration_5,reference,SYN/alias__misregistration_5/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__misregistration_5,alias,misregistration_5,vsp,SYN/alias__misregistration_5/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,alias__misregistration_5,alias,misregistration_5,anchor,SYN/alias__misregistration_5/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__misregistration_20,alias,misregistration_20,instrument,SYN/alias__misregistration_20/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__misregistration_20,alias,misregistration_20,reference,SYN/alias__misregistration_20/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__misregistration_20,alias,misregistration_20,vsp,SYN/alias__misregistration_20/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,alias__misregistration_20,alias,misregistration_20,anchor,SYN/alias__misregistration_20/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False
+source,alias__misregistration_50,alias,misregistration_50,instrument,SYN/alias__misregistration_50/instrument/trial-1-to-1200,1,-1,pickup/direct response,noise floor and spectral ratio,1200,False
+source,alias__misregistration_50,alias,misregistration_50,reference,SYN/alias__misregistration_50/reference/trial-1-to-1200,1|2,-2,reference reflector,spectral tilt and reference tie,1200,False
+source,alias__misregistration_50,alias,misregistration_50,vsp,SYN/alias__misregistration_50/vsp/trial-1-to-1200,1|3,-2,downhole transmission,transfer estimate,1200,False
+source,alias__misregistration_50,alias,misregistration_50,anchor,SYN/alias__misregistration_50/anchor/trial-1-to-1200,none,0,alternate acquisition chain,independent transfer estimate,1200,False

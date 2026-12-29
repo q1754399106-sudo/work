@@ -1,0 +1,9 @@
+{'seed': 73, 'method': 'freeze', 'validation_one_step_Q_RMSE': 12.833199501037598}
+{'seed': 73, 'method': 'gate', 'validation_one_step_Q_RMSE': 12.976554870605469}
+{'seed': 73, 'method': 'learned', 'validation_one_step_Q_RMSE': 12.675553321838379}
+{'seed': 74, 'method': 'freeze', 'validation_one_step_Q_RMSE': 12.833199501037598}
+{'seed': 74, 'method': 'gate', 'validation_one_step_Q_RMSE': 12.976554870605469}
+{'seed': 74, 'method': 'learned', 'validation_one_step_Q_RMSE': 12.673409461975098}
+{'seed': 75, 'method': 'freeze', 'validation_one_step_Q_RMSE': 12.833199501037598}
+{'seed': 75, 'method': 'gate', 'validation_one_step_Q_RMSE': 12.976554870605469}
+{'seed': 75, 'method': 'learned', 'validation_one_step_Q_RMSE': 12.664429664611816}

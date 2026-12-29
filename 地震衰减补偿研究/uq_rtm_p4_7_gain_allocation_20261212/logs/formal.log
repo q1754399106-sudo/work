@@ -1,0 +1,32 @@
+formal main/wide 60 20 18
+formal main/weak 60 20 18
+formal main/zero 60 20 18
+formal main/mismatch 60 20 18
+formal main/confounded 60 20 18
+formal main/delay 60 20 18
+formal main/alias 60 20 18
+formal stress/t0 60 20 1
+formal stress/tm1 60 20 1
+formal stress/tp1 60 20 1
+formal stress/tm2 60 20 1
+formal stress/tp2 60 20 1
+formal stress/tm4 60 20 1
+formal stress/tp4 60 20 1
+formal stress/narrow 60 20 1
+formal stress/broad 60 20 1
+formal stress/low_noise 60 20 1
+formal stress/high_noise 60 20 1
+formal stress/no_dispersion_spread 60 20 1
+formal stress/wide_spread 60 20 1
+formal stress/narrow_high_noise 60 20 1
+formal mix/mixed_primary 120 20 1
+formal mix/imbalanced 60 20 1
+formal mix/new_band 60 20 1
+formal mix/drift 60 20 1
+formal mix/change_point 60 20 1
+formal mix/singleton 480 1 1
+formal mix/small_batch 60 8 1
+formal mix/large_batch 60 40 1
+legacy {"C1_alias": true, "C2_wide": true, "C3_delay": true, "C4_weak": true, "C5_zero": true, "C6_mismatch": true, "C7_confounded": true, "C8_counterexample": true, "D1_delay": true, "D2_wide_alias": true, "D3_tail": true, "D4_stress": true, "H1_anchor_safety": true, "H2_no_anchor": true, "H3_usefulness": true, "H4_anchor_comparison": true}
+P4.7 {"E1_gain": true, "E2_delay": false, "E3_safety": false, "E4_independent": false}
+equivalence {"main/wide": true, "main/weak": true, "main/zero": true, "main/mismatch": true, "main/confounded": true, "main/delay": true, "main/alias": true, "mix/mixed_primary": true} safety {"main/delay": true, "stress/narrow": true, "stress/high_noise": true, "stress/wide_spread": false, "main/wide": true, "stress/narrow_high_noise": true, "mix/mixed_primary": true}

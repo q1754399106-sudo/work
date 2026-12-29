@@ -1,0 +1,5912 @@
+{
+  "version": "24.2.0.3212159 (R2024b) Update 9",
+  "n": 738,
+  "checks": [
+    {
+      "case": "ordinary",
+      "key": "pred",
+      "python": 0.5372166191978545,
+      "matlab": 0.5372166191978545,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "b46",
+      "python": 1.0968940087563364,
+      "matlab": 1.0968940087563361,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "b47",
+      "python": 0.8639174159703625,
+      "matlab": 0.8639174159703625,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "weights[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "weights[1]",
+      "python": 0.25,
+      "matlab": 0.25,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "weights[2]",
+      "python": 0.5,
+      "matlab": 0.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "weights[3]",
+      "python": 0.75,
+      "matlab": 0.75,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "weights[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "weights[5]",
+      "python": 0.38888888888888884,
+      "matlab": 0.38888888888888884,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fallback",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "targets[0]",
+      "python": 1.0968940087563364,
+      "matlab": 1.0968940087563361,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "targets[1]",
+      "python": 1.0386498605598429,
+      "matlab": 1.0386498605598427,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "targets[2]",
+      "python": 0.9804057123633494,
+      "matlab": 0.9804057123633494,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "targets[3]",
+      "python": 0.922161564166856,
+      "matlab": 0.9221615641668559,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "targets[4]",
+      "python": 0.8639174159703625,
+      "matlab": 0.8639174159703625,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "targets[5]",
+      "python": 1.00629200045068,
+      "matlab": 1.0062920004506797,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[0]",
+      "python": 0.5983262796402411,
+      "matlab": 0.5983262796402411,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[1]",
+      "python": 0.6215405653545268,
+      "matlab": 0.6215405653545268,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[2]",
+      "python": 0.6447548510688126,
+      "matlab": 0.6447548510688126,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[3]",
+      "python": 0.6679691367830983,
+      "matlab": 0.6679691367830982,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[4]",
+      "python": 0.6911834224973841,
+      "matlab": 0.691183422497384,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[5]",
+      "python": 0.7143977082116697,
+      "matlab": 0.7143977082116697,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[6]",
+      "python": 0.7376119939259554,
+      "matlab": 0.7376119939259554,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[7]",
+      "python": 0.7608262796402412,
+      "matlab": 0.7608262796402412,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[8]",
+      "python": 0.5624346846310799,
+      "matlab": 0.5624346846310799,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[9]",
+      "python": 0.5856489703453657,
+      "matlab": 0.5856489703453657,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[10]",
+      "python": 0.6088632560596514,
+      "matlab": 0.6088632560596514,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[11]",
+      "python": 0.6320775417739372,
+      "matlab": 0.632077541773937,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[12]",
+      "python": 0.6552918274882229,
+      "matlab": 0.6552918274882228,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[13]",
+      "python": 0.6785061132025085,
+      "matlab": 0.6785061132025085,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[14]",
+      "python": 0.7017203989167943,
+      "matlab": 0.7017203989167943,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[15]",
+      "python": 0.72493468463108,
+      "matlab": 0.72493468463108,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[16]",
+      "python": 0.5265142129155718,
+      "matlab": 0.5265142129155718,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[17]",
+      "python": 0.5497284986298575,
+      "matlab": 0.5497284986298575,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[18]",
+      "python": 0.5729427843441433,
+      "matlab": 0.5729427843441433,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[19]",
+      "python": 0.596157070058429,
+      "matlab": 0.5961570700584289,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[20]",
+      "python": 0.6193713557727147,
+      "matlab": 0.6193713557727146,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[21]",
+      "python": 0.6425856414870004,
+      "matlab": 0.6425856414870004,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[22]",
+      "python": 0.6657999272012861,
+      "matlab": 0.6657999272012861,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[23]",
+      "python": 0.6890142129155719,
+      "matlab": 0.6890142129155719,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[24]",
+      "python": 0.49056476231744456,
+      "matlab": 0.4905647623174445,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[25]",
+      "python": 0.5137790480317302,
+      "matlab": 0.5137790480317302,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[26]",
+      "python": 0.536993333746016,
+      "matlab": 0.536993333746016,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[27]",
+      "python": 0.5602076194603017,
+      "matlab": 0.5602076194603016,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[28]",
+      "python": 0.5834219051745875,
+      "matlab": 0.5834219051745874,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[29]",
+      "python": 0.6066361908888731,
+      "matlab": 0.6066361908888731,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[30]",
+      "python": 0.6298504766031588,
+      "matlab": 0.6298504766031588,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[31]",
+      "python": 0.6530647623174446,
+      "matlab": 0.6530647623174446,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[32]",
+      "python": 0.4545862309310907,
+      "matlab": 0.45458623093109063,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[33]",
+      "python": 0.47780051664537637,
+      "matlab": 0.47780051664537637,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[34]",
+      "python": 0.5010148023596621,
+      "matlab": 0.5010148023596621,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[35]",
+      "python": 0.5242290880739479,
+      "matlab": 0.5242290880739477,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[36]",
+      "python": 0.5474433737882336,
+      "matlab": 0.5474433737882335,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[37]",
+      "python": 0.5706576595025192,
+      "matlab": 0.5706576595025192,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[38]",
+      "python": 0.593871945216805,
+      "matlab": 0.593871945216805,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[39]",
+      "python": 0.6170862309310907,
+      "matlab": 0.6170862309310907,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[40]",
+      "python": 0.5424824386322145,
+      "matlab": 0.5424824386322145,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[41]",
+      "python": 0.5656967243465002,
+      "matlab": 0.5656967243465002,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[42]",
+      "python": 0.5889110100607859,
+      "matlab": 0.5889110100607859,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[43]",
+      "python": 0.6121252957750717,
+      "matlab": 0.6121252957750716,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[44]",
+      "python": 0.6353395814893574,
+      "matlab": 0.6353395814893573,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[45]",
+      "python": 0.6585538672036431,
+      "matlab": 0.6585538672036431,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[46]",
+      "python": 0.6817681529179288,
+      "matlab": 0.6817681529179288,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "alpha[47]",
+      "python": 0.7049824386322145,
+      "matlab": 0.7049824386322145,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_alpha[0]",
+      "python": 0.5983262796402411,
+      "matlab": 0.5983262796402411,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_alpha[1]",
+      "python": 0.6215405653545268,
+      "matlab": 0.6215405653545268,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_alpha[2]",
+      "python": 0.6447548510688126,
+      "matlab": 0.6447548510688126,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_alpha[3]",
+      "python": 0.6679691367830983,
+      "matlab": 0.6679691367830982,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_alpha[4]",
+      "python": 0.6911834224973841,
+      "matlab": 0.691183422497384,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_alpha[5]",
+      "python": 0.7143977082116697,
+      "matlab": 0.7143977082116697,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_alpha[6]",
+      "python": 0.7376119939259554,
+      "matlab": 0.7376119939259554,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_alpha[7]",
+      "python": 0.7608262796402412,
+      "matlab": 0.7608262796402412,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_reachable",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_plateau",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_actual",
+      "python": 1.0968940087051247,
+      "matlab": 1.0968940087051247,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_zero",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "fixed_one",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "old_refused[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "old_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "old_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "old_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "old_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "old_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "old_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "old_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "chain_refused[0]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "chain_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "chain_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "chain_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "chain_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "chain_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "chain_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "chain_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "source_conflict[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "source_conflict[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "source_conflict[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "source_conflict[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "source_conflict[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "source_conflict[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "source_conflict[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "ordinary",
+      "key": "source_conflict[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "pred",
+      "python": 0.5372166191978545,
+      "matlab": 0.5372166191978545,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "b46",
+      "python": 1.1191489738577227,
+      "matlab": 1.1191489738577225,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "b47",
+      "python": 0.8703203726771249,
+      "matlab": 0.8703203726771249,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "weights[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "weights[1]",
+      "python": 0.25,
+      "matlab": 0.25,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "weights[2]",
+      "python": 0.5,
+      "matlab": 0.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "weights[3]",
+      "python": 0.75,
+      "matlab": 0.75,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "weights[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "weights[5]",
+      "python": 0.5,
+      "matlab": 0.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fallback",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "targets[0]",
+      "python": 1.1191489738577227,
+      "matlab": 1.1191489738577225,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "targets[1]",
+      "python": 1.0569418235625734,
+      "matlab": 1.0569418235625732,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "targets[2]",
+      "python": 0.9947346732674238,
+      "matlab": 0.9947346732674237,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "targets[3]",
+      "python": 0.9325275229722744,
+      "matlab": 0.9325275229722743,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "targets[4]",
+      "python": 0.8703203726771249,
+      "matlab": 0.8703203726771249,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "targets[5]",
+      "python": 0.9947346732674238,
+      "matlab": 0.9947346732674237,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[0]",
+      "python": 0.6046004104897291,
+      "matlab": 0.6046004104897291,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[1]",
+      "python": 0.6278146962040149,
+      "matlab": 0.6278146962040149,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[2]",
+      "python": 0.6510289819183006,
+      "matlab": 0.6510289819183006,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[3]",
+      "python": 0.6742432676325864,
+      "matlab": 0.6742432676325862,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[4]",
+      "python": 0.6974575533468721,
+      "matlab": 0.697457553346872,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[5]",
+      "python": 0.7206718390611577,
+      "matlab": 0.7206718390611577,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[6]",
+      "python": 0.7438861247754435,
+      "matlab": 0.7438861247754435,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[7]",
+      "python": 0.7671004104897292,
+      "matlab": 0.7671004104897292,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[8]",
+      "python": 0.5666052220152777,
+      "matlab": 0.5666052220152777,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[9]",
+      "python": 0.5898195077295635,
+      "matlab": 0.5898195077295635,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[10]",
+      "python": 0.6130337934438492,
+      "matlab": 0.6130337934438492,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[11]",
+      "python": 0.636248079158135,
+      "matlab": 0.6362480791581349,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[12]",
+      "python": 0.6594623648724207,
+      "matlab": 0.6594623648724206,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[13]",
+      "python": 0.6826766505867063,
+      "matlab": 0.6826766505867063,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[14]",
+      "python": 0.7058909363009921,
+      "matlab": 0.7058909363009921,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[15]",
+      "python": 0.7291052220152778,
+      "matlab": 0.7291052220152778,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[16]",
+      "python": 0.5285715932706807,
+      "matlab": 0.5285715932706807,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[17]",
+      "python": 0.5517858789849664,
+      "matlab": 0.5517858789849664,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[18]",
+      "python": 0.5750001646992522,
+      "matlab": 0.5750001646992522,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[19]",
+      "python": 0.5982144504135379,
+      "matlab": 0.5982144504135378,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[20]",
+      "python": 0.6214287361278237,
+      "matlab": 0.6214287361278236,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[21]",
+      "python": 0.6446430218421093,
+      "matlab": 0.6446430218421093,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[22]",
+      "python": 0.667857307556395,
+      "matlab": 0.667857307556395,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[23]",
+      "python": 0.6910715932706808,
+      "matlab": 0.6910715932706808,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[24]",
+      "python": 0.490499297708811,
+      "matlab": 0.49049929770881096,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[25]",
+      "python": 0.5137135834230967,
+      "matlab": 0.5137135834230967,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[26]",
+      "python": 0.5369278691373824,
+      "matlab": 0.5369278691373824,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[27]",
+      "python": 0.5601421548516682,
+      "matlab": 0.5601421548516681,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[28]",
+      "python": 0.5833564405659539,
+      "matlab": 0.5833564405659538,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[29]",
+      "python": 0.6065707262802396,
+      "matlab": 0.6065707262802396,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[30]",
+      "python": 0.6297850119945253,
+      "matlab": 0.6297850119945253,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[31]",
+      "python": 0.652999297708811,
+      "matlab": 0.652999297708811,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[32]",
+      "python": 0.45238810776754695,
+      "matlab": 0.4523881077675469,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[33]",
+      "python": 0.47560239348183264,
+      "matlab": 0.47560239348183264,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[34]",
+      "python": 0.4988166791961184,
+      "matlab": 0.4988166791961184,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[35]",
+      "python": 0.5220309649104041,
+      "matlab": 0.522030964910404,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[36]",
+      "python": 0.5452452506246899,
+      "matlab": 0.5452452506246898,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[37]",
+      "python": 0.5684595363389755,
+      "matlab": 0.5684595363389755,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[38]",
+      "python": 0.5916738220532612,
+      "matlab": 0.5916738220532612,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[39]",
+      "python": 0.614888107767547,
+      "matlab": 0.614888107767547,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[40]",
+      "python": 0.5285715932706807,
+      "matlab": 0.5285715932706807,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[41]",
+      "python": 0.5517858789849664,
+      "matlab": 0.5517858789849664,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[42]",
+      "python": 0.5750001646992522,
+      "matlab": 0.5750001646992522,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[43]",
+      "python": 0.5982144504135379,
+      "matlab": 0.5982144504135378,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[44]",
+      "python": 0.6214287361278237,
+      "matlab": 0.6214287361278236,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[45]",
+      "python": 0.6446430218421093,
+      "matlab": 0.6446430218421093,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[46]",
+      "python": 0.667857307556395,
+      "matlab": 0.667857307556395,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "alpha[47]",
+      "python": 0.6910715932706808,
+      "matlab": 0.6910715932706808,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_alpha[0]",
+      "python": 0.6046004104897291,
+      "matlab": 0.6046004104897291,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_alpha[1]",
+      "python": 0.6278146962040149,
+      "matlab": 0.6278146962040149,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_alpha[2]",
+      "python": 0.6510289819183006,
+      "matlab": 0.6510289819183006,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_alpha[3]",
+      "python": 0.6742432676325864,
+      "matlab": 0.6742432676325862,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_alpha[4]",
+      "python": 0.6974575533468721,
+      "matlab": 0.697457553346872,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_alpha[5]",
+      "python": 0.7206718390611577,
+      "matlab": 0.7206718390611577,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_alpha[6]",
+      "python": 0.7438861247754435,
+      "matlab": 0.7438861247754435,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_alpha[7]",
+      "python": 0.7671004104897292,
+      "matlab": 0.7671004104897292,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_reachable",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_plateau",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_actual",
+      "python": 1.119148973858156,
+      "matlab": 1.119148973858156,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_zero",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "fixed_one",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "old_refused[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "old_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "old_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "old_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "old_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "old_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "old_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "old_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "chain_refused[0]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "chain_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "chain_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "chain_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "chain_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "chain_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "chain_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "chain_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "source_conflict[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "source_conflict[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "source_conflict[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "source_conflict[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "source_conflict[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "source_conflict[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "source_conflict[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "key": "source_conflict[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "pred",
+      "python": 0.5372166191978545,
+      "matlab": 0.5372166191978545,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "b46",
+      "python": 0.7390486732868172,
+      "matlab": 0.7390486732868172,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "b47",
+      "python": 1.1368446385872102,
+      "matlab": 1.1368446385872104,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "weights[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "weights[1]",
+      "python": 0.25,
+      "matlab": 0.25,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "weights[2]",
+      "python": 0.5,
+      "matlab": 0.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "weights[3]",
+      "python": 0.75,
+      "matlab": 0.75,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "weights[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "weights[5]",
+      "python": 0.5,
+      "matlab": 0.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "fallback",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "targets[0]",
+      "python": 0.7390486732868172,
+      "matlab": 0.7390486732868172,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "targets[1]",
+      "python": 0.8384976646119154,
+      "matlab": 0.8384976646119155,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "targets[2]",
+      "python": 0.9379466559370138,
+      "matlab": 0.9379466559370138,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "targets[3]",
+      "python": 1.037395647262112,
+      "matlab": 1.037395647262112,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "targets[4]",
+      "python": 1.1368446385872102,
+      "matlab": 1.1368446385872104,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "targets[5]",
+      "python": 0.9379466559370138,
+      "matlab": 0.9379466559370138,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "alpha[0]",
+      "python": 0.35000000000582077,
+      "matlab": 0.35000000000582077,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "alpha[1]",
+      "python": 0.3968798992864322,
+      "matlab": 0.3968798992864322,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "alpha[2]",
+      "python": 0.4437091170984786,
+      "matlab": 0.4437091170984786,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "alpha[3]",
+      "python": 0.4904879311507102,
+      "matlab": 0.4904879311507102,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "alpha[4]",
+      "python": 0.5372166192100849,
+      "matlab": 0.5372166192100849,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "alpha[5]",
+      "python": 0.4437091170984786,
+      "matlab": 0.4437091170984786,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "fixed_alpha[0]",
+      "python": 0.35000000000582077,
+      "matlab": 0.35000000000582077,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "fixed_reachable",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "fixed_plateau",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "fixed_actual",
+      "python": 0.7390486732991577,
+      "matlab": 0.7390486732991577,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "fixed_zero",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "fixed_one",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "old_refused[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "chain_refused[0]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "singleton",
+      "key": "source_conflict[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "pred",
+      "python": 0.4773426046041219,
+      "matlab": 0.4773426046041219,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "b46",
+      "python": 0.9296992417930903,
+      "matlab": 0.9296992417930905,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "b47",
+      "python": 0.6787739546218186,
+      "matlab": 0.6787739546218184,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "weights[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "weights[1]",
+      "python": 0.25,
+      "matlab": 0.25,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "weights[2]",
+      "python": 0.5,
+      "matlab": 0.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "weights[3]",
+      "python": 0.75,
+      "matlab": 0.75,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "weights[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "weights[5]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fallback",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "targets[0]",
+      "python": 0.9296992417930903,
+      "matlab": 0.9296992417930905,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "targets[1]",
+      "python": 0.8669679200002723,
+      "matlab": 0.8669679200002725,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "targets[2]",
+      "python": 0.8042365982074544,
+      "matlab": 0.8042365982074544,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "targets[3]",
+      "python": 0.7415052764146365,
+      "matlab": 0.7415052764146365,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "targets[4]",
+      "python": 0.6787739546218186,
+      "matlab": 0.6787739546218184,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "targets[5]",
+      "python": 0.6787739546218186,
+      "matlab": 0.6787739546218184,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[0]",
+      "python": 0.5766034302807383,
+      "matlab": 0.5766034302807383,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[1]",
+      "python": 0.5998177159950241,
+      "matlab": 0.5998177159950241,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[2]",
+      "python": 0.6230320017093098,
+      "matlab": 0.6230320017093098,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[3]",
+      "python": 0.6462462874235956,
+      "matlab": 0.6462462874235955,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[4]",
+      "python": 0.6694605731378813,
+      "matlab": 0.6694605731378812,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[5]",
+      "python": 0.692674858852167,
+      "matlab": 0.692674858852167,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[6]",
+      "python": 0.7158891445664527,
+      "matlab": 0.7158891445664527,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[7]",
+      "python": 0.7391034302807384,
+      "matlab": 0.7391034302807384,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[8]",
+      "python": 0.5331312074809831,
+      "matlab": 0.5331312074809831,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[9]",
+      "python": 0.5563454931952688,
+      "matlab": 0.5563454931952688,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[10]",
+      "python": 0.5795597789095546,
+      "matlab": 0.5795597789095546,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[11]",
+      "python": 0.6027740646238403,
+      "matlab": 0.6027740646238402,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[12]",
+      "python": 0.625988350338126,
+      "matlab": 0.6259883503381259,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[13]",
+      "python": 0.6492026360524117,
+      "matlab": 0.6492026360524117,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[14]",
+      "python": 0.6724169217666974,
+      "matlab": 0.6724169217666974,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[15]",
+      "python": 0.6956312074809832,
+      "matlab": 0.6956312074809832,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[16]",
+      "python": 0.4895926636188959,
+      "matlab": 0.48959266361889586,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[17]",
+      "python": 0.5128069493331816,
+      "matlab": 0.5128069493331816,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[18]",
+      "python": 0.5360212350474673,
+      "matlab": 0.5360212350474673,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[19]",
+      "python": 0.5592355207617531,
+      "matlab": 0.559235520761753,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[20]",
+      "python": 0.5824498064760388,
+      "matlab": 0.5824498064760387,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[21]",
+      "python": 0.6056640921903245,
+      "matlab": 0.6056640921903245,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[22]",
+      "python": 0.6288783779046102,
+      "matlab": 0.6288783779046102,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[23]",
+      "python": 0.652092663618896,
+      "matlab": 0.652092663618896,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[24]",
+      "python": 0.4459874520394807,
+      "matlab": 0.44598745203948065,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[25]",
+      "python": 0.4692017377537664,
+      "matlab": 0.4692017377537664,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[26]",
+      "python": 0.49241602346805213,
+      "matlab": 0.49241602346805213,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[27]",
+      "python": 0.5156303091823379,
+      "matlab": 0.5156303091823378,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[28]",
+      "python": 0.5388445948966236,
+      "matlab": 0.5388445948966235,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[29]",
+      "python": 0.5620588806109093,
+      "matlab": 0.5620588806109093,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[30]",
+      "python": 0.585273166325195,
+      "matlab": 0.585273166325195,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[31]",
+      "python": 0.6084874520394807,
+      "matlab": 0.6084874520394807,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[32]",
+      "python": 0.40231522859139657,
+      "matlab": 0.40231522859139657,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[33]",
+      "python": 0.4255295143056823,
+      "matlab": 0.42552951430568225,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[34]",
+      "python": 0.448743800019968,
+      "matlab": 0.44874380001996794,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[35]",
+      "python": 0.4719580857342537,
+      "matlab": 0.4719580857342537,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[36]",
+      "python": 0.49517237144853943,
+      "matlab": 0.49517237144853943,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[37]",
+      "python": 0.5183866571628252,
+      "matlab": 0.5183866571628251,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[38]",
+      "python": 0.5416009428771109,
+      "matlab": 0.5416009428771108,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[39]",
+      "python": 0.5648152285913965,
+      "matlab": 0.5648152285913965,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[40]",
+      "python": 0.40231522859139657,
+      "matlab": 0.40231522859139657,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[41]",
+      "python": 0.4255295143056823,
+      "matlab": 0.42552951430568225,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[42]",
+      "python": 0.448743800019968,
+      "matlab": 0.44874380001996794,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[43]",
+      "python": 0.4719580857342537,
+      "matlab": 0.4719580857342537,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[44]",
+      "python": 0.49517237144853943,
+      "matlab": 0.49517237144853943,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[45]",
+      "python": 0.5183866571628252,
+      "matlab": 0.5183866571628251,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[46]",
+      "python": 0.5416009428771109,
+      "matlab": 0.5416009428771108,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "alpha[47]",
+      "python": 0.5648152285913965,
+      "matlab": 0.5648152285913965,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_alpha[0]",
+      "python": 0.5766034302807383,
+      "matlab": 0.5766034302807383,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_alpha[1]",
+      "python": 0.5998177159950241,
+      "matlab": 0.5998177159950241,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_alpha[2]",
+      "python": 0.6230320017093098,
+      "matlab": 0.6230320017093098,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_alpha[3]",
+      "python": 0.6462462874235956,
+      "matlab": 0.6462462874235955,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_alpha[4]",
+      "python": 0.6694605731378813,
+      "matlab": 0.6694605731378812,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_alpha[5]",
+      "python": 0.692674858852167,
+      "matlab": 0.692674858852167,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_alpha[6]",
+      "python": 0.7158891445664527,
+      "matlab": 0.7158891445664527,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_alpha[7]",
+      "python": 0.7391034302807384,
+      "matlab": 0.7391034302807384,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_reachable",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_plateau",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_actual",
+      "python": 0.9296992418342045,
+      "matlab": 0.9296992418342045,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_zero",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "fixed_one",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "old_refused[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "old_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "old_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "old_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "old_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "old_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "old_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "old_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "chain_refused[0]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "chain_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "chain_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "chain_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "chain_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "chain_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "chain_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "chain_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "source_conflict[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "source_conflict[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "source_conflict[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "source_conflict[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "source_conflict[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "source_conflict[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "source_conflict[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "out_of_range",
+      "key": "source_conflict[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "pred",
+      "python": 0.5372166191978545,
+      "matlab": 0.5372166191978545,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "b46",
+      "python": 1.0101437616849243,
+      "matlab": 1.010143761684924,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "b47",
+      "python": 0.8166515372330576,
+      "matlab": 0.8166515372330576,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "weights[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "weights[1]",
+      "python": 0.25,
+      "matlab": 0.25,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "weights[2]",
+      "python": 0.5,
+      "matlab": 0.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "weights[3]",
+      "python": 0.75,
+      "matlab": 0.75,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "weights[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "weights[5]",
+      "python": 0.38888888888888884,
+      "matlab": 0.38888888888888884,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fallback",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "targets[0]",
+      "python": 1.0101437616849243,
+      "matlab": 1.010143761684924,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "targets[1]",
+      "python": 0.9617707055719575,
+      "matlab": 0.9617707055719574,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "targets[2]",
+      "python": 0.9133976494589909,
+      "matlab": 0.9133976494589908,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "targets[3]",
+      "python": 0.8650245933460243,
+      "matlab": 0.8650245933460242,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "targets[4]",
+      "python": 0.8166515372330576,
+      "matlab": 0.8166515372330576,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "targets[5]",
+      "python": 0.9348967855091983,
+      "matlab": 0.9348967855091982,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[0]",
+      "python": 0.5851378366995048,
+      "matlab": 0.5851378366995048,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[1]",
+      "python": 0.6083521224137906,
+      "matlab": 0.6083521224137906,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[2]",
+      "python": 0.6315664081280763,
+      "matlab": 0.6315664081280763,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[3]",
+      "python": 0.654780693842362,
+      "matlab": 0.6547806938423619,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[4]",
+      "python": 0.6779949795566478,
+      "matlab": 0.6779949795566477,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[5]",
+      "python": 0.7012092652709334,
+      "matlab": 0.7012092652709334,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[6]",
+      "python": 0.7244235509852192,
+      "matlab": 0.7244235509852192,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[7]",
+      "python": 0.7476378366995049,
+      "matlab": 0.7476378366995049,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[8]",
+      "python": 0.5536499836282018,
+      "matlab": 0.5536499836282018,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[9]",
+      "python": 0.5768642693424876,
+      "matlab": 0.5768642693424876,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[10]",
+      "python": 0.6000785550567733,
+      "matlab": 0.6000785550567733,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[11]",
+      "python": 0.6232928407710591,
+      "matlab": 0.623292840771059,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[12]",
+      "python": 0.6465071264853448,
+      "matlab": 0.6465071264853447,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[13]",
+      "python": 0.6697214121996304,
+      "matlab": 0.6697214121996304,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[14]",
+      "python": 0.6929356979139162,
+      "matlab": 0.6929356979139162,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[15]",
+      "python": 0.7161499836282019,
+      "matlab": 0.7161499836282019,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[16]",
+      "python": 0.5221356593236122,
+      "matlab": 0.5221356593236122,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[17]",
+      "python": 0.5453499450378979,
+      "matlab": 0.5453499450378979,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[18]",
+      "python": 0.5685642307521837,
+      "matlab": 0.5685642307521837,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[19]",
+      "python": 0.5917785164664694,
+      "matlab": 0.5917785164664693,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[20]",
+      "python": 0.6149928021807551,
+      "matlab": 0.614992802180755,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[21]",
+      "python": 0.6382070878950408,
+      "matlab": 0.6382070878950408,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[22]",
+      "python": 0.6614213736093265,
+      "matlab": 0.6614213736093265,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[23]",
+      "python": 0.6846356593236123,
+      "matlab": 0.6846356593236123,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[24]",
+      "python": 0.4905947980139898,
+      "matlab": 0.49059479801398975,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[25]",
+      "python": 0.5138090837282755,
+      "matlab": 0.5138090837282755,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[26]",
+      "python": 0.5370233694425612,
+      "matlab": 0.5370233694425612,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[27]",
+      "python": 0.560237655156847,
+      "matlab": 0.5602376551568469,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[28]",
+      "python": 0.5834519408711327,
+      "matlab": 0.5834519408711326,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[29]",
+      "python": 0.6066662265854184,
+      "matlab": 0.6066662265854184,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[30]",
+      "python": 0.6298805122997041,
+      "matlab": 0.6298805122997041,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[31]",
+      "python": 0.6530947980139898,
+      "matlab": 0.6530947980139898,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[32]",
+      "python": 0.45902733413058755,
+      "matlab": 0.4590273341305875,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[33]",
+      "python": 0.48224161984487324,
+      "matlab": 0.48224161984487324,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[34]",
+      "python": 0.505455905559159,
+      "matlab": 0.505455905559159,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[35]",
+      "python": 0.5286701912734447,
+      "matlab": 0.5286701912734446,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[36]",
+      "python": 0.5518844769877305,
+      "matlab": 0.5518844769877304,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[37]",
+      "python": 0.5750987627020161,
+      "matlab": 0.5750987627020161,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[38]",
+      "python": 0.5983130484163018,
+      "matlab": 0.5983130484163018,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[39]",
+      "python": 0.6215273341305876,
+      "matlab": 0.6215273341305876,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[40]",
+      "python": 0.5361452979082966,
+      "matlab": 0.5361452979082966,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[41]",
+      "python": 0.5593595836225823,
+      "matlab": 0.5593595836225823,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[42]",
+      "python": 0.582573869336868,
+      "matlab": 0.582573869336868,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[43]",
+      "python": 0.6057881550511538,
+      "matlab": 0.6057881550511537,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[44]",
+      "python": 0.6290024407654395,
+      "matlab": 0.6290024407654394,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[45]",
+      "python": 0.6522167264797252,
+      "matlab": 0.6522167264797252,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[46]",
+      "python": 0.6754310121940109,
+      "matlab": 0.6754310121940109,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[47]",
+      "python": 0.6986452979082967,
+      "matlab": 0.6986452979082967,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_alpha[0]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_alpha[1]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_alpha[2]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_alpha[3]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_alpha[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_alpha[5]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_alpha[6]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_alpha[7]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_reachable",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_plateau",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_actual",
+      "python": 1.5296138557910628,
+      "matlab": 1.5296138557910628,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_zero",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "fixed_one",
+      "python": 8,
+      "matlab": 8,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "old_refused[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "old_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "old_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "old_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "old_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "old_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "old_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "old_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "chain_refused[0]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "chain_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "chain_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "chain_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "chain_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "chain_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "chain_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "chain_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_conflict[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_conflict[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_conflict[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_conflict[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_conflict[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_conflict[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_conflict[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_conflict[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "pred",
+      "python": 0.5372166191978545,
+      "matlab": 0.5372166191978545,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "b46",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "b47",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "weights[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "weights[1]",
+      "python": 0.25,
+      "matlab": 0.25,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "weights[2]",
+      "python": 0.5,
+      "matlab": 0.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "weights[3]",
+      "python": 0.75,
+      "matlab": 0.75,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "weights[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "weights[5]",
+      "python": 0.38888888888888884,
+      "matlab": 0.38888888888888884,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fallback",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "targets[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "targets[1]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "targets[2]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "targets[3]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "targets[4]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "targets[5]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[1]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[2]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[3]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[4]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[5]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[6]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[7]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[8]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[9]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[10]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[11]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[12]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[13]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[14]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[15]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[16]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[17]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[18]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[19]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[20]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[21]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[22]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[23]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[24]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[25]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[26]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[27]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[28]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[29]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[30]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[31]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[32]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[33]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[34]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[35]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[36]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[37]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[38]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[39]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[40]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[41]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[42]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[43]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[44]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[45]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[46]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[47]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_alpha[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_alpha[1]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_alpha[2]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_alpha[3]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_alpha[4]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_alpha[5]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_alpha[6]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_alpha[7]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_reachable",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_plateau",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_actual",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_zero",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "fixed_one",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "old_refused[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "old_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "old_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "old_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "old_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "old_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "old_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "old_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "chain_refused[0]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "chain_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "chain_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "chain_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "chain_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "chain_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "chain_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "chain_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_conflict[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_conflict[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_conflict[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_conflict[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_conflict[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_conflict[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_conflict[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_conflict[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "pred",
+      "python": 0.5372166191978545,
+      "matlab": 0.5372166191978545,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "b46",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "b47",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "weights[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "weights[1]",
+      "python": 0.25,
+      "matlab": 0.25,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "weights[2]",
+      "python": 0.5,
+      "matlab": 0.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "weights[3]",
+      "python": 0.75,
+      "matlab": 0.75,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "weights[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "weights[5]",
+      "python": 0.38888888888888884,
+      "matlab": 0.38888888888888884,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fallback",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "targets[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "targets[1]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "targets[2]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "targets[3]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "targets[4]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "targets[5]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[0]",
+      "python": 0.59375,
+      "matlab": 0.59375,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[1]",
+      "python": 0.6169642857142856,
+      "matlab": 0.6169642857142857,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[2]",
+      "python": 0.6401785714285714,
+      "matlab": 0.6401785714285715,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[3]",
+      "python": 0.6633928571428571,
+      "matlab": 0.6633928571428571,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[4]",
+      "python": 0.6866071428571427,
+      "matlab": 0.6866071428571429,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[5]",
+      "python": 0.7098214285714285,
+      "matlab": 0.7098214285714286,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[6]",
+      "python": 0.7330357142857142,
+      "matlab": 0.7330357142857143,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[7]",
+      "python": 0.75625,
+      "matlab": 0.7562500000000001,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[8]",
+      "python": 0.5593041547994635,
+      "matlab": 0.5593041547994636,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[9]",
+      "python": 0.5825184405137492,
+      "matlab": 0.5825184405137493,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[10]",
+      "python": 0.605732726228035,
+      "matlab": 0.6057327262280351,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[11]",
+      "python": 0.6289470119423207,
+      "matlab": 0.6289470119423208,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[12]",
+      "python": 0.6521612976566065,
+      "matlab": 0.6521612976566065,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[13]",
+      "python": 0.6753755833708921,
+      "matlab": 0.6753755833708922,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[14]",
+      "python": 0.6985898690851778,
+      "matlab": 0.698589869085178,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[15]",
+      "python": 0.7218041547994636,
+      "matlab": 0.7218041547994636,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[16]",
+      "python": 0.5248583095989272,
+      "matlab": 0.5248583095989272,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[17]",
+      "python": 0.548072595313213,
+      "matlab": 0.548072595313213,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[18]",
+      "python": 0.5712868810274987,
+      "matlab": 0.5712868810274987,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[19]",
+      "python": 0.5945011667417844,
+      "matlab": 0.5945011667417843,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[20]",
+      "python": 0.6177154524560702,
+      "matlab": 0.6177154524560701,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[21]",
+      "python": 0.6409297381703558,
+      "matlab": 0.6409297381703558,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[22]",
+      "python": 0.6641440238846416,
+      "matlab": 0.6641440238846416,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[23]",
+      "python": 0.6873583095989273,
+      "matlab": 0.6873583095989273,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[24]",
+      "python": 0.49041246439839087,
+      "matlab": 0.4904124643983908,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[25]",
+      "python": 0.5136267501126766,
+      "matlab": 0.5136267501126766,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[26]",
+      "python": 0.5368410358269623,
+      "matlab": 0.5368410358269623,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[27]",
+      "python": 0.560055321541248,
+      "matlab": 0.560055321541248,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[28]",
+      "python": 0.5832696072555337,
+      "matlab": 0.5832696072555337,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[29]",
+      "python": 0.6064838929698194,
+      "matlab": 0.6064838929698194,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[30]",
+      "python": 0.6296981786841052,
+      "matlab": 0.6296981786841052,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[31]",
+      "python": 0.6529124643983909,
+      "matlab": 0.6529124643983908,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[32]",
+      "python": 0.4559666191978545,
+      "matlab": 0.4559666191978544,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[33]",
+      "python": 0.47918090491214016,
+      "matlab": 0.47918090491214016,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[34]",
+      "python": 0.5023951906264259,
+      "matlab": 0.5023951906264259,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[35]",
+      "python": 0.5256094763407116,
+      "matlab": 0.5256094763407115,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[36]",
+      "python": 0.5488237620549974,
+      "matlab": 0.5488237620549973,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[37]",
+      "python": 0.572038047769283,
+      "matlab": 0.572038047769283,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[38]",
+      "python": 0.5952523334835688,
+      "matlab": 0.5952523334835688,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[39]",
+      "python": 0.6184666191978545,
+      "matlab": 0.6184666191978545,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[40]",
+      "python": 0.5401675741324989,
+      "matlab": 0.5401675741324989,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[41]",
+      "python": 0.5633818598467846,
+      "matlab": 0.5633818598467847,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[42]",
+      "python": 0.5865961455610703,
+      "matlab": 0.5865961455610704,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[43]",
+      "python": 0.6098104312753561,
+      "matlab": 0.6098104312753561,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[44]",
+      "python": 0.6330247169896417,
+      "matlab": 0.6330247169896418,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[45]",
+      "python": 0.6562390027039274,
+      "matlab": 0.6562390027039275,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[46]",
+      "python": 0.6794532884182132,
+      "matlab": 0.6794532884182133,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[47]",
+      "python": 0.7026675741324989,
+      "matlab": 0.702667574132499,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_alpha[0]",
+      "python": 0.4559666191978545,
+      "matlab": 0.4559666191978544,
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_alpha[1]",
+      "python": 0.47918090491214016,
+      "matlab": 0.47918090491214016,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_alpha[2]",
+      "python": 0.5023951906264259,
+      "matlab": 0.5023951906264259,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_alpha[3]",
+      "python": 0.5256094763407116,
+      "matlab": 0.5256094763407115,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_alpha[4]",
+      "python": 0.5488237620549974,
+      "matlab": 0.5488237620549973,
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_alpha[5]",
+      "python": 0.572038047769283,
+      "matlab": 0.572038047769283,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_alpha[6]",
+      "python": 0.5952523334835688,
+      "matlab": 0.5952523334835688,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_alpha[7]",
+      "python": 0.6184666191978545,
+      "matlab": 0.6184666191978545,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_reachable",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_plateau",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_actual",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_zero",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "fixed_one",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "old_refused[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "old_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "old_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "old_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "old_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "old_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "old_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "old_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "chain_refused[0]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "chain_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "chain_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "chain_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "chain_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "chain_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "chain_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "chain_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_conflict[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_conflict[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_conflict[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_conflict[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_conflict[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_conflict[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_conflict[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_conflict[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "pred",
+      "python": 0.5372166191978545,
+      "matlab": 0.5372166191978545,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "b46",
+      "python": 1.3980461484104842,
+      "matlab": 1.398046148410484,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "b47",
+      "python": 0.7419143139131175,
+      "matlab": 0.7419143139131175,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "weights[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "weights[1]",
+      "python": 0.25,
+      "matlab": 0.25,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "weights[2]",
+      "python": 0.5,
+      "matlab": 0.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "weights[3]",
+      "python": 0.75,
+      "matlab": 0.75,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "weights[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "weights[5]",
+      "python": 0.38888888888888884,
+      "matlab": 0.38888888888888884,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fallback",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "targets[0]",
+      "python": 1.3980461484104842,
+      "matlab": 1.398046148410484,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "targets[1]",
+      "python": 1.2340131897861426,
+      "matlab": 1.2340131897861424,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "targets[2]",
+      "python": 1.069980231161801,
+      "matlab": 1.0699802311618007,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "targets[3]",
+      "python": 0.9059472725374591,
+      "matlab": 0.9059472725374591,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "targets[4]",
+      "python": 0.7419143139131175,
+      "matlab": 0.7419143139131175,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "targets[5]",
+      "python": 1.142883768328175,
+      "matlab": 1.1428837683281747,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[0]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[1]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[2]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[3]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[5]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[6]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[7]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[8]",
+      "python": 0.8853151101211552,
+      "matlab": 0.8853151101211552,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[9]",
+      "python": 0.8853151101211552,
+      "matlab": 0.8853151101211552,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[10]",
+      "python": 0.8853151101211552,
+      "matlab": 0.8853151101211552,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[11]",
+      "python": 0.8853151101211552,
+      "matlab": 0.8853151101211552,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[12]",
+      "python": 0.8853151101211552,
+      "matlab": 0.8853151101211552,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[13]",
+      "python": 0.8853151101211552,
+      "matlab": 0.8853151101211552,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[14]",
+      "python": 0.8853151101211552,
+      "matlab": 0.8853151101211552,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[15]",
+      "python": 0.8853151101211552,
+      "matlab": 0.8853151101211552,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[16]",
+      "python": 0.7699686864798423,
+      "matlab": 0.7699686864798423,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[17]",
+      "python": 0.7699686864798423,
+      "matlab": 0.7699686864798423,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[18]",
+      "python": 0.7699686864798423,
+      "matlab": 0.7699686864798423,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[19]",
+      "python": 0.7699686864798423,
+      "matlab": 0.7699686864798423,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[20]",
+      "python": 0.7699686864798423,
+      "matlab": 0.7699686864798423,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[21]",
+      "python": 0.7699686864798423,
+      "matlab": 0.7699686864798423,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[22]",
+      "python": 0.7699686864798423,
+      "matlab": 0.7699686864798423,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[23]",
+      "python": 0.7699686864798423,
+      "matlab": 0.7699686864798423,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[24]",
+      "python": 0.6539421932247933,
+      "matlab": 0.6539421932247933,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[25]",
+      "python": 0.6539421932247933,
+      "matlab": 0.6539421932247933,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[26]",
+      "python": 0.6539421932247933,
+      "matlab": 0.6539421932247933,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[27]",
+      "python": 0.6539421932247933,
+      "matlab": 0.6539421932247933,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[28]",
+      "python": 0.6539421932247933,
+      "matlab": 0.6539421932247933,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[29]",
+      "python": 0.6539421932247933,
+      "matlab": 0.6539421932247933,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[30]",
+      "python": 0.6539421932247933,
+      "matlab": 0.6539421932247933,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[31]",
+      "python": 0.6539421932247933,
+      "matlab": 0.6539421932247933,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[32]",
+      "python": 0.5372166192100849,
+      "matlab": 0.5372166192100849,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[33]",
+      "python": 0.5372166192100849,
+      "matlab": 0.5372166192100849,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[34]",
+      "python": 0.5372166192100849,
+      "matlab": 0.5372166192100849,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[35]",
+      "python": 0.5372166192100849,
+      "matlab": 0.5372166192100849,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[36]",
+      "python": 0.5372166192100849,
+      "matlab": 0.5372166192100849,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[37]",
+      "python": 0.5372166192100849,
+      "matlab": 0.5372166192100849,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[38]",
+      "python": 0.5372166192100849,
+      "matlab": 0.5372166192100849,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[39]",
+      "python": 0.5372166192100849,
+      "matlab": 0.5372166192100849,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[40]",
+      "python": 0.8213166100613307,
+      "matlab": 0.8213166100613307,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[41]",
+      "python": 0.8213166100613307,
+      "matlab": 0.8213166100613307,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[42]",
+      "python": 0.8213166100613307,
+      "matlab": 0.8213166100613307,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[43]",
+      "python": 0.8213166100613307,
+      "matlab": 0.8213166100613307,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[44]",
+      "python": 0.8213166100613307,
+      "matlab": 0.8213166100613307,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[45]",
+      "python": 0.8213166100613307,
+      "matlab": 0.8213166100613307,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[46]",
+      "python": 0.8213166100613307,
+      "matlab": 0.8213166100613307,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "alpha[47]",
+      "python": 0.8213166100613307,
+      "matlab": 0.8213166100613307,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_alpha[0]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_alpha[1]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_alpha[2]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_alpha[3]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_alpha[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_alpha[5]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_alpha[6]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_alpha[7]",
+      "python": 1.0,
+      "matlab": 1,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_reachable",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_plateau",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_actual",
+      "python": 1.3980461484104842,
+      "matlab": 1.398046148410484,
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_zero",
+      "python": 0,
+      "matlab": 0,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "fixed_one",
+      "python": 8,
+      "matlab": 8,
+      "error": 0,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "old_refused[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "old_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "old_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "old_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "old_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "old_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "old_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "old_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "chain_refused[0]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "chain_refused[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "chain_refused[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "chain_refused[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "chain_refused[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "chain_refused[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "chain_refused[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "chain_refused[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "source_conflict[0]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "source_conflict[1]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "source_conflict[2]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "source_conflict[3]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "source_conflict[4]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "source_conflict[5]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "source_conflict[6]",
+      "python": false,
+      "matlab": false,
+      "error": null,
+      "passed": true
+    },
+    {
+      "case": "upper_endpoint",
+      "key": "source_conflict[7]",
+      "python": true,
+      "matlab": true,
+      "error": null,
+      "passed": true
+    }
+  ],
+  "max_abs": 2.220446049250313e-16,
+  "passes": true
+}

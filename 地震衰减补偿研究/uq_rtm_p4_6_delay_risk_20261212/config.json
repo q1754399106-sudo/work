@@ -1,0 +1,78 @@
+{
+  "dev_seed": 4661201,
+  "fixture_seed": 4661203,
+  "formal_seed": 4661202,
+  "dev_boot_seed": 4661211,
+  "formal_boot_seed": 4661212,
+  "main_n": 1200,
+  "stress_n": 1600,
+  "dev_n": 280,
+  "batch": 80,
+  "bootstrap": 2000,
+  "dev_bootstrap": 500,
+  "phase": {
+    "risk_hard_min": 0.55,
+    "flip_penalty": 0.3,
+    "cv_excess_start": 0.025,
+    "cv_excess_scale": 0.2
+  },
+  "profiles": {
+    "gentle": {
+      "extra": 0.9,
+      "noise_start": 0.23,
+      "noise_span": 0.36,
+      "spread_start": 0.0041,
+      "spread_span": 0.007,
+      "minimum": 0.25
+    },
+    "balanced": {
+      "extra": 0.88,
+      "noise_start": 0.19,
+      "noise_span": 0.28,
+      "spread_start": 0.0036,
+      "spread_span": 0.005,
+      "minimum": 0.18
+    },
+    "spread": {
+      "extra": 0.91,
+      "noise_start": 0.21,
+      "noise_span": 0.32,
+      "spread_start": 0.003,
+      "spread_span": 0.004,
+      "minimum": 0.17
+    },
+    "strict": {
+      "extra": 0.83,
+      "noise_start": 0.16,
+      "noise_span": 0.23,
+      "spread_start": 0.0027,
+      "spread_span": 0.004,
+      "minimum": 0.12
+    }
+  },
+  "primary": "spread",
+  "uniform_alpha": 0.8581141671124489,
+  "new_stress": [
+    [
+      "narrow_high_noise",
+      2,
+      14,
+      34,
+      0.16,
+      0.2
+    ]
+  ],
+  "new_source": {
+    "partial_anchor_drift": 0.0025,
+    "misregistration_rates": [
+      0.05,
+      0.2,
+      0.5
+    ]
+  },
+  "mean_margin": 0.005,
+  "tail_margin": 0.005,
+  "severe_delta": 0.1,
+  "tail_fraction": 0.1,
+  "formal_sensitivity_profile": "strict"
+}

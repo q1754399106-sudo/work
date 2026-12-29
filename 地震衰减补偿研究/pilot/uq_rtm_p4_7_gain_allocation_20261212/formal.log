@@ -1,0 +1,25 @@
+wide
+weak
+zero
+mismatch
+confounded
+delay
+alias
+t0
+tm1
+tp1
+tm2
+tp2
+tm4
+tp4
+narrow
+broad
+low_noise
+high_noise
+no_dispersion_spread
+wide_spread
+narrow_high_noise
+mix
+drift
+jump
+{'adapt': {'C1_alias': True, 'C2_wide': True, 'C3_delay': True, 'C4_weak': True, 'C5_zero': True, 'C6_mismatch': True, 'C7_confounded': True, 'C8_counterexample': True, 'H1_anchor_safety': True, 'H2_no_anchor': True, 'H3_usefulness': True, 'H4_anchor_comparison': True, 'D1_delay': True, 'D2_wide_alias': True, 'D3_tail': True, 'D4_stress': True}, 'batch': {'C1_alias': True, 'C2_wide': True, 'C3_delay': True, 'C4_weak': True, 'C5_zero': True, 'C6_mismatch': True, 'C7_confounded': True, 'C8_counterexample': True, 'H1_anchor_safety': True, 'H2_no_anchor': True, 'H3_usefulness': True, 'H4_anchor_comparison': True, 'D1_delay': True, 'D2_wide_alias': True, 'D3_tail': True, 'D4_stress': True}, 'risk_partial': {'C1_alias': True, 'C2_wide': True, 'C3_delay': True, 'C4_weak': True, 'C5_zero': True, 'C6_mismatch': True, 'C7_confounded': True, 'C8_counterexample': True, 'H1_anchor_safety': True, 'H2_no_anchor': True, 'H3_usefulness': True, 'H4_anchor_comparison': True, 'D1_delay': True, 'D2_wide_alias': True, 'D3_tail': True, 'D4_stress': True}, 'E1': True, 'E2': True, 'E3': True, 'E4': np.True_, 'C9': 'pending'}

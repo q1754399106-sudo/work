@@ -1,0 +1,39 @@
+{
+  "baseline": "75bd2e85f0dab8ec94072606c3674f1ba708ca39",
+  "seeds": {
+    "fit": 4881201,
+    "fit_resample": 4881202,
+    "selection": 4881203,
+    "selection_permutation": 4881204,
+    "selection_bootstrap": 4881205,
+    "precision": 4881206,
+    "precision_permutation": 4881207,
+    "power_simulation": 4881208,
+    "formal": 4881209,
+    "formal_permutation": 4881210,
+    "formal_bootstrap": 4881211,
+    "fixture": 4881212,
+    "source_development": 4881213
+  },
+  "fit_batches": 300,
+  "fit_resamples": 200,
+  "selection_batches": 100,
+  "precision_batches": 100,
+  "bootstrap_legacy": 1500,
+  "bootstrap_new": 5000,
+  "lambda": 0.25,
+  "tie_l2": 0.0001,
+  "match_tolerance_db": 1e-8,
+  "f1": {"l2": 0.001, "tail": 0.005, "severe": 0.005},
+  "initial_formal_batches": {"main/delay": 120, "stress/wide_spread": 500, "mix/mixed_primary": 240},
+  "precision": {
+    "joint_target": 0.8,
+    "max_total_formal_batches": 5000,
+    "max_batches_per_key_condition": 1500,
+    "planning_factors": [1, 1.25, 1.5, 2, 2.5, 3],
+    "simulations": 3000,
+    "favorable_superiority_l2": 0.0005,
+    "favorable_superiority_tail": 0.003,
+    "noninferiority_fraction_inside": 0.5
+  }
+}

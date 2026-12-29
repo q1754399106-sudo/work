@@ -1,0 +1,11 @@
+wide
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\ChatGPT\研究\uq_rtm_p4_7_gain_allocation_20261212\run.py", line 123, in <module>
+    standard(spec,rng,1600 if real else 40)
+  File "C:\Users\DELL\Documents\ChatGPT\研究\uq_rtm_p4_7_gain_allocation_20261212\run.py", line 57, in standard
+    A=allocate(x,20,.25,perm,not line)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\ChatGPT\研究\uq_rtm_p4_7_gain_allocation_20261212\core.py", line 44, in allocate
+    if k in out:assert np.max(abs(avg(gain(out[k]))-target))<1e-8
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-12T07:50:19+00:00",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "sha256": {
+    "uq_rtm_p4_7_gain_allocation_20261212/PLAN_ZH.md": "bd8a8348c7e8240e814b3c672e5a093802c082f96ae7292fe170118aff22cd3a",
+    "uq_rtm_p4_7_gain_allocation_20261212/DEVELOPMENT_ZH.md": "266b3062b37c93714fcff89602d4c6e0156971fc7712c0d89cdf7d9afdd9ae3b",
+    "uq_rtm_p4_7_gain_allocation_20261212/config.json": "4bd33dff590d1484daeb4618f53e1cd285abd324b882350cf499723974e0ff04",
+    "uq_rtm_p4_7_gain_allocation_20261212/scripts/model.py": "368838122f49f8da91ea843fe371cd293e9d0af11511df2dfc803c809cb88605",
+    "uq_rtm_p4_7_gain_allocation_20261212/scripts/statistics.py": "d3c310516723488586b862a34f8ae42e744db189627dc62e63fd067a653fef48",
+    "uq_rtm_p4_7_gain_allocation_20261212/scripts/experiment.py": "66715d0fcd448a2671feb65c7c2e48fca4ee5b80262230796233865c3f8a1b5b",
+    "uq_rtm_p4_7_gain_allocation_20261212/scripts/replay_p46.py": "055dca4001f763e53589175bdab99e516fc5eb37c93d9317ba4cae6da7c58e99",
+    "uq_rtm_p4_7_gain_allocation_20261212/scripts/fixture.py": "1df98c2b786e4e863362eb27352c517fccf00db5271c9984b7d5e5c5096b9327",
+    "uq_rtm_p4_7_gain_allocation_20261212/scripts/p47_fixture.m": "41de67a790656a66b1826118a500182d895baaae5b733e486f59826e69f42714",
+    "uq_rtm_p4_7_gain_allocation_20261212/scripts/audit_report_integrity.py": "937c4b6e72429efd53697f91c7b3b6e25f1d0cace1a3022ffc4b032e59d08cf0",
+    "uq_rtm_p4_7_gain_allocation_20261212/development/SHA256SUMS.txt": "e6498a6e3c650903dde303a85c8c0f1dde9c88fcd8873b85e796641edadb8f38",
+    "uq_rtm_p4_7_gain_allocation_20261212/development/selection.json": "be8244e5e6f9373ac4cc26ee551b38465ef8bf7784774ce6adaa816ab18744d9",
+    "uq_rtm_p4_6_delay_risk_20261212/scripts/model.py": "01941feeeda9722956946a0487bd313b49fee9edda4b40be481fb2b33569e91e",
+    "uq_rtm_p4_6_delay_risk_20261212/config.json": "f3e9164d0a47c35afc63dd5ea0a76b52e513c2864eeee2ac7d968cfef681a7dc",
+    "uq_rtm_p4_5_phase_calibration_20261212/scripts/model.py": "8db0974e1b6e5f59957b7ea0b81ec2f100729205d5ebf6ab8578f285131961d7",
+    "uq_rtm_p4_5_phase_calibration_20261212/config.json": "00758a178f9824000fdf9d79a6db59d3bb14eb93cca4f559c69ca5da87d1b548",
+    "uq_rtm_p4_4_identifiability_20261212/scripts/experiment.py": "d01160463962423bab0a2064782e72f6e43b3133e23aef1ec7c77fae6652d11a",
+    "uq_rtm_p4_4_identifiability_20261212/config.json": "d195036f569fc04e086460e76ba100c3b0e31de35b7b8acc394331f947699af0"
+  }
+}

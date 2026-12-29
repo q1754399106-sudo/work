@@ -1,0 +1,930 @@
+[
+  {
+    "group": "main/wide",
+    "tests": [
+      {
+        "criterion": "E1",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "gain",
+        "upper": 0.1,
+        "lower": -0.1,
+        "alternative": 0,
+        "precision_point": 1.783319032666597e-05,
+        "batch_sd": 0.00013462166436085032,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": -0.06168872315786391,
+        "batch_sd": 0.019417699428788484,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": -0.037500000000000006,
+        "batch_sd": 0.04043638225782581,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": -0.00015171865282764818,
+        "batch_sd": 0.0022301162975817248,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": 0.0,
+        "batch_sd": 0.0,
+        "degenerate": true
+      }
+    ],
+    "covariance": [
+      [
+        1.812299251528547e-08,
+        -1.3566711836207077e-07,
+        7.571925369851711e-08,
+        -6.289419897829653e-08,
+        0.0
+      ],
+      [
+        -1.3566711836207077e-07,
+        0.0003770470511067726,
+        0.0003941374360032126,
+        -2.4059915116000205e-06,
+        0.0
+      ],
+      [
+        7.571925369851711e-08,
+        0.0003941374360032126,
+        0.0016351010101010085,
+        -8.833574417523002e-06,
+        0.0
+      ],
+      [
+        -6.289419897829653e-08,
+        -2.4059915116000205e-06,
+        -8.833574417523002e-06,
+        4.9734187007396395e-06,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "group": "main/weak",
+    "tests": [
+      {
+        "criterion": "E1",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "gain",
+        "upper": 0.1,
+        "lower": -0.1,
+        "alternative": 0,
+        "precision_point": 0.0,
+        "batch_sd": 0.0,
+        "degenerate": false
+      }
+    ],
+    "covariance": 0.0
+  },
+  {
+    "group": "main/zero",
+    "tests": [
+      {
+        "criterion": "E1",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "gain",
+        "upper": 0.1,
+        "lower": -0.1,
+        "alternative": 0,
+        "precision_point": 0.0,
+        "batch_sd": 0.0,
+        "degenerate": false
+      }
+    ],
+    "covariance": 0.0
+  },
+  {
+    "group": "main/mismatch",
+    "tests": [
+      {
+        "criterion": "E1",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "gain",
+        "upper": 0.1,
+        "lower": -0.1,
+        "alternative": 0,
+        "precision_point": 1.4560707728650257e-05,
+        "batch_sd": 0.00014891484046251013,
+        "degenerate": false
+      }
+    ],
+    "covariance": 2.217562970997484e-08
+  },
+  {
+    "group": "main/confounded",
+    "tests": [
+      {
+        "criterion": "E1",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "gain",
+        "upper": 0.1,
+        "lower": -0.1,
+        "alternative": 0,
+        "precision_point": -1.2299720117958657e-06,
+        "batch_sd": 0.00021101133893229013,
+        "degenerate": false
+      }
+    ],
+    "covariance": 4.452578515799783e-08
+  },
+  {
+    "group": "main/delay",
+    "tests": [
+      {
+        "criterion": "E1",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "gain",
+        "upper": 0.1,
+        "lower": -0.1,
+        "alternative": 0,
+        "precision_point": -5.879721454427056e-05,
+        "batch_sd": 0.00045347186563038513,
+        "degenerate": false
+      },
+      {
+        "criterion": "E2",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "l2",
+        "upper": 0.001,
+        "lower": null,
+        "alternative": 0.0005,
+        "precision_point": -0.0002482626296923529,
+        "batch_sd": 0.0018251689000430237,
+        "degenerate": false
+      },
+      {
+        "criterion": "E2",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "l2",
+        "upper": 0.001,
+        "lower": null,
+        "alternative": 0.0005,
+        "precision_point": 2.2458018248849854e-05,
+        "batch_sd": 0.0004403675660309873,
+        "degenerate": false
+      },
+      {
+        "criterion": "budget_repair",
+        "method": "C_allocated",
+        "reference": "E_allocated",
+        "metric": "l2",
+        "upper": 0,
+        "lower": null,
+        "alternative": -0.0005,
+        "precision_point": -0.0021619082682026725,
+        "batch_sd": 0.0008454042521716891,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": -0.004949727587205878,
+        "batch_sd": 0.007629902156762297,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": 0.0,
+        "batch_sd": 0.0,
+        "degenerate": true
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": -9.304511464223227e-05,
+        "batch_sd": 0.0019538978090708685,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": 0.0,
+        "batch_sd": 0.0,
+        "degenerate": true
+      }
+    ],
+    "covariance": [
+      [
+        2.0563673291830218e-07,
+        7.639216724680251e-08,
+        -5.066477293481148e-08,
+        1.9529819255944487e-08,
+        -5.544998998413799e-08,
+        0.0,
+        -1.8767925396340804e-07,
+        0.0
+      ],
+      [
+        7.639216724680251e-08,
+        3.3312415136842613e-06,
+        -5.790792117823785e-07,
+        -9.689232338534944e-07,
+        5.544146063411747e-06,
+        0.0,
+        -1.6857324082961526e-06,
+        0.0
+      ],
+      [
+        -5.066477293481148e-08,
+        -5.790792117823785e-07,
+        1.939235932120561e-07,
+        1.3629276193052763e-08,
+        -1.632749823444489e-06,
+        0.0,
+        6.253765206288094e-07,
+        0.0
+      ],
+      [
+        1.9529819255944487e-08,
+        -9.689232338534944e-07,
+        1.3629276193052763e-08,
+        7.14708349589973e-07,
+        4.3406068779273333e-07,
+        0.0,
+        -5.626868570877305e-08,
+        0.0
+      ],
+      [
+        -5.544998998413799e-08,
+        5.544146063411747e-06,
+        -1.632749823444489e-06,
+        4.3406068779273333e-07,
+        5.821540692176599e-05,
+        0.0,
+        -8.930745058694063e-06,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -1.8767925396340804e-07,
+        -1.6857324082961526e-06,
+        6.253765206288094e-07,
+        -5.626868570877305e-08,
+        -8.930745058694063e-06,
+        0.0,
+        3.817716648291937e-06,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "group": "main/alias",
+    "tests": [
+      {
+        "criterion": "E1",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "gain",
+        "upper": 0.1,
+        "lower": -0.1,
+        "alternative": 0,
+        "precision_point": 0.0,
+        "batch_sd": 0.0,
+        "degenerate": false
+      }
+    ],
+    "covariance": 0.0
+  },
+  {
+    "group": "stress/narrow",
+    "tests": [
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": -0.0025548042324540165,
+        "batch_sd": 0.006527603945201754,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": 0.0,
+        "batch_sd": 0.0,
+        "degenerate": true
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": -0.00010357945225539667,
+        "batch_sd": 0.0015309594541743437,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": 0.0,
+        "batch_sd": 0.0,
+        "degenerate": true
+      }
+    ],
+    "covariance": [
+      [
+        4.2609613265413534e-05,
+        0.0,
+        -3.919588871534622e-06,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -3.919588871534622e-06,
+        0.0,
+        2.343836850325804e-06,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "group": "stress/high_noise",
+    "tests": [
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": -0.0006861820528330856,
+        "batch_sd": 0.001401922707911336,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": 0.0,
+        "batch_sd": 0.0,
+        "degenerate": true
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": 9.578539389355333e-05,
+        "batch_sd": 0.00037273525379669933,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": 0.0,
+        "batch_sd": 0.0,
+        "degenerate": true
+      }
+    ],
+    "covariance": [
+      [
+        1.9653872789574535e-06,
+        0.0,
+        -4.3539570533366563e-07,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -4.3539570533366563e-07,
+        0.0,
+        1.3893156942288997e-07,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "group": "stress/wide_spread",
+    "tests": [
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": -0.00678703267951879,
+        "batch_sd": 0.02368001357331985,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": -0.0035,
+        "batch_sd": 0.012821619998812138,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": -0.002880107522726171,
+        "batch_sd": 0.009992831771526767,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": -0.0029999999999999996,
+        "batch_sd": 0.015602382620431515,
+        "degenerate": false
+      },
+      {
+        "criterion": "budget_repair",
+        "method": "C_allocated",
+        "reference": "E_allocated",
+        "metric": "tail",
+        "upper": 0,
+        "lower": null,
+        "alternative": -0.003,
+        "precision_point": -0.011120288011129641,
+        "batch_sd": 0.013870213367092583,
+        "degenerate": false
+      }
+    ],
+    "covariance": [
+      [
+        0.0005607430428326122,
+        0.00010155019280850979,
+        -0.00019280216191953236,
+        -0.00018857047513682297,
+        -6.982805616463926e-05
+      ],
+      [
+        0.00010155019280850979,
+        0.0001643939393939389,
+        -4.083260471301568e-05,
+        -1.0606060606060582e-05,
+        2.3699954418071316e-05
+      ],
+      [
+        -0.00019280216191953236,
+        -4.083260471301568e-05,
+        9.985668681403474e-05,
+        8.490344946238152e-05,
+        5.070783178340617e-05
+      ],
+      [
+        -0.00018857047513682297,
+        -1.0606060606060582e-05,
+        8.490344946238152e-05,
+        0.00024343434343434303,
+        3.3456767304113144e-05
+      ],
+      [
+        -6.982805616463926e-05,
+        2.3699954418071316e-05,
+        5.070783178340617e-05,
+        3.3456767304113144e-05,
+        0.00019238281884867374
+      ]
+    ]
+  },
+  {
+    "group": "stress/narrow_high_noise",
+    "tests": [
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": -0.0020936810130552006,
+        "batch_sd": 0.004409397396502187,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": 0.0,
+        "batch_sd": 0.0,
+        "degenerate": true
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": 0.0001099904065672893,
+        "batch_sd": 0.0007337103128824012,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": 0.0,
+        "batch_sd": 0.0,
+        "degenerate": true
+      }
+    ],
+    "covariance": [
+      [
+        1.944278540028027e-05,
+        0.0,
+        -2.4247390381064197e-06,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -2.4247390381064197e-06,
+        0.0,
+        5.383308232299908e-07,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "group": "mix/mixed_primary",
+    "tests": [
+      {
+        "criterion": "E1",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "gain",
+        "upper": 0.1,
+        "lower": -0.1,
+        "alternative": 0,
+        "precision_point": 1.95654601462536e-05,
+        "batch_sd": 0.0011886487120915175,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": -0.013091457248314089,
+        "batch_sd": 0.02642094908732738,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "P46",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": -0.0025000000000000005,
+        "batch_sd": 0.013055824196677338,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": -0.002350216597456156,
+        "batch_sd": 0.009236092645107954,
+        "degenerate": false
+      },
+      {
+        "criterion": "E3",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "severe",
+        "upper": 0.01,
+        "lower": null,
+        "alternative": 0.005,
+        "precision_point": -0.001,
+        "batch_sd": 0.012268049987877066,
+        "degenerate": false
+      },
+      {
+        "criterion": "F1",
+        "method": "C_allocated",
+        "reference": "E_allocated",
+        "metric": "l2",
+        "upper": 0.001,
+        "lower": null,
+        "alternative": 0.0005,
+        "precision_point": -0.0003974728904770908,
+        "batch_sd": 0.001136511270605808,
+        "degenerate": false
+      },
+      {
+        "criterion": "F1",
+        "method": "C_allocated",
+        "reference": "E_allocated",
+        "metric": "tail",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": 0.0043797886368310834,
+        "batch_sd": 0.00717801155583339,
+        "degenerate": false
+      },
+      {
+        "criterion": "F1",
+        "method": "C_allocated",
+        "reference": "E_allocated",
+        "metric": "severe",
+        "upper": 0.005,
+        "lower": null,
+        "alternative": 0.0025,
+        "precision_point": 0.0009999999999999996,
+        "batch_sd": 0.0070352647068144866,
+        "degenerate": false
+      },
+      {
+        "criterion": "E4",
+        "method": "C_allocated",
+        "reference": "C_uniform",
+        "metric": "l2",
+        "upper": 0,
+        "lower": null,
+        "alternative": -0.0005,
+        "precision_point": -0.0005281014737055223,
+        "batch_sd": 0.0013133382456233917,
+        "degenerate": false
+      }
+    ],
+    "covariance": [
+      [
+        1.4128857607568234e-06,
+        3.9161490186910326e-06,
+        1.041194022565972e-06,
+        -1.780321585705038e-07,
+        -7.814568930291795e-07,
+        -8.312724974672568e-08,
+        -1.638948505323023e-07,
+        -6.794490476284824e-07,
+        -1.1965430415010473e-07
+      ],
+      [
+        3.9161490186910326e-06,
+        0.0006980665506751454,
+        0.00014245725217137996,
+        -0.00018136742521420408,
+        -0.0001310183221882305,
+        -9.959910122400211e-06,
+        -0.00012058020989459837,
+        -5.563104059061398e-05,
+        -2.4909805974654633e-05
+      ],
+      [
+        1.041194022565972e-06,
+        0.00014245725217137996,
+        0.00017045454545454547,
+        -4.746620887645974e-05,
+        -2.5252525252525232e-06,
+        1.3195708790682977e-06,
+        -2.063006204817576e-05,
+        2.5252525252525215e-06,
+        -6.797902325219654e-06
+      ],
+      [
+        -1.780321585705038e-07,
+        -0.00018136742521420408,
+        -4.746620887645974e-05,
+        8.530540734901728e-05,
+        5.9824854406378406e-05,
+        9.401695035336731e-07,
+        1.6280251176641697e-05,
+        6.184902150633564e-06,
+        1.0534690793522173e-05
+      ],
+      [
+        -7.814568930291795e-07,
+        -0.0001310183221882305,
+        -2.5252525252525232e-06,
+        5.9824854406378406e-05,
+        0.00015050505050505047,
+        1.323517211240711e-06,
+        2.1520852528160175e-05,
+        1.0101010101010114e-06,
+        6.544464088293568e-06
+      ],
+      [
+        -8.312724974672568e-08,
+        -9.959910122400211e-06,
+        1.3195708790682977e-06,
+        9.401695035336731e-07,
+        1.323517211240711e-06,
+        1.2916578682140284e-06,
+        2.700523240649344e-06,
+        2.0765985441972477e-06,
+        1.5066967482945656e-07
+      ],
+      [
+        -1.638948505323023e-07,
+        -0.00012058020989459837,
+        -2.063006204817576e-05,
+        1.6280251176641697e-05,
+        2.1520852528160175e-05,
+        2.700523240649344e-06,
+        5.1523849895677674e-05,
+        2.8184171323437906e-05,
+        2.217290565061325e-06
+      ],
+      [
+        -6.794490476284824e-07,
+        -5.563104059061398e-05,
+        2.5252525252525215e-06,
+        6.184902150633564e-06,
+        1.0101010101010114e-06,
+        2.0765985441972477e-06,
+        2.8184171323437906e-05,
+        4.949494949494957e-05,
+        1.2866261231756004e-06
+      ],
+      [
+        -1.1965430415010473e-07,
+        -2.4909805974654633e-05,
+        -6.797902325219654e-06,
+        1.0534690793522173e-05,
+        6.544464088293568e-06,
+        1.5066967482945656e-07,
+        2.217290565061325e-06,
+        1.2866261231756004e-06,
+        1.7248573474171287e-06
+      ]
+    ]
+  }
+]

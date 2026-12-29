@@ -1,0 +1,162 @@
+{
+  "name": "M56_N75_61003",
+  "history": [
+    {
+      "epoch": 1,
+      "train": 2.025672072569529,
+      "val": 1.5610620975494385,
+      "shifted": 12,
+      "schedule_hash": "e79c5d1bb527eb988220adfd177fe1a3c5636949d8ee8fa2e5b8f79c98f46849"
+    },
+    {
+      "epoch": 2,
+      "train": 1.4730709759394327,
+      "val": 1.4193791896104813,
+      "shifted": 12,
+      "schedule_hash": "5542e94edda7509dc303259e2c2c8aa043cf0e430a0083f2d251c5e4b6c23ebe"
+    },
+    {
+      "epoch": 3,
+      "train": 1.4321912185351053,
+      "val": 1.4005684107542038,
+      "shifted": 15,
+      "schedule_hash": "eba1d62bbe22abc5aa56c8493995aa754902e3a15247d01636e88b5c8f220e1c"
+    },
+    {
+      "epoch": 4,
+      "train": 1.359546389579773,
+      "val": 1.748928427696228,
+      "shifted": 9,
+      "schedule_hash": "4f9f7509273fff070702a7f53c8b6ce34ac0ee57635f2282e24884389d86e0bc"
+    },
+    {
+      "epoch": 5,
+      "train": 1.2898243618011476,
+      "val": 1.2683865129947662,
+      "shifted": 9,
+      "schedule_hash": "1c2856958f35d9e28e9602a2b4a099d5948720f871f2ba95295027a94f480441"
+    },
+    {
+      "epoch": 6,
+      "train": 1.3106357097625732,
+      "val": 1.3667155653238297,
+      "shifted": 10,
+      "schedule_hash": "97b1af0560f318865a522b74a0968a2f341bf924909942d0ab7c365bff63d343"
+    },
+    {
+      "epoch": 7,
+      "train": 1.226454963684082,
+      "val": 1.2989755719900131,
+      "shifted": 10,
+      "schedule_hash": "34f4567c1f77b90ac6468d45346a93623f6b6e066640ea13dedbca6af2a3d285"
+    },
+    {
+      "epoch": 8,
+      "train": 1.2063695685068767,
+      "val": 1.1647700816392899,
+      "shifted": 10,
+      "schedule_hash": "a69c7a259c4eed3f016443b8226f266fdb331d3f2faf394dc6bc53400da47456"
+    },
+    {
+      "epoch": 9,
+      "train": 1.1961984435717266,
+      "val": 1.120596282184124,
+      "shifted": 12,
+      "schedule_hash": "7c5d1553590b0abd7b8c59172213a1faf610fd029e31d4148700d289fab61590"
+    },
+    {
+      "epoch": 10,
+      "train": 1.084613275527954,
+      "val": 1.0637098476290703,
+      "shifted": 12,
+      "schedule_hash": "8a8fe273c683f8c75b7a578e4efc7678b738a2f81b68bc65374886d10ec0313d"
+    },
+    {
+      "epoch": 11,
+      "train": 1.0328831879297893,
+      "val": 1.0189425721764565,
+      "shifted": 12,
+      "schedule_hash": "61873f416dacc773e495a09b8354d1e375f1f2e6fb1582d23c35e02a0994e39f"
+    },
+    {
+      "epoch": 12,
+      "train": 1.200831003189087,
+      "val": 1.1383783370256424,
+      "shifted": 14,
+      "schedule_hash": "9a1a6784b882d0d2420a84b43e8990337fbc01bcf2ad6c7b2cf9ba4a7e412fc5"
+    },
+    {
+      "epoch": 13,
+      "train": 1.1254337231318157,
+      "val": 1.0391681343317032,
+      "shifted": 12,
+      "schedule_hash": "ed66138fd02d94f65573af2e065ec1b7865a7abce2134c7f9225c183563365de"
+    },
+    {
+      "epoch": 14,
+      "train": 0.9909827582041423,
+      "val": 0.9794456660747528,
+      "shifted": 11,
+      "schedule_hash": "de0e08ab52f15ec0156af66e5ca9c246099f80a951c0b9de529c88bea436fe30"
+    },
+    {
+      "epoch": 15,
+      "train": 1.0072933101654054,
+      "val": 0.9837479367852211,
+      "shifted": 11,
+      "schedule_hash": "4d4ca25c745230f6770717e82eaf1575cc86098e56ff73fcb5d3e36a2dcb2205"
+    },
+    {
+      "epoch": 16,
+      "train": 0.9563650663693746,
+      "val": 0.9614144638180733,
+      "shifted": 10,
+      "schedule_hash": "1da972a9d7f7c6b8e25ee7e5f958fe26d1f55037055d2fe8f0509c765857ab39"
+    },
+    {
+      "epoch": 17,
+      "train": 1.0815091439088185,
+      "val": 0.9222529530525208,
+      "shifted": 12,
+      "schedule_hash": "e50fe3d5e475940257a644a8fcbd5f7ba428e7e4d021b1a21a0f81dbe2308d3d"
+    },
+    {
+      "epoch": 18,
+      "train": 0.9258614746729533,
+      "val": 0.9202050864696503,
+      "shifted": 12,
+      "schedule_hash": "46fd9f9dba7cdda9372808c3ba31bbfcacb9fe06de79c9dd3513e8a6a27d4e35"
+    },
+    {
+      "epoch": 19,
+      "train": 0.863926088809967,
+      "val": 0.9079276248812675,
+      "shifted": 13,
+      "schedule_hash": "744de84a6a8669027459e2b729b17d2d1581232f39a62563151eaaa4ecb49e89"
+    },
+    {
+      "epoch": 20,
+      "train": 0.8886971259117127,
+      "val": 0.8972923830151558,
+      "shifted": 15,
+      "schedule_hash": "2d93c68b25c36d4de496bc5df941f86dc380dac7f76c340c05313fcee464d474"
+    },
+    {
+      "epoch": 21,
+      "train": 0.8876959252357483,
+      "val": 0.8893992826342583,
+      "shifted": 11,
+      "schedule_hash": "6fa4ffdce686b7b27bb6e9d7c853057e72ef59b073e50da90f4ce50ae22e33ee"
+    },
+    {
+      "epoch": 22,
+      "train": 1.0547503542900085,
+      "val": 0.8899509683251381,
+      "shifted": 13,
+      "schedule_hash": "db2511a18e0863757f1a86eea6972312f614259e502f0016b7409e817eb2814c"
+    }
+  ],
+  "best_epoch": 21,
+  "n_params": 263590,
+  "sha": "e73a667ac1a21294599a03b362df43a06a6624f09cbfb6271657b12fe38f969f"
+}

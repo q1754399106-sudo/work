@@ -1,0 +1,3104 @@
+{
+  "version": "24.2.0.3212159 (R2024b) Update 9",
+  "checks": [
+    {
+      "case": "all_closed",
+      "key": "alpha[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[1]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[2]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[3]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[4]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[5]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "alpha[6]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "active[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "active[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "active[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "active[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "active[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "active[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "active[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "l2[0]",
+      "python": 0.6066223114572468,
+      "matlab": 0.6066223114572467,
+      "difference": -1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "l2[1]",
+      "python": 0.7094798077738029,
+      "matlab": 0.7094798077738027,
+      "difference": -2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "l2[2]",
+      "python": 0.8331160451466602,
+      "matlab": 0.8331160451466602,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "l2[3]",
+      "python": 0.6731049774773263,
+      "matlab": 0.6731049774773263,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "l2[4]",
+      "python": 0.3925015860349868,
+      "matlab": 0.39250158603498675,
+      "difference": -5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "l2[5]",
+      "python": 0.43290517199659295,
+      "matlab": 0.43290517199659295,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "l2[6]",
+      "python": 0.6346378481988264,
+      "matlab": 0.6346378481988264,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "predicted_dose",
+      "python": 0.5989164657368145,
+      "matlab": 0.5989164657368145,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_reject[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_reject[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_reject[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_reject[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_reject[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_reject[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_reject[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_disagreement[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_disagreement[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_disagreement[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_disagreement[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_disagreement[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_disagreement[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "source_disagreement[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "target",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "actual",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "center",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "reachable",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "plateau",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "zero_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_closed",
+      "key": "one_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "alpha[0]",
+      "python": 0.8456349809130188,
+      "matlab": 0.8456349809130188,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "alpha[1]",
+      "python": 0.8456349809130188,
+      "matlab": 0.8456349809130188,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "alpha[2]",
+      "python": 0.8456349809130188,
+      "matlab": 0.8456349809130188,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "alpha[3]",
+      "python": 0.8456349809130188,
+      "matlab": 0.8456349809130188,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "alpha[4]",
+      "python": 0.8456349809130188,
+      "matlab": 0.8456349809130188,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "alpha[5]",
+      "python": 0.8456349809130188,
+      "matlab": 0.8456349809130188,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "alpha[6]",
+      "python": 0.8456349809130188,
+      "matlab": 0.8456349809130188,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "active[0]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "active[1]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "active[2]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "active[3]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "active[4]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "active[5]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "active[6]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "l2[0]",
+      "python": 0.6817034734619911,
+      "matlab": 0.6817034734619911,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "l2[1]",
+      "python": 0.3758968989204326,
+      "matlab": 0.3758968989204326,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "l2[2]",
+      "python": 0.3741604873934048,
+      "matlab": 0.3741604873934048,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "l2[3]",
+      "python": 0.5037831711264231,
+      "matlab": 0.5037831711264231,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "l2[4]",
+      "python": 0.4668088689044622,
+      "matlab": 0.4668088689044622,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "l2[5]",
+      "python": 0.43727881679987074,
+      "matlab": 0.43727881679987074,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "l2[6]",
+      "python": 0.382420418232177,
+      "matlab": 0.38242041823217704,
+      "difference": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "predicted_dose",
+      "python": 0.8456349809360503,
+      "matlab": 0.8456349809360503,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_reject[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_reject[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_reject[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_reject[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_reject[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_reject[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_reject[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_disagreement[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_disagreement[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_disagreement[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_disagreement[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_disagreement[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_disagreement[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "source_disagreement[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "target",
+      "python": 3.4916183209109866,
+      "matlab": 3.4916183209109866,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "actual",
+      "python": 3.491618320815768,
+      "matlab": 3.491618320815768,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "center",
+      "python": 0.8456349809130188,
+      "matlab": 0.8456349809130188,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "reachable",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "plateau",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "zero_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "all_on",
+      "key": "one_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "alpha[0]",
+      "python": 0.6277419945399743,
+      "matlab": 0.6277419945399743,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "alpha[1]",
+      "python": 0.6277419945399743,
+      "matlab": 0.6277419945399743,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "alpha[2]",
+      "python": 0.6277419945399743,
+      "matlab": 0.6277419945399743,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "alpha[3]",
+      "python": 0.6277419945399743,
+      "matlab": 0.6277419945399743,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "alpha[4]",
+      "python": 0.6277419945399743,
+      "matlab": 0.6277419945399743,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "alpha[5]",
+      "python": 0.6277419945399743,
+      "matlab": 0.6277419945399743,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "alpha[6]",
+      "python": 0.6277419945399743,
+      "matlab": 0.6277419945399743,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "active[0]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "active[1]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "active[2]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "active[3]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "active[4]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "active[5]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "active[6]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "l2[0]",
+      "python": 0.48167071094236946,
+      "matlab": 0.4816707109423695,
+      "difference": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "l2[1]",
+      "python": 0.5663006181190187,
+      "matlab": 0.5663006181190188,
+      "difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "l2[2]",
+      "python": 0.3878836501717181,
+      "matlab": 0.38788365017171805,
+      "difference": -5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "l2[3]",
+      "python": 0.4971358681163047,
+      "matlab": 0.49713586811630467,
+      "difference": -5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "l2[4]",
+      "python": 0.685896631842604,
+      "matlab": 0.685896631842604,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "l2[5]",
+      "python": 0.62384115248376,
+      "matlab": 0.62384115248376,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "l2[6]",
+      "python": 0.5504402802470701,
+      "matlab": 0.5504402802470701,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "predicted_dose",
+      "python": 0.6277419945302042,
+      "matlab": 0.6277419945302042,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_reject[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_reject[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_reject[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_reject[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_reject[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_reject[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_reject[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_disagreement[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_disagreement[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_disagreement[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_disagreement[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_disagreement[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_disagreement[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "source_disagreement[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "target",
+      "python": 1.7552259785844264,
+      "matlab": 1.7552259785844264,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "actual",
+      "python": 1.7552259786118332,
+      "matlab": 1.7552259786118327,
+      "difference": -4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "center",
+      "python": 0.6277419945399743,
+      "matlab": 0.6277419945399743,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "reachable",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "plateau",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "zero_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "uniform",
+      "key": "one_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "alpha[0]",
+      "python": 0.6916577119975496,
+      "matlab": 0.6916577119975496,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "alpha[1]",
+      "python": 0.5874720005589885,
+      "matlab": 0.5874720005589885,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "alpha[2]",
+      "python": 0.6987970005589885,
+      "matlab": 0.6987970005589885,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "alpha[3]",
+      "python": 0.5874720005589885,
+      "matlab": 0.5874720005589885,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "alpha[4]",
+      "python": 0.5874720005589885,
+      "matlab": 0.5874720005589885,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "alpha[5]",
+      "python": 0.5487970005589886,
+      "matlab": 0.5487970005589886,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "alpha[6]",
+      "python": 0.5487970005589886,
+      "matlab": 0.5487970005589886,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "active[0]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "active[1]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "active[2]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "active[3]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "active[4]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "active[5]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "active[6]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "l2[0]",
+      "python": 0.3980514585242133,
+      "matlab": 0.3980514585242133,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "l2[1]",
+      "python": 0.5619780751966545,
+      "matlab": 0.5619780751966543,
+      "difference": -2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "l2[2]",
+      "python": 0.47169317660084714,
+      "matlab": 0.47169317660084714,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "l2[3]",
+      "python": 0.6721001260137425,
+      "matlab": 0.6721001260137425,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "l2[4]",
+      "python": 0.5198876858627546,
+      "matlab": 0.5198876858627547,
+      "difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "l2[5]",
+      "python": 0.364796747184149,
+      "matlab": 0.364796747184149,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "l2[6]",
+      "python": 0.31871552171570855,
+      "matlab": 0.3187155217157086,
+      "difference": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "predicted_dose",
+      "python": 0.6278143158247369,
+      "matlab": 0.6278143158247369,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_reject[0]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_reject[1]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_reject[2]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_reject[3]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_reject[4]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_reject[5]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_reject[6]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_disagreement[0]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_disagreement[1]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_disagreement[2]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_disagreement[3]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_disagreement[4]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_disagreement[5]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "source_disagreement[6]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "target",
+      "python": 2.1557416692425413,
+      "matlab": 2.1557416692425413,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "actual",
+      "python": 2.155741669201873,
+      "matlab": 2.1557416692018734,
+      "difference": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "center",
+      "python": 0.6072092450502116,
+      "matlab": 0.6072092450502116,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "reachable",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "plateau",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "zero_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "shrink",
+      "key": "one_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "alpha[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "alpha[1]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "alpha[2]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "alpha[3]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "alpha[4]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "alpha[5]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "alpha[6]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "active[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "active[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "active[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "active[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "active[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "active[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "active[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "l2[0]",
+      "python": 0.6513177115788539,
+      "matlab": 0.6513177115788538,
+      "difference": -1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "l2[1]",
+      "python": 0.4541388346805769,
+      "matlab": 0.4541388346805769,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "l2[2]",
+      "python": 0.7457298130257591,
+      "matlab": 0.7457298130257591,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "l2[3]",
+      "python": 0.4258064748003666,
+      "matlab": 0.42580647480036654,
+      "difference": -5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "l2[4]",
+      "python": 0.4878706977894977,
+      "matlab": 0.4878706977894977,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "l2[5]",
+      "python": 0.37302658134565114,
+      "matlab": 0.3730265813456511,
+      "difference": -5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "l2[6]",
+      "python": 0.5234541560162473,
+      "matlab": 0.5234541560162473,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "predicted_dose",
+      "python": 0.689983799506858,
+      "matlab": 0.689983799506858,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_reject[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_reject[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_reject[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_reject[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_reject[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_reject[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_reject[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_disagreement[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_disagreement[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_disagreement[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_disagreement[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_disagreement[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_disagreement[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "source_disagreement[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "target",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "actual",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "center",
+      "python": -0.053729378852994336,
+      "matlab": -0.053729378852994336,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "reachable",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "plateau",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "zero_clip",
+      "python": 7,
+      "matlab": 7,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_budget",
+      "key": "one_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "alpha[0]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "alpha[1]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "alpha[2]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "alpha[3]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "alpha[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "alpha[5]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "alpha[6]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "active[0]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "active[1]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "active[2]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "active[3]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "active[4]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "active[5]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "active[6]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "l2[0]",
+      "python": 0.48654086071481356,
+      "matlab": 0.4865408607148136,
+      "difference": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "l2[1]",
+      "python": 0.46540737993615316,
+      "matlab": 0.4654073799361531,
+      "difference": -5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "l2[2]",
+      "python": 0.5777638101641484,
+      "matlab": 0.5777638101641485,
+      "difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "l2[3]",
+      "python": 0.4308496439935999,
+      "matlab": 0.4308496439935999,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "l2[4]",
+      "python": 0.43189981179645537,
+      "matlab": 0.43189981179645537,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "l2[5]",
+      "python": 0.5536396726164636,
+      "matlab": 0.5536396726164637,
+      "difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "l2[6]",
+      "python": 0.43475714863497594,
+      "matlab": 0.43475714863497594,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "predicted_dose",
+      "python": 0.717690761681613,
+      "matlab": 0.717690761681613,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_reject[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_reject[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_reject[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_reject[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_reject[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_reject[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_reject[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_disagreement[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_disagreement[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_disagreement[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_disagreement[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_disagreement[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_disagreement[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "source_disagreement[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "target",
+      "python": 3.9908916407148394,
+      "matlab": 3.9908916407148394,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "actual",
+      "python": 3.9908916407148394,
+      "matlab": 3.9908916407148394,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "center",
+      "python": 1.1281948308105594,
+      "matlab": 1.1281948308105594,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "reachable",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "plateau",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "zero_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "upper_budget",
+      "key": "one_clip",
+      "python": 7,
+      "matlab": 7,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[0]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[1]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[2]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[3]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[4]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[5]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "alpha[6]",
+      "python": 1.0,
+      "matlab": 1,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "active[0]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "active[1]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "active[2]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "active[3]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "active[4]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "active[5]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "active[6]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "l2[0]",
+      "python": 0.6621083871318835,
+      "matlab": 0.6621083871318835,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "l2[1]",
+      "python": 0.5829222111381012,
+      "matlab": 0.5829222111381012,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "l2[2]",
+      "python": 0.5463729299486115,
+      "matlab": 0.5463729299486115,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "l2[3]",
+      "python": 0.4261277045278008,
+      "matlab": 0.4261277045278007,
+      "difference": -1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "l2[4]",
+      "python": 0.4076799042710272,
+      "matlab": 0.4076799042710273,
+      "difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "l2[5]",
+      "python": 0.5211716413794917,
+      "matlab": 0.5211716413794917,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "l2[6]",
+      "python": 0.4700570881389566,
+      "matlab": 0.47005708813895647,
+      "difference": -1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "predicted_dose",
+      "python": 0.547742419570123,
+      "matlab": 0.5477424195701232,
+      "difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_reject[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_reject[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_reject[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_reject[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_reject[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_reject[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_reject[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_disagreement[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_disagreement[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_disagreement[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_disagreement[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_disagreement[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_disagreement[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "source_disagreement[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "target",
+      "python": 4.26263113884925,
+      "matlab": 4.26263113884925,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "actual",
+      "python": 3.26263113884925,
+      "matlab": 3.26263113884925,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "center",
+      "python": 1.0954214285714285,
+      "matlab": 1.0954214285714285,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "reachable",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "plateau",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "zero_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "unreachable",
+      "key": "one_clip",
+      "python": 7,
+      "matlab": 7,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[0]",
+      "python": 0.35699986442107273,
+      "matlab": 0.35699986442107273,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[1]",
+      "python": 0.5069998644210727,
+      "matlab": 0.5069998644210727,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[2]",
+      "python": 0.5069998644210727,
+      "matlab": 0.5069998644210727,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[3]",
+      "python": 0.35699986442107273,
+      "matlab": 0.35699986442107273,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[4]",
+      "python": 0.5069998644210727,
+      "matlab": 0.5069998644210727,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[5]",
+      "python": 0.5069998644210727,
+      "matlab": 0.5069998644210727,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "alpha[6]",
+      "python": 0.5069998644210727,
+      "matlab": 0.5069998644210727,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "active[0]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "active[1]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "active[2]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "active[3]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "active[4]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "active[5]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "active[6]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "l2[0]",
+      "python": 0.650541942326435,
+      "matlab": 0.6505419423264349,
+      "difference": -1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "l2[1]",
+      "python": 0.5245749546038193,
+      "matlab": 0.5245749546038194,
+      "difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "l2[2]",
+      "python": 0.571715352685973,
+      "matlab": 0.571715352685973,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "l2[3]",
+      "python": 0.8836547244024301,
+      "matlab": 0.8836547244024301,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "l2[4]",
+      "python": 0.9517567951397558,
+      "matlab": 0.9517567951397558,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "l2[5]",
+      "python": 0.7107137734025494,
+      "matlab": 0.7107137734025494,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "l2[6]",
+      "python": 0.49180808921417096,
+      "matlab": 0.491808089214171,
+      "difference": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "predicted_dose",
+      "python": 0.4641427215639299,
+      "matlab": 0.4641427215639299,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_reject[0]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_reject[1]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_reject[2]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_reject[3]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_reject[4]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_reject[5]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_reject[6]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_disagreement[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_disagreement[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_disagreement[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_disagreement[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_disagreement[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_disagreement[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "source_disagreement[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "target",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "actual",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "center",
+      "python": 0.4641427215639299,
+      "matlab": 0.4641427215639299,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "reachable",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "plateau",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "zero_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "zero_energy",
+      "key": "one_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "alpha[0]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "alpha[1]",
+      "python": 0.7426170704129618,
+      "matlab": 0.7426170704129618,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "alpha[2]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "alpha[3]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "alpha[4]",
+      "python": 0.7426170704129618,
+      "matlab": 0.7426170704129618,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "alpha[5]",
+      "python": 0.7426170704129618,
+      "matlab": 0.7426170704129618,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "alpha[6]",
+      "python": 0.0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "active[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "active[1]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "active[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "active[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "active[4]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "active[5]",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "active[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "l2[0]",
+      "python": 0.5451828387344313,
+      "matlab": 0.5451828387344312,
+      "difference": -1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "l2[1]",
+      "python": 0.622143692282715,
+      "matlab": 0.622143692282715,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "l2[2]",
+      "python": 0.33398010800631295,
+      "matlab": 0.3339801080063129,
+      "difference": -5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "l2[3]",
+      "python": 0.6992027084733151,
+      "matlab": 0.6992027084733151,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "l2[4]",
+      "python": 0.4042771342632976,
+      "matlab": 0.40427713426329764,
+      "difference": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "l2[5]",
+      "python": 0.6769748471143654,
+      "matlab": 0.6769748471143655,
+      "difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "l2[6]",
+      "python": 0.5346527228710444,
+      "matlab": 0.5346527228710444,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "predicted_dose",
+      "python": 0.7426170704047101,
+      "matlab": 0.7426170704047101,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_reject[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_reject[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_reject[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_reject[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_reject[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_reject[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_reject[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_disagreement[0]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_disagreement[1]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_disagreement[2]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_disagreement[3]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_disagreement[4]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_disagreement[5]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "source_disagreement[6]",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "target",
+      "python": 1.070344040587831,
+      "matlab": 1.070344040587831,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "actual",
+      "python": 1.0703440405997449,
+      "matlab": 1.0703440405997449,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "center",
+      "python": 0.7426170704129618,
+      "matlab": 0.7426170704129618,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "reachable",
+      "python": true,
+      "matlab": true,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "plateau",
+      "python": false,
+      "matlab": false,
+      "difference": null,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "zero_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "case": "mixed_observed",
+      "key": "one_clip",
+      "python": 0,
+      "matlab": 0,
+      "difference": 0.0,
+      "passed": true
+    }
+  ],
+  "n": 387,
+  "max_abs": 4.440892098500626e-16,
+  "passes": true
+}

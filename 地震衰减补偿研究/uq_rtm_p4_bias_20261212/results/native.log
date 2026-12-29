@@ -1,0 +1,18 @@
+START MATLAB 24.2.0.3212159 (R2024b) Update 9 2026-12-12 11:17:53
+phaseFix=0 SA0_LowNoise_NarrowQ complete
+phaseFix=0 SB0_LowNoise_WideQ complete
+phaseFix=0 SA_White_NarrowQ complete
+phaseFix=0 SB_White_WideQ complete
+phaseFix=0 SC_White_HomogQ complete
+phaseFix=0 SD_ColoredRefl_Drift complete
+phaseFix=0 SE0_WeakAtt_MultOnly complete
+phaseFix=0 SE_WeakAtt_MultColor complete
+phaseFix=1 SA0_LowNoise_NarrowQ complete
+phaseFix=1 SB0_LowNoise_WideQ complete
+phaseFix=1 SA_White_NarrowQ complete
+phaseFix=1 SB_White_WideQ complete
+phaseFix=1 SC_White_HomogQ complete
+phaseFix=1 SD_ColoredRefl_Drift complete
+phaseFix=1 SE0_WeakAtt_MultOnly complete
+phaseFix=1 SE_WeakAtt_MultColor complete
+DONE 137.20 s
