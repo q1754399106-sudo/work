@@ -1,0 +1,34 @@
+{
+  "volve_meta": {
+    "nt": 451,
+    "nx": 99,
+    "dt": 0.004,
+    "fref_hz": 100.0,
+    "fpeak_hz": 36.75,
+    "tw_start_s": 1.2,
+    "tw_end_s": 3.0,
+    "w1_start_s": 2.076,
+    "w1_end_s": 2.948,
+    "w1_n_samples": 219,
+    "cm_Q_min": 78.50913615296508,
+    "cm_Q_max": 135.17807648006433
+  },
+  "input_well_L0": 0.32657472810879035,
+  "input_well_max_r": 0.32657472810879035,
+  "input_well_lag_ms": 0.0,
+  "dhat_t_start_invariance_max_abs_diff": 0.0,
+  "qhat_t_start_sensitivity_max_abs_diff": 47.27649688720703,
+  "wang_theoretical_anti_disp_ms_at_20Hz_fref125": {
+    "full451_mid_t1.312s_Q60": -12.755456364308381,
+    "full451_mid_t1.312s_Q50": -15.306547637170057,
+    "crop256_mid_t0.532s_Q60": -5.1721820013811435,
+    "crop256_mid_t0.532s_Q50": -6.206618401657371
+  },
+  "row_counts": {
+    "factor1_start": 54,
+    "factor2_models": 19,
+    "factor3_phase_lag": 19,
+    "factor4_bands": 76,
+    "factor5_updates": 153
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "designated_primary_mech": "M5_tf",
+  "designated_primary_arm": "M5_tf_predQ",
+  "primary_all_hard_gates_pass": false,
+  "any_deployable_all_hard_gates_pass": false,
+  "any_deployable_late_ge_0.05_ci_pos": true,
+  "primary_verdict": {
+    "arm": "M5_tf_predQ",
+    "all_hard_gates_pass": false,
+    "passed_count": 7,
+    "total_hard_checks": 9,
+    "checks": {
+      "gate1_late_vs_M1_mean_ge_0.05": true,
+      "gate1_late_vs_M1_ci_lo_gt_0": true,
+      "gate1_late_vs_M0_mean_ge_0.25": true,
+      "gate1_late_vs_M0_ci_lo_gt_0": true,
+      "gate2_strong_vs_M0_ci_lo_ge_0": true,
+      "gate2_strong_noise_drop_ge_0.02": false,
+      "gate2_strong_noise_ci_hi_lt_0": false,
+      "gate3_0ms_vs_M0_mean_ge_neg0.01": true,
+      "gate3_0ms_phase_vs_M1_mean_le_0.2": true
+    },
+    "values": {
+      "late_vs_M1_snr": [
+        0.14317573907060754,
+        0.11963085621440162,
+        0.16830740074834058
+      ],
+      "late_vs_M0_snr": [
+        0.3348302284462584,
+        0.29420691025960777,
+        0.37788879812902043
+      ],
+      "strong_vs_M0_snr": [
+        0.07425756835275227,
+        0.017905253730714325,
+        0.13181531478961309
+      ],
+      "strong_vs_M1_noise": [
+        0.014403352306948768,
+        0.010590653494000433,
+        0.018111209323008855
+      ],
+      "win0_vs_M0_snr": [
+        -0.0060759037733078,
+        -0.04240746100743611,
+        0.030693358514043992
+      ],
+      "win0_vs_M1_phase": [
+        -0.004501594437493218,
+        -0.03777696275048785,
+        0.030631792793671276
+      ]
+    },
+    "gate4_q_attribution": {
+      "late_predQ_minus_q60_mean_db": -0.011457376182079315,
+      "late_predQ_minus_q60_ci95": [
+        -0.029482369932035606,
+        0.010853662988584888
+      ],
+      "predQ_beats_q60_ci_lo_gt_0": false
+    }
+  },
+  "deployable_verdicts": {
+    "M2_freq": {
+      "arm": "M2_freq_predQ",
+      "all_hard_gates_pass": false,
+      "passed_count": 6,
+      "total_hard_checks": 9,
+      "checks": {
+        "gate1_late_vs_M1_mean_ge_0.05": true,
+        "gate1_late_vs_M1_ci_lo_gt_0": true,
+        "gate1_late_vs_M0_mean_ge_0.25": true,
+        "gate1_late_vs_M0_ci_lo_gt_0": true,
+        "gate2_strong_vs_M0_ci_lo_ge_0": true,
+        "gate2_strong_noise_drop_ge_0.02": false,
+        "gate2_strong_noise_ci_hi_lt_0": false,
+        "gate3_0ms_vs_M0_mean_ge_neg0.01": false,
+        "gate3_0ms_phase_vs_M1_mean_le_0.2": true
+      },
+      "values": {
+        "late_vs_M1_snr": [
+          0.11059644787261884,
+          0.08328854882210078,
+          0.13811165872547362
+        ],
+        "late_vs_M0_snr": [
+          0.30225093724826974,
+          0.26290966921692926,
+          0.34080619623677594
+        ],
+        "strong_vs_M0_snr": [
+          0.07401104188627666,
+          0.03201851627478997,
+          0.11546085300958818
+        ],
+        "strong_vs_M1_noise": [
+          0.0024079249964820016,
+          -0.0019340717544158303,
+          0.006305588285128274
+        ],
+        "win0_vs_M0_snr": [
+          -0.015891354944970872,
+          -0.06627522785630492,
+          0.03496342884997524
+        ],
+        "win0_vs_M1_phase": [
+          0.027592400709788006,
+          -0.020167632814910675,
+          0.0801828370326095
+        ]
+      },
+      "gate4_q_attribution": {
+        "late_predQ_minus_q60_mean_db": -0.0039409684638182325,
+        "late_predQ_minus_q60_ci95": [
+          -0.024758857178191342,
+          0.019262624133585222
+        ],
+        "predQ_beats_q60_ci_lo_gt_0": false
+      }
+    },
+    "M3_ar": {
+      "arm": "M3_ar_predQ",
+      "all_hard_gates_pass": false,
+      "passed_count": 4,
+      "total_hard_checks": 9,
+      "checks": {
+        "gate1_late_vs_M1_mean_ge_0.05": true,
+        "gate1_late_vs_M1_ci_lo_gt_0": true,
+        "gate1_late_vs_M0_mean_ge_0.25": true,
+        "gate1_late_vs_M0_ci_lo_gt_0": true,
+        "gate2_strong_vs_M0_ci_lo_ge_0": false,
+        "gate2_strong_noise_drop_ge_0.02": false,
+        "gate2_strong_noise_ci_hi_lt_0": false,
+        "gate3_0ms_vs_M0_mean_ge_neg0.01": false,
+        "gate3_0ms_phase_vs_M1_mean_le_0.2": false
+      },
+      "values": {
+        "late_vs_M1_snr": [
+          0.20344670639476842,
+          0.15550504648773414,
+          0.248926116945222
+        ],
+        "late_vs_M0_snr": [
+          0.3951011957704193,
+          0.327933146942976,
+          0.4603953771099137
+        ],
+        "strong_vs_M0_snr": [
+          0.039789995178580284,
+          -0.08819714332413342,
+          0.15893033301043835
+        ],
+        "strong_vs_M1_noise": [
+          0.030372257033983868,
+          0.018515032281478248,
+          0.0420676391157839
+        ],
+        "win0_vs_M0_snr": [
+          -0.09314044813315074,
+          -0.16007124678128293,
+          -0.025245407554838433
+        ],
+        "win0_vs_M1_phase": [
+          0.2075020670890808,
+          0.12722897579272588,
+          0.2921283134155803
+        ]
+      },
+      "gate4_q_attribution": {
+        "late_predQ_minus_q60_mean_db": -0.002700318116694689,
+        "late_predQ_minus_q60_ci95": [
+          -0.02993052275333967,
+          0.02826573385520735
+        ],
+        "predQ_beats_q60_ci_lo_gt_0": false
+      }
+    },
+    "M4_huber": {
+      "arm": "M4_huber_predQ",
+      "all_hard_gates_pass": false,
+      "passed_count": 4,
+      "total_hard_checks": 9,
+      "checks": {
+        "gate1_late_vs_M1_mean_ge_0.05": true,
+        "gate1_late_vs_M1_ci_lo_gt_0": true,
+        "gate1_late_vs_M0_mean_ge_0.25": false,
+        "gate1_late_vs_M0_ci_lo_gt_0": true,
+        "gate2_strong_vs_M0_ci_lo_ge_0": false,
+        "gate2_strong_noise_drop_ge_0.02": false,
+        "gate2_strong_noise_ci_hi_lt_0": false,
+        "gate3_0ms_vs_M0_mean_ge_neg0.01": false,
+        "gate3_0ms_phase_vs_M1_mean_le_0.2": true
+      },
+      "values": {
+        "late_vs_M1_snr": [
+          0.05828803663866387,
+          0.039155187776001785,
+          0.07589776376003605
+        ],
+        "late_vs_M0_snr": [
+          0.24994252601431477,
+          0.21348904298825397,
+          0.2833076158667811
+        ],
+        "strong_vs_M0_snr": [
+          0.05931300131811036,
+          -0.018853705914484122,
+          0.1324163217201001
+        ],
+        "strong_vs_M1_noise": [
+          0.010076685912079282,
+          0.0038735386191142934,
+          0.01639863498922851
+        ],
+        "win0_vs_M0_snr": [
+          -0.09252432650989956,
+          -0.13795452531841063,
+          -0.04501754968530606
+        ],
+        "win0_vs_M1_phase": [
+          0.10962044530444676,
+          0.07357437701688872,
+          0.14685110458069378
+        ]
+      },
+      "gate4_q_attribution": {
+        "late_predQ_minus_q60_mean_db": -0.006959680467844009,
+        "late_predQ_minus_q60_ci95": [
+          -0.01851356268032557,
+          0.004287985903728338
+        ],
+        "predQ_beats_q60_ci_lo_gt_0": false
+      }
+    },
+    "M5_tf": {
+      "arm": "M5_tf_predQ",
+      "all_hard_gates_pass": false,
+      "passed_count": 7,
+      "total_hard_checks": 9,
+      "checks": {
+        "gate1_late_vs_M1_mean_ge_0.05": true,
+        "gate1_late_vs_M1_ci_lo_gt_0": true,
+        "gate1_late_vs_M0_mean_ge_0.25": true,
+        "gate1_late_vs_M0_ci_lo_gt_0": true,
+        "gate2_strong_vs_M0_ci_lo_ge_0": true,
+        "gate2_strong_noise_drop_ge_0.02": false,
+        "gate2_strong_noise_ci_hi_lt_0": false,
+        "gate3_0ms_vs_M0_mean_ge_neg0.01": true,
+        "gate3_0ms_phase_vs_M1_mean_le_0.2": true
+      },
+      "values": {
+        "late_vs_M1_snr": [
+          0.14317573907060754,
+          0.11963085621440162,
+          0.16830740074834058
+        ],
+        "late_vs_M0_snr": [
+          0.3348302284462584,
+          0.29420691025960777,
+          0.37788879812902043
+        ],
+        "strong_vs_M0_snr": [
+          0.07425756835275227,
+          0.017905253730714325,
+          0.13181531478961309
+        ],
+        "strong_vs_M1_noise": [
+          0.014403352306948768,
+          0.010590653494000433,
+          0.018111209323008855
+        ],
+        "win0_vs_M0_snr": [
+          -0.0060759037733078,
+          -0.04240746100743611,
+          0.030693358514043992
+        ],
+        "win0_vs_M1_phase": [
+          -0.004501594437493218,
+          -0.03777696275048785,
+          0.030631792793671276
+        ]
+      },
+      "gate4_q_attribution": {
+        "late_predQ_minus_q60_mean_db": -0.011457376182079315,
+        "late_predQ_minus_q60_ci95": [
+          -0.029482369932035606,
+          0.010853662988584888
+        ],
+        "predQ_beats_q60_ci_lo_gt_0": false
+      }
+    }
+  },
+  "oracle_diag_upper_bound_verdict": {
+    "arm": "M6_oracle_diag_predQ",
+    "all_hard_gates_pass": false,
+    "passed_count": 6,
+    "total_hard_checks": 9,
+    "checks": {
+      "gate1_late_vs_M1_mean_ge_0.05": true,
+      "gate1_late_vs_M1_ci_lo_gt_0": true,
+      "gate1_late_vs_M0_mean_ge_0.25": true,
+      "gate1_late_vs_M0_ci_lo_gt_0": true,
+      "gate2_strong_vs_M0_ci_lo_ge_0": true,
+      "gate2_strong_noise_drop_ge_0.02": false,
+      "gate2_strong_noise_ci_hi_lt_0": false,
+      "gate3_0ms_vs_M0_mean_ge_neg0.01": false,
+      "gate3_0ms_phase_vs_M1_mean_le_0.2": true
+    },
+    "values": {
+      "late_vs_M1_snr": [
+        0.3108023316082027,
+        0.2694368987965087,
+        0.3565331850511332
+      ],
+      "late_vs_M0_snr": [
+        0.5024568209838536,
+        0.4401638295682561,
+        0.5691147898013392
+      ],
+      "strong_vs_M0_snr": [
+        0.1361250008145968,
+        0.08264106805953714,
+        0.19205263010743587
+      ],
+      "strong_vs_M1_noise": [
+        0.0015789642930030823,
+        -0.0056415150562922145,
+        0.008170632500615385
+      ],
+      "win0_vs_M0_snr": [
+        -0.02439189785056644,
+        -0.09109390051000647,
+        0.04252111332284077
+      ],
+      "win0_vs_M1_phase": [
+        0.10021747483147515,
+        0.030318636364407008,
+        0.17458702549338337
+      ]
+    },
+    "gate4_q_attribution": {}
+  },
+  "f11_field_verdict": {
+    "input_well_L0": 0.32657472810879035,
+    "best_deployable_1200ms_arm": "M2_freq_constQ100",
+    "best_deployable_1200ms_mean_L0": 0.03133507807350969,
+    "dhat_t_start_invariance_max_abs_diff": 0.0,
+    "f11_domain_collapse_unfixable_by_inference": true
+  },
+  "overall_proceed_to_finetune": false
+}
