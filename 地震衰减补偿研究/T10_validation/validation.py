@@ -21,7 +21,18 @@ def fidelity(ref,z):
 
 def score_one(name,data,seed,key,out,regions):
     assert np.isfinite(out).all()
-    return dict(section=name,seed=seed,model=key,**measurements(data,out,regions),
+    # Skip quiet-region statistics if the reference has no quiet pixels.
+    if not regions[3].any():
+        import warnings
+        with warnings.catch_warnings():
+            warnings.filterwarnings("ignore",message="Mean of empty slice")
+            with np.errstate(invalid="ignore"):
+                metrics=measurements(data,out,regions)
+        for key in ("quiet_nrmse","quiet_hf_error"):
+            assert np.isnan(metrics.pop(key))
+    else:
+        metrics=measurements(data,out,regions)
+    return dict(section=name,seed=seed,model=key,**metrics,
                 **fidelity(data['reference'],out))
 
 def export(label,rows):
@@ -29,7 +40,7 @@ def export(label,rows):
     write(OUT/(label+'.csv'),[{k:r.get(k,'') for k in keys} for r in rows])
     write(OUT/(label+'_summary.csv'),summarize(rows,['section','model']))
 
-def standard(ablate=False):
+def standard():
     rows=[]
     for name in ['control','marmousi']:
         data=load_case(name)
@@ -38,17 +49,7 @@ def standard(ablate=False):
             for k,folder in [('T93',ROOT.parent/'T9_3'),('T10',ROOT)]:
                 z=np.load(folder/name/f'{k}_{s}.npy')
                 rows.append(score_one(name,data,s,k,z,reg))
-            if ablate:
-                from refit import FLAGS
-                for k,flag in FLAGS.items():
-                    ck=torch.load(OUT/f'{k}_{s}.pt',map_location='cpu',weights_only=True)
-                    assert ck['variant']==k and ck['seed']==s
-                    net=load10(s,'joint')
-                    net.load_state_dict(ck['weights'])
-                    z=invert(net,torch.Tensor(data['observed']),(float(data['q']),)*2,flag)[0].numpy()
-                    rows.append(score_one(name,data,s,k,z,reg))
-                    print(name,s,k,ck['step'],flush=True)
-    export('standard' if ablate else 'fidelity',rows)
+    export('fidelity',rows)
 
 def geology(name):
     # Same TWT interpolation for both, different velocity parameterizations.
@@ -116,7 +117,5 @@ def blind():
     export('external',rows)
 
 if __name__=='__main__':
-    if 'refit' in sys.argv: standard(True)
-    else:
-        standard()
-        blind()
+    standard()
+    blind()

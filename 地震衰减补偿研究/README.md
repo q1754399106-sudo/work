@@ -427,10 +427,10 @@
 
 ### 还原说明
 
-- 普通附件解压至本目录。B4_single 先解压同名包，再解压 B4_single-update.zip，包含事后选择的 S 组复测。T10_validation-update.zip 是北京时间 11:06 的训练快照，后续训练不在本批内。
+- 普通附件解压至本目录。B4_single 先解压同名包，再解压 B4_single-update.zip，包含事后选择的 S 组复测。T10_validation-update.zip 是北京时间 11:06 的训练快照，完整验证请另行解压 T10_validation.zip，包含依赖源码及消融权重。
 - P4.6 至 P4.8 使用 formal- 开头的附件。该前缀用于区分源目录，不代表通过验收。P4.7 的[复跑版](pilot/uq_rtm_p4_7_gain_allocation_20261212/)使用不带前缀的同名包，单独解压至 pilot/，防止覆盖原版汇总表。
 - [P4 合成相位与 MATLAB 复验](uq_rtm_p4_bias_20261212/)、[P4.6 时移与风险分层](uq_rtm_p4_6_delay_risk_20261212/)、[P4.8 预算控制](uq_rtm_p4_8_budget_control_20261212/)及 P4.7 原版均保留 audit_archive29.log。P4.7 新增 E2–E4 未通过。P4.8 联合功效未达到预设目标，在正式冻结前停止。
-- [T10 追加验证](T10_validation/) 为进行中记录。部分原始报告引用本机路径，请按清单定位文件。
+- [T10 追加验证](T10_validation/README.md) 包含弱反射未改善和噪声放大的限制。Volve 原始道数据与实测剖面图未公开。部分原始报告引用本机路径，请按清单定位文件。
 
 ### 实验目录
 
