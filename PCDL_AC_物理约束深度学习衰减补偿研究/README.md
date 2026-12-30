@@ -137,3 +137,15 @@
   - [run_suite_a_phase_3seed.py](04_大规模五套件旗舰验证_20261225/scripts/run_suite_a_phase_3seed.py) · [run_suite_b_volve10.py](04_大规模五套件旗舰验证_20261225/scripts/run_suite_b_volve10.py) · [run_suite_c_stress_zic.py](04_大规模五套件旗舰验证_20261225/scripts/run_suite_c_stress_zic.py) · [run_suite_d_generalization.py](04_大规模五套件旗舰验证_20261225/scripts/run_suite_d_generalization.py) · [run_suite_e_ablations.py](04_大规模五套件旗舰验证_20261225/scripts/run_suite_e_ablations.py)
 - **单元测试、冻结哈希与自动化完整性审计**：
   - [tests/test_large_scale_integrity.py](04_大规模五套件旗舰验证_20261225/tests/test_large_scale_integrity.py) · [PRE_RUN_HASHES.json](04_大规模五套件旗舰验证_20261225/PRE_RUN_HASHES.json) · [audit_large_scale_integrity.py](04_大规模五套件旗舰验证_20261225/scripts/audit_large_scale_integrity.py) · [integrity_audit.log](04_大规模五套件旗舰验证_20261225/logs/integrity_audit.log)
+
+## 2026-12-29 实验记录（A、M、T）
+
+本次归档包括代码、方案、已有报告、结果表和图件。数组、模型权重和压缩包保留在本地。原始报告中的本机路径需在对应工作区使用。
+
+- [更新方向偏差复核](A81_QBias_swarm/RESULTS_ZH.md) — 未通过门控
+- [反射系数协方差对照](CR_v1/RESULTS.md) — 30 张剖面对照
+- [自适应反射系数协方差](CR_auto/README.md) — 参数扫描
+- [噪声加权物理一致性](M65_NoiseWeighted/RESULTS_ZH.md) — 未通过门控并冻结
+- [弱相干高频恢复](T102_WeakCoherent_local/RESULTS_ZH.md) — 未通过门控
+- [弱相干高频恢复独立试验](T102_WeakCoherent/RESULTS_ZH.md) — 未通过门控并止损
+- [弱相干高频可恢复性](T103_Recoverability/RESULTS_ZH.md) — 冻结骨干的统计校正评测

@@ -1,0 +1,15 @@
+{
+  "file": "MIG_RAW.segy",
+  "inline": 10177,
+  "first_xl": 1932,
+  "last_xl": 2536,
+  "step": 2,
+  "ntr": 303,
+  "time_s": [
+    1.5,
+    2.5
+  ],
+  "raw_dt_ms": 4,
+  "input_dt_ms": 2,
+  "raw_inline_data_sha256": "4ae8a76fae557bc0a1f51168ab1a142fa1a294443b09ba7700eb89c6ad5f94ea"
+}
